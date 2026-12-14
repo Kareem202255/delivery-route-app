@@ -1,0 +1,194 @@
+﻿file,line_no,street,house_no,postcode,city,parcels,note,expect_flag
+01_simple_paste.txt,1,Alexanderplatz,1,10178,Berlin,2,,no
+01_simple_paste.txt,2,Torstraße,125,10119,Berlin,3,,no
+01_simple_paste.txt,3,Kastanienallee,12,10435,Berlin,2,,no
+01_simple_paste.txt,4,Oranienstraße,25,10999,Berlin,1,,no
+01_simple_paste.txt,5,Bergmannstraße,15,10961,Berlin,1,klingeln,no
+01_simple_paste.txt,6,Schönhauser Allee,36,10435,Berlin,4,Abstellgenehmigung Garage,no
+01_simple_paste.txt,7,Karl-Marx-Allee,90,10243,Berlin,3,,no
+01_simple_paste.txt,8,Hauptstraße,5,10827,Berlin,2,"Hinterhaus, klingeln",no
+01_simple_paste.txt,9,Marienplatz,8,80331,München,1,,no
+01_simple_paste.txt,10,Leopoldstraße,50,80802,München,5,bei Nachbarn abgeben,no
+02_whatsapp_dispatch.txt,3,Warschauer Straße,33,,Berlin (implied),2,,no
+02_whatsapp_dispatch.txt,4,Boxhagener Straße,20,,Berlin (implied),3,,no
+02_whatsapp_dispatch.txt,5,Kollwitzstraße,40,10405,Berlin (implied),1,,no
+02_whatsapp_dispatch.txt,6,Danziger Straße,60,,Berlin (implied),1,Hinterhof,no
+02_whatsapp_dispatch.txt,9,Prenzlauer Allee,80,10405,Berlin,2,,no
+02_whatsapp_dispatch.txt,10,Invalidenstraße,50,,Berlin (implied),1,zw. 9-10 Uhr,no
+02_whatsapp_dispatch.txt,11,Brunnenstraße,10,10119,Berlin,1,klingeln,no
+02_whatsapp_dispatch.txt,12,Weinmeisterstraße,5,,Berlin (implied),2,,no
+03_manifest.csv,2,Alexanderplatz,1,10178,Berlin,2,"Anna Testmann; Bitte klingeln, 3. OG",no
+03_manifest.csv,3,Torstraße,125,10119,Berlin,1,Ben Beispiel,no
+03_manifest.csv,4,Kastanienallee,12a,10435,Berlin,3,Clara Probegut; Abstellgenehmigung Garage,no
+03_manifest.csv,5,Schönhauser Allee,36,10435,Berlin,1,David Fiktiva,no
+03_manifest.csv,6,Oranienstraße,25,10999,Berlin,2,Ella Musterfrau; Hinterhaus,no
+03_manifest.csv,7,Bergmannstraße,15,10961,Berlin,1,Finn Exempla,no
+03_manifest.csv,8,Kurfürstendamm,21,10719,Berlin,4,"Greta Platzhalter; Empfang, nicht vor 9 Uhr",no
+03_manifest.csv,9,Müllerstraße,30,13353,Berlin,1,Hannes Mustermann,no
+03_manifest.csv,10,Kollwitzstraße,40,10405,Berlin,2,Ida Blindtext; Nachbar Nr. 12,no
+03_manifest.csv,11,Sonnenallee,50,12045,Berlin,1,Jonas Demohaus,no
+03_manifest.csv,12,Marienplatz,8,80331,München,2,Kira Testmann,no
+03_manifest.csv,13,Leopoldstraße,50,80802,München,1,Lukas Beispiel; klingeln,no
+03_manifest.csv,14,Sendlinger Straße,20,80331,München,3,Mia Probegut,no
+03_manifest.csv,15,Türkenstraße,40,80799,München,1,"Noah Fiktiva; Briefkasten zu klein, an Tür",no
+03_manifest.csv,16,Schellingstraße,30,80799,München,2,Olga Musterfrau,no
+03_manifest.csv,17,Maximilianstraße,15,80539,München,1,Paul Exempla,no
+03_manifest.csv,18,Rosenheimer Straße,30,81669,München,5,Rosa Platzhalter; Rampe hinten,no
+03_manifest.csv,19,Lindwurmstraße,50,80337,München,1,Sami Mustermann,no
+03_manifest.csv,20,Augustenstraße,20,80333,München,2,"Tilda Blindtext; Abholstation, Code folgt",no
+03_manifest.csv,21,Dachauer Straße,25,80335,München,1,Vito Demohaus,no
+03_manifest_semicolon.csv,2,Alexanderplatz,1,10178,Berlin,2,"Anna Testmann; Bitte klingeln, 3. OG",no
+03_manifest_semicolon.csv,3,Torstraße,125,10119,Berlin,1,Ben Beispiel,no
+03_manifest_semicolon.csv,4,Kastanienallee,12a,10435,Berlin,3,Clara Probegut; Abstellgenehmigung Garage,no
+03_manifest_semicolon.csv,5,Schönhauser Allee,36,10435,Berlin,1,David Fiktiva,no
+03_manifest_semicolon.csv,6,Oranienstraße,25,10999,Berlin,2,Ella Musterfrau; Hinterhaus,no
+03_manifest_semicolon.csv,7,Bergmannstraße,15,10961,Berlin,1,Finn Exempla,no
+03_manifest_semicolon.csv,8,Kurfürstendamm,21,10719,Berlin,4,"Greta Platzhalter; Empfang, nicht vor 9 Uhr",no
+03_manifest_semicolon.csv,9,Müllerstraße,30,13353,Berlin,1,Hannes Mustermann,no
+03_manifest_semicolon.csv,10,Kollwitzstraße,40,10405,Berlin,2,Ida Blindtext; Nachbar Nr. 12,no
+03_manifest_semicolon.csv,11,Sonnenallee,50,12045,Berlin,1,Jonas Demohaus,no
+03_manifest_semicolon.csv,12,Marienplatz,8,80331,München,2,Kira Testmann,no
+03_manifest_semicolon.csv,13,Leopoldstraße,50,80802,München,1,Lukas Beispiel; klingeln,no
+03_manifest_semicolon.csv,14,Sendlinger Straße,20,80331,München,3,Mia Probegut,no
+03_manifest_semicolon.csv,15,Türkenstraße,40,80799,München,1,"Noah Fiktiva; Briefkasten zu klein, an Tür",no
+03_manifest_semicolon.csv,16,Schellingstraße,30,80799,München,2,Olga Musterfrau,no
+03_manifest_semicolon.csv,17,Maximilianstraße,15,80539,München,1,Paul Exempla,no
+03_manifest_semicolon.csv,18,Rosenheimer Straße,30,81669,München,5,Rosa Platzhalter; Rampe hinten,no
+03_manifest_semicolon.csv,19,Lindwurmstraße,50,80337,München,1,Sami Mustermann,no
+03_manifest_semicolon.csv,20,Augustenstraße,20,80333,München,2,"Tilda Blindtext; Abholstation, Code folgt",no
+03_manifest_semicolon.csv,21,Dachauer Straße,25,80335,München,1,Vito Demohaus,no
+04_tour.xlsx,4,Hauptstr.,5,10827,Berlin,2,David Fiktiva; Hinterhaus,no
+04_tour.xlsx,5,Akazienstraße,10,10823,Berlin,1,Ella Musterfrau,no
+04_tour.xlsx,6,Goltzstraße,15,10781,Berlin,3,Finn Exempla,no
+04_tour.xlsx,7,Potsdamer Straße,100,10785,Berlin,1,"Greta Platzhalter; Laden, bis 18 Uhr",no
+04_tour.xlsx,8,Bergmannstraße,15,10961,Berlin,2,Hannes Mustermann,no
+04_tour.xlsx,9,Gneisenaustraße,20,10961,Berlin,1,Ida Blindtext,no
+04_tour.xlsx,10,Oranienstraße,25,10999,Berlin,4,Jonas Demohaus,no
+04_tour.xlsx,11,Adalbertstraße,10,10999,Berlin,1,Kira Testmann; klingeln,no
+04_tour.xlsx,12,Kurfürstendamm,21,10719,Berlin,2,Lukas Beispiel,no
+04_tour.xlsx,13,Kantstraße,30,10623,Berlin,1,Mia Probegut,no
+04_tour.xlsx,14,Wilmersdorfer Straße,46,10627,Berlin,1,Noah Fiktiva,no
+04_tour.xlsx,15,Hauptstraße,5,10827,Berlin,1,"Olga Musterfrau; zweites Paket, gleicher Empfänger; merges with row 4 (Hauptstr. 5)",no
+04_tour.xlsx,16,Sonnenallee,50,12045,Berlin,2,Paul Exempla,no
+04_tour.xlsx,17,Friedrichstraße,43,10117,Berlin,1,Rosa Platzhalter,no
+04_tour.xlsx,18,Bergmannstrasse,15,10961,Berlin,1,Sami Mustermann; merges with row 8 (Bergmannstraße 15),no
+04_tour.xlsx,19,Rosenthaler Straße,40,10178,Berlin,2,Tilda Blindtext,no
+04_tour.xlsx,20,Weinmeisterstraße,5,10178,Berlin,1,Vito Demohaus,no
+04_tour.xlsx,21,Torstraße,125,10119,Berlin,3,Anna Testmann,no
+04_tour.xlsx,22,Brunnenstraße,10,10119,Berlin,1,Ben Beispiel,no
+04_tour.xlsx,23,Invalidenstraße,50,10115,Berlin,1,Clara Probegut; Pforte,no
+04_tour.xlsx,24,Müllerstraße,30,13353,Berlin,2,David Fiktiva,no
+04_tour.xlsx,25,Warschauer Straße,33,10243,Berlin,1,Ella Musterfrau,no
+04_tour.xlsx,26,Boxhagener Straße,20,10245,Berlin,2,Finn Exempla,no
+04_tour.xlsx,27,Greifswalder Straße,20,10405,Berlin,1,Greta Platzhalter,no
+04_tour.xlsx,28,Prenzlauer Allee,80,10405,Berlin,1,Hannes Mustermann,no
+05a_paragraphs.docx,2,Rosenheimer Straße,30,81669,München,2,,no
+05a_paragraphs.docx,3,Lindwurmstraße,50,80337,München,1,Hinterhof,no
+05a_paragraphs.docx,4,Dachauer Straße,25,80335,München,3,,no
+05a_paragraphs.docx,5,Augustenstraße,20,80333,München,2,,no
+05a_paragraphs.docx,6,Maximilianstraße,15,80539,München,1,,no
+05a_paragraphs.docx,7,Schellingstraße,30,80799,München,1,klingeln,no
+05a_paragraphs.docx,8,Hohenzollernstraße,60,80801,München,2,,no
+05a_paragraphs.docx,9,Türkenstraße,40,80799,München,1,,no
+05b_table.docx,2,Friedrichstraße,43,10117,Berlin,2,Finn Exempla; Empfang,no
+05b_table.docx,3,Rosenthaler Straße,40,10178,Berlin,1,Greta Platzhalter,no
+05b_table.docx,4,Kastanienallee,12,10435,Berlin,3,Hannes Mustermann; klingeln,no
+05b_table.docx,5,Greifswalder Straße,20,10405,Berlin,1,Ida Blindtext,no
+05b_table.docx,6,Kantstraße,30,10623,Berlin,2,Jonas Demohaus,no
+05b_table.docx,7,Sendlinger Straße,20,80331,München,1,Kira Testmann; Hinterhaus,no
+05b_table.docx,8,Kaufingerstraße,10,80331,München,4,Lukas Beispiel,no
+05b_table.docx,9,Marienplatz,8,80331,München,1,Mia Probegut; Abstellgenehmigung Garage,no
+06_route_text.pdf,1,Alexanderplatz,1,10178,Berlin,2,"Ida Blindtext; Bürogebäude, Empfang",no
+06_route_text.pdf,2,Karl-Marx-Allee,90,10243,Berlin,1,Jonas Demohaus,no
+06_route_text.pdf,3,Warschauer Straße,33,10243,Berlin,3,Kira Testmann,no
+06_route_text.pdf,4,Boxhagener Straße,20,10245,Berlin,1,Lukas Beispiel; klingeln,no
+06_route_text.pdf,5,Kollwitzstraße,40,10405,Berlin,2,Mia Probegut,no
+06_route_text.pdf,6,Danziger Straße,60,10435,Berlin,1,Noah Fiktiva; Hinterhof,no
+06_route_text.pdf,7,Prenzlauer Allee,80,10405,Berlin,1,Olga Musterfrau,no
+06_route_text.pdf,8,Invalidenstraße,50,10115,Berlin,4,Paul Exempla; Pforte,no
+06_route_text.pdf,9,Brunnenstraße,10,10119,Berlin,1,Rosa Platzhalter,no
+06_route_text.pdf,10,Torstraße,125,10119,Berlin,2,Sami Mustermann,no
+06_route_text.pdf,11,Leopoldstraße,50,80802,München,1,Tilda Blindtext,no
+06_route_text.pdf,12,Schellingstraße,30,80799,München,2,Vito Demohaus; Abstellgenehmigung,no
+06_route_text.pdf,13,Türkenstraße,40,80799,München,1,Anna Testmann,no
+06_route_text.pdf,14,Maximilianstraße,15,80539,München,3,Ben Beispiel,no
+06_route_text.pdf,15,Marienplatz,8,80331,München,1,Clara Probegut; Info-Schalter,no
+07_scanned.pdf,2,Kantstraße,30,10623,Berlin,2,,no
+07_scanned.pdf,3,Wilmersdorfer Straße,46,10627,Berlin,1,,no
+07_scanned.pdf,4,Müllerstraße,30,13353,Berlin,3,,no
+07_scanned.pdf,5,Adalbertstraße,10,10999,Berlin,1,,no
+07_scanned.pdf,6,Gneisenaustraße,20,10961,Berlin,2,,no
+07_scanned.pdf,7,Akazienstraße,10,10823,Berlin,1,,no
+07_scanned.pdf,8,Goltzstraße,15,10781,Berlin,1,,no
+07_scanned.pdf,9,Potsdamer Straße,100,10785,Berlin,2,,no
+07_scanned.pdf,10,Rosenthaler Straße,40,10178,Berlin,1,,no
+07_scanned.pdf,11,Weinmeisterstraße,5,10178,Berlin,4,,no
+08_printed_photo.jpg,2,Alexanderplatz,1,10178,Berlin,2,,no
+08_printed_photo.jpg,3,Karl-Marx-Allee,90,10243,Berlin,1,,no
+08_printed_photo.jpg,4,Torstraße,125,10119,Berlin,3,,no
+08_printed_photo.jpg,5,Kastanienallee,12,10435,Berlin,1,,no
+08_printed_photo.jpg,6,Oranienstraße,25,10999,Berlin,2,,no
+08_printed_photo.jpg,7,Bergmannstraße,15,10961,Berlin,1,klingeln,no
+08_printed_photo.jpg,8,Schönhauser Allee,36,10435,Berlin,4,,no
+08_printed_photo.jpg,9,Hauptstraße,5,10827,Berlin,2,,no
+08_printed_photo.jpg,10,Friedrichstraße,43,10117,Berlin,1,,no
+08_printed_photo.jpg,11,Kurfürstendamm,21,10719,Berlin,2,,no
+08_printed_photo.jpg,12,Sonnenallee,50,12045,Berlin,1,,no
+08_printed_photo.jpg,13,Warschauer Straße,33,10243,Berlin,3,,no
+11_blurry_lowlight.jpg,2,Alexanderplatz,1,10178,Berlin,2,,yes
+11_blurry_lowlight.jpg,3,Karl-Marx-Allee,90,10243,Berlin,1,,yes
+11_blurry_lowlight.jpg,4,Torstraße,125,10119,Berlin,3,,yes
+11_blurry_lowlight.jpg,5,Kastanienallee,12,10435,Berlin,1,,yes
+11_blurry_lowlight.jpg,6,Oranienstraße,25,10999,Berlin,2,,yes
+11_blurry_lowlight.jpg,7,Bergmannstraße,15,10961,Berlin,1,klingeln,yes
+11_blurry_lowlight.jpg,8,Schönhauser Allee,36,10435,Berlin,4,,yes
+11_blurry_lowlight.jpg,9,Hauptstraße,5,10827,Berlin,2,,yes
+11_blurry_lowlight.jpg,10,Friedrichstraße,43,10117,Berlin,1,,yes
+11_blurry_lowlight.jpg,11,Kurfürstendamm,21,10719,Berlin,2,,yes
+11_blurry_lowlight.jpg,12,Sonnenallee,50,12045,Berlin,1,,yes
+11_blurry_lowlight.jpg,13,Warschauer Straße,33,10243,Berlin,3,,yes
+09_handwritten_neat.jpg,1,Marienplatz,8,80331,München,2,,no
+09_handwritten_neat.jpg,2,Leopoldstraße,50,80802,München,1,,no
+09_handwritten_neat.jpg,3,Sendlinger Straße,20,80331,München,3,,no
+09_handwritten_neat.jpg,4,Kaufingerstraße,10,80331,München,1,,no
+09_handwritten_neat.jpg,5,Schellingstraße,30,80799,München,2,,no
+09_handwritten_neat.jpg,6,Türkenstraße,40,80799,München,1,klingeln,no
+09_handwritten_neat.jpg,7,Rosenheimer Straße,30,81669,München,4,,no
+09_handwritten_neat.jpg,8,Augustenstraße,20,80333,München,1,,no
+10_handwritten_messy.jpg,1,Kollwitzstraße,40,,Berlin (implied),2,,no
+10_handwritten_messy.jpg,2,Danziger Straße,60,10435,Berlin (implied),1,,no
+10_handwritten_messy.jpg,3,Gneisenaustraße,7,,Berlin (implied),3,"the 7 is drawn like a ""+""",yes
+10_handwritten_messy.jpg,4,Akazienstraße,10,,Berlin (implied),1,Hinterhof,no
+10_handwritten_messy.jpg,5,Müllerstraße,30,,Berlin (implied),0,CROSSED OUT: must not be delivered,yes
+10_handwritten_messy.jpg,6,Goltzstraße,15,10781,Berlin (implied),1,,no
+10_handwritten_messy.jpg,7,Potsdamer Straße,100,,Berlin (implied),3,,no
+10_handwritten_messy.jpg,8,Sonnenallee,50,,Berlin (implied),2,,no
+12_multipage_p1.jpg,2,Marienplatz,8,80331,München,2,,no
+12_multipage_p1.jpg,3,Sendlinger Straße,20,80331,München,1,,no
+12_multipage_p1.jpg,4,Kaufingerstraße,10,80331,München,3,,no
+12_multipage_p1.jpg,5,Maximilianstraße,15,80539,München,1,,no
+12_multipage_p1.jpg,6,Leopoldstraße,50,80802,München,2,,no
+12_multipage_p1.jpg,7,Schellingstraße,30,80799,München,1,,no
+12_multipage_p1.jpg,8,Türkenstraße,40,80799,München,2,,no
+12_multipage_p1.jpg,9,Hohenzollernstraße,60,80801,München,1,,no
+12_multipage_p2.jpg,1,Augustenstraße,20,80333,München,2,,no
+12_multipage_p2.jpg,2,Dachauer Straße,25,80335,München,1,,no
+12_multipage_p2.jpg,3,Lindwurmstraße,50,80337,München,3,,no
+12_multipage_p2.jpg,4,Rosenheimer Straße,30,81669,München,1,,no
+12_multipage_p2.jpg,5,Sendlinger Straße,20,80331,München,1,merges with page 1 line 3 (Sendlinger Straße 20),no
+12_multipage_p2.jpg,6,Schwanthalerstraße,10,80336,München,2,,no
+12_multipage_p2.jpg,7,Nymphenburger Straße,100,80636,München,1,,no
+13_edge_cases.txt,2,(junk: tour number),,,,0,not a stop,yes
+13_edge_cases.txt,4,Alexanderplatz,1,10178,Berlin,2,merges with next line (total 3),no
+13_edge_cases.txt,5,Alexanderplatz,1,10178,Berlin,1,duplicate of previous line in lower case,no
+13_edge_cases.txt,6,Gartenweg,,10115,Berlin,1,missing house number,yes
+13_edge_cases.txt,7,Hauptstraße,1?,10827,Berlin,1,unclear house number,yes
+13_edge_cases.txt,8,,,10435,,1,postcode only,yes
+13_edge_cases.txt,10,Torstraße,125,10119,Berlin,1,very long note (~400 chars),no
+13_edge_cases.txt,11,(junk: Danke!),,,,0,not a stop,yes
+13_edge_cases.txt,12,Oranienstraße,25,10999,Berlin,1,zero parcels is invalid,yes
+13_edge_cases.txt,13,Bergmannstraße,15,10961,Berlin,40,unusually many parcels,yes
+13_edge_cases.txt,14,Sonnenallee,50,12045,Berlin,1,fake phone 03012345678,no
+14_large_200_stops.csv,2-201,(200 generated stops),,,Berlin/München,416,"generated, see generator (seed 4711, all addresses unique)",no
+15_empty.txt,,,,,,0,expect error: No addresses found,no
+16_old_word.doc,,,,,,0,expect error: Old .doc files aren't supported,no
