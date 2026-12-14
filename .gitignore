@@ -1,0 +1,44 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+web-build/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Expo / React Native
+.expo/
+.kotlin/
+.metro-health-check*
+expo-env.d.ts
+mobile-app/android/android/
+mobile-app/android/ios/
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+
+# Web app runtime assets copied from node_modules by scripts/copy-assets.mjs
+development/web-app/public/ocr/
+development/web-app/public/pdfjs/
+
+# Prototype runtime state (recreated on first run)
+prototypes/delivery-list/data/
+
+# Secrets: .env.example is the only committed template
+.env
+.env.*
+!.env.example
+
+# Tooling, logs, OS files
+.claude/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
