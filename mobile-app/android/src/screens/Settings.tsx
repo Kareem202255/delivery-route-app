@@ -35,7 +35,7 @@ async function exportHistory(csv: string, toast: (m: string) => void) {
     const file = new File(Paths.cache, `delivery-history-${new Date().toISOString().slice(0, 10)}.csv`);
     if (file.exists) file.delete();
     file.create();
-    file.write(csv);
+    file.writeSync(csv);
     if (!(await Sharing.isAvailableAsync())) {
       toast('Sharing is not available on this phone');
       return;

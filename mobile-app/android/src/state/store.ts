@@ -118,6 +118,13 @@ function subscribe(l: () => void) {
 
 export const getState = (): AppState => state;
 
+/** Tests only: forget in-memory state so the next hydrate() reads storage again. */
+export function resetForTests() {
+  state = { route: null, history: [], settings: { ...DEFAULT_SETTINGS }, ready: false };
+  hydrating = null;
+  writes = Promise.resolve();
+}
+
 export function useAppState(): AppState {
   return useSyncExternalStore(subscribe, () => state);
 }

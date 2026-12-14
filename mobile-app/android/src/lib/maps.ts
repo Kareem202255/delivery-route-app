@@ -16,6 +16,20 @@ export function mapsUrl(app: Exclude<MapsApp, 'ask'>, t: MapsTarget): string {
   }
 }
 
+/** App-specific deep link that skips the browser/chooser; null when only the https link exists. */
+export function nativeMapsUrl(app: Exclude<MapsApp, 'ask'>, t: MapsTarget, os: string): string | null {
+  const coords = hasCoords(t) ? `${t.lat},${t.lng}` : null;
+  const q = encodeURIComponent(t.address);
+  switch (app) {
+    case 'google':
+      return os === 'android' ? `google.navigation:q=${coords ?? q}&mode=d` : null;
+    case 'apple':
+      return os === 'ios' ? mapsUrl('apple', t) : null;
+    case 'waze':
+      return coords ? `waze://?ll=${coords}&navigate=yes` : `waze://?q=${q}&navigate=yes`;
+  }
+}
+
 export const MAPS_LABEL: Record<Exclude<MapsApp, 'ask'>, string> = {
   google: 'Google Maps',
   apple: 'Apple Maps',
