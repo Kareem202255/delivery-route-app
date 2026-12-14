@@ -1,0 +1,92 @@
+import type { LatLng } from '../types';
+
+/** Swap this interface's implementation to change geocoding provider. */
+export interface Geocoder {
+  geocode(query: string, signal?: AbortSignal): Promise<LatLng | null>;
+}
+
+const CACHE_KEY = 'dr.geocache.v1';
+
+function readCache(): Record<string, LatLng | null> {
+  try {
+    return JSON.parse(sessionStorage.getItem(CACHE_KEY) ?? '{}');
+  } catch {
+    return {};
+  }
+}
+
+function writeCache(c: Record<string, LatLng | null>) {
+  try {
+    sessionStorage.setItem(CACHE_KEY, JSON.stringify(c));
+  } catch {
+    /* storage full: cache is optional */
+  }
+}
+
+const sleep = (ms: number, signal?: AbortSignal) =>
+  new Promise<void>((resolve, reject) => {
+    const t = setTimeout(resolve, ms);
+    signal?.addEventListener('abort', () => {
+      clearTimeout(t);
+      reject(new DOMException('Aborted', 'AbortError'));
+    });
+  });
+
+/** OpenStreetMap Nominatim, rate limited to 1 request/second as required by its usage policy. */
+export function createNominatimGeocoder(minIntervalMs = 1100): Geocoder {
+  let lastCall = 0;
+  let chain: Promise<unknown> = Promise.resolve();
+
+  return {
+    geocode(query, signal) {
+      const key = query.trim().toLowerCase();
+      if (!key) return Promise.resolve(null);
+      const cache = readCache();
+      if (key in cache) return Promise.resolve(cache[key]);
+
+      const run = async (): Promise<LatLng | null> => {
+        const wait = lastCall + minIntervalMs - Date.now();
+        if (wait > 0) await sleep(wait, signal);
+        lastCall = Date.now();
+        const url = `https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q=${encodeURIComponent(query)}`;
+        const res = await fetch(url, { signal, headers: { Accept: 'application/json' } });
+        if (!res.ok) throw new Error(`Geocoding failed (${res.status})`);
+        const data = (await res.json()) as { lat: string; lon: string }[];
+        const hit = data[0] ? { lat: parseFloat(data[0].lat), lng: parseFloat(data[0].lon) } : null;
+        const c = readCache();
+        c[key] = hit;
+        writeCache(c);
+        return hit;
+      };
+      const p = chain.then(run, run);
+      chain = p.catch(() => undefined);
+      return p;
+    },
+  };
+}
+
+export const geocoder: Geocoder = createNominatimGeocoder();
+
+/**
+ * Geocodes many addresses sequentially. Failures resolve to null so import never blocks.
+ * Stops early (remaining = null) when aborted.
+ */
+export async function geocodeAll(
+  queries: string[],
+  onProgress: (done: number, total: number) => void,
+  signal?: AbortSignal,
+  g: Geocoder = geocoder,
+): Promise<(LatLng | null)[]> {
+  const out: (LatLng | null)[] = queries.map(() => null);
+  for (let i = 0; i < queries.length; i++) {
+    if (signal?.aborted) break;
+    try {
+      out[i] = await g.geocode(queries[i], signal);
+    } catch {
+      if (signal?.aborted) break;
+      out[i] = null;
+    }
+    onProgress(i + 1, queries.length);
+  }
+  return out;
+}

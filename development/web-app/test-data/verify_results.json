@@ -1,0 +1,4637 @@
+{
+  "ranAt": "2026-12-13T16:59:47.230Z",
+  "report": [
+    {
+      "case": "01 paste",
+      "ms": 7,
+      "expected": {
+        "stops": 10,
+        "parcels": 24
+      },
+      "actual": {
+        "rawLines": 10,
+        "stops": 10,
+        "parcels": 24,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "10/10 (10 exact)",
+      "parcelsCorrect": "10/10",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "1",
+          "expected": "Alexanderplatz 1, 10178 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Alexanderplatz 1, 10178 Berlin [2]",
+          "flag": null
+        },
+        {
+          "line": "2",
+          "expected": "Torstraße 125, 10119 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Torstraße 125, 10119 Berlin [3]",
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Kastanienallee 12, 10435 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Kastanienallee 12, 10435 Berlin [2]",
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Oranienstraße 25, 10999 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Oranienstraße 25, 10999 Berlin [1]",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Bergmannstraße 15, 10961 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Bergmannstraße 15, 10961 Berlin [1] note=\"klingeln\"",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Schönhauser Allee 36, 10435 Berlin [4] flag=no",
+          "match": "exact",
+          "actual": "Schönhauser Allee 36, 10435 Berlin [4] note=\"Abstellgenehmigung Garage\"",
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Karl-Marx-Allee 90, 10243 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Karl-Marx-Allee 90, 10243 Berlin [3]",
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Hauptstraße 5, 10827 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Hauptstraße 5, 10827 Berlin [2] note=\"Hinterhaus, klingeln\"",
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Marienplatz 8, 80331 München [1] flag=no",
+          "match": "exact",
+          "actual": "Marienplatz 8, 80331 München [1]",
+          "flag": null
+        },
+        {
+          "line": "10",
+          "expected": "Leopoldstraße 50, 80802 München [5] flag=no",
+          "match": "exact",
+          "actual": "Leopoldstraße 50, 80802 München [5] note=\"bei Nachbarn abgeben\"",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Alexanderplatz 1, 10178 Berlin",
+          "parcels": 2,
+          "flag": null,
+          "norm": "alexanderplatz 1 10178 berlin"
+        },
+        {
+          "address": "Torstraße 125, 10119 Berlin",
+          "parcels": 3,
+          "flag": null,
+          "norm": "torstr 125 10119 berlin"
+        },
+        {
+          "address": "Kastanienallee 12, 10435 Berlin",
+          "parcels": 2,
+          "flag": null,
+          "norm": "kastanienallee 12 10435 berlin"
+        },
+        {
+          "address": "Oranienstraße 25, 10999 Berlin",
+          "parcels": 1,
+          "flag": null,
+          "norm": "oranienstr 25 10999 berlin"
+        },
+        {
+          "address": "Bergmannstraße 15, 10961 Berlin",
+          "parcels": 1,
+          "note": "klingeln",
+          "flag": null,
+          "norm": "bergmannstr 15 10961 berlin"
+        },
+        {
+          "address": "Schönhauser Allee 36, 10435 Berlin",
+          "parcels": 4,
+          "note": "Abstellgenehmigung Garage",
+          "flag": null,
+          "norm": "schoenhauser allee 36 10435 berlin"
+        },
+        {
+          "address": "Karl-Marx-Allee 90, 10243 Berlin",
+          "parcels": 3,
+          "flag": null,
+          "norm": "karl marx allee 90 10243 berlin"
+        },
+        {
+          "address": "Hauptstraße 5, 10827 Berlin",
+          "parcels": 2,
+          "note": "Hinterhaus, klingeln",
+          "flag": null,
+          "norm": "hauptstr 5 10827 berlin"
+        },
+        {
+          "address": "Marienplatz 8, 80331 München",
+          "parcels": 1,
+          "flag": null,
+          "norm": "marienplatz 8 80331 muenchen"
+        },
+        {
+          "address": "Leopoldstraße 50, 80802 München",
+          "parcels": 5,
+          "note": "bei Nachbarn abgeben",
+          "flag": null,
+          "norm": "leopoldstr 50 80802 muenchen"
+        }
+      ]
+    },
+    {
+      "case": "02 paste",
+      "ms": 6,
+      "expected": {
+        "stops": 8,
+        "parcels": 13
+      },
+      "actual": {
+        "rawLines": 8,
+        "stops": 8,
+        "parcels": 13,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "8/8 (8 exact)",
+      "parcelsCorrect": "8/8",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "3",
+          "expected": "Warschauer Straße 33,  Berlin (implied) [2] flag=no",
+          "match": "exact",
+          "actual": "Warschauer Str. 33 [2]",
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Boxhagener Straße 20,  Berlin (implied) [3] flag=no",
+          "match": "exact",
+          "actual": "Boxhagener Straße 20 [3]",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Kollwitzstraße 40, 10405 Berlin (implied) [1] flag=no",
+          "match": "exact",
+          "actual": "Kollwitzstr. 40, 10405 [1]",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Danziger Straße 60,  Berlin (implied) [1] flag=no",
+          "match": "exact",
+          "actual": "Danziger Straße 60 [1] note=\"Hinterhof\"",
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Prenzlauer Allee 80, 10405 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Prenzlauer Allee 80, 10405 Berlin [2]",
+          "flag": null
+        },
+        {
+          "line": "10",
+          "expected": "Invalidenstraße 50,  Berlin (implied) [1] flag=no",
+          "match": "exact",
+          "actual": "Invalidenstraße 50 [1] note=\"zw. 9-10 Uhr!!\"",
+          "flag": null
+        },
+        {
+          "line": "11",
+          "expected": "Brunnenstraße 10, 10119 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Brunnenstraße 10, 10119 Berlin [1] note=\"klingeln\"",
+          "flag": null
+        },
+        {
+          "line": "12",
+          "expected": "Weinmeisterstraße 5,  Berlin (implied) [2] flag=no",
+          "match": "exact",
+          "actual": "Weinmeisterstr 5 [2]",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Warschauer Str. 33",
+          "parcels": 2,
+          "flag": null,
+          "norm": "warschauer str 33"
+        },
+        {
+          "address": "Boxhagener Straße 20",
+          "parcels": 3,
+          "flag": null,
+          "norm": "boxhagener str 20"
+        },
+        {
+          "address": "Kollwitzstr. 40, 10405",
+          "parcels": 1,
+          "flag": null,
+          "norm": "kollwitzstr 40 10405"
+        },
+        {
+          "address": "Danziger Straße 60",
+          "parcels": 1,
+          "note": "Hinterhof",
+          "flag": null,
+          "norm": "danziger str 60"
+        },
+        {
+          "address": "Prenzlauer Allee 80, 10405 Berlin",
+          "parcels": 2,
+          "flag": null,
+          "norm": "prenzlauer allee 80 10405 berlin"
+        },
+        {
+          "address": "Invalidenstraße 50",
+          "parcels": 1,
+          "note": "zw. 9-10 Uhr!!",
+          "flag": null,
+          "norm": "invalidenstr 50"
+        },
+        {
+          "address": "Brunnenstraße 10, 10119 Berlin",
+          "parcels": 1,
+          "note": "klingeln",
+          "flag": null,
+          "norm": "brunnenstr 10 10119 berlin"
+        },
+        {
+          "address": "Weinmeisterstr 5",
+          "parcels": 2,
+          "flag": null,
+          "norm": "weinmeisterstr 5"
+        }
+      ]
+    },
+    {
+      "case": "03 csv ,",
+      "ms": 8,
+      "expected": {
+        "stops": 20,
+        "parcels": 37
+      },
+      "actual": {
+        "rawLines": 20,
+        "stops": 20,
+        "parcels": 37,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "20/20 (20 exact)",
+      "parcelsCorrect": "20/20",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "2",
+          "expected": "Alexanderplatz 1, 10178 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Alexanderplatz 1, 10178 Berlin [2] note=\"Anna Testmann; Bitte klingeln, 3. OG\"",
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Torstraße 125, 10119 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Torstraße 125, 10119 Berlin [1] note=\"Ben Beispiel\"",
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Kastanienallee 12a, 10435 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Kastanienallee 12a, 10435 Berlin [3] note=\"Clara Probegut; Abstellgenehmigung Garage\"",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Schönhauser Allee 36, 10435 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Schönhauser Allee 36, 10435 Berlin [1] note=\"David Fiktiva\"",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Oranienstraße 25, 10999 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Oranienstraße 25, 10999 Berlin [2] note=\"Ella Musterfrau; Hinterhaus\"",
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Bergmannstraße 15, 10961 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Bergmannstraße 15, 10961 Berlin [1] note=\"Finn Exempla\"",
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Kurfürstendamm 21, 10719 Berlin [4] flag=no",
+          "match": "exact",
+          "actual": "Kurfürstendamm 21, 10719 Berlin [4] note=\"Greta Platzhalter; Empfang, nicht vor 9 Uhr\"",
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Müllerstraße 30, 13353 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Müllerstraße 30, 13353 Berlin [1] note=\"Hannes Mustermann\"",
+          "flag": null
+        },
+        {
+          "line": "10",
+          "expected": "Kollwitzstraße 40, 10405 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Kollwitzstraße 40, 10405 Berlin [2] note=\"Ida Blindtext; Nachbar Nr. 12\"",
+          "flag": null
+        },
+        {
+          "line": "11",
+          "expected": "Sonnenallee 50, 12045 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Sonnenallee 50, 12045 Berlin [1] note=\"Jonas Demohaus\"",
+          "flag": null
+        },
+        {
+          "line": "12",
+          "expected": "Marienplatz 8, 80331 München [2] flag=no",
+          "match": "exact",
+          "actual": "Marienplatz 8, 80331 München [2] note=\"Kira Testmann\"",
+          "flag": null
+        },
+        {
+          "line": "13",
+          "expected": "Leopoldstraße 50, 80802 München [1] flag=no",
+          "match": "exact",
+          "actual": "Leopoldstraße 50, 80802 München [1] note=\"Lukas Beispiel; klingeln\"",
+          "flag": null
+        },
+        {
+          "line": "14",
+          "expected": "Sendlinger Straße 20, 80331 München [3] flag=no",
+          "match": "exact",
+          "actual": "Sendlinger Straße 20, 80331 München [3] note=\"Mia Probegut\"",
+          "flag": null
+        },
+        {
+          "line": "15",
+          "expected": "Türkenstraße 40, 80799 München [1] flag=no",
+          "match": "exact",
+          "actual": "Türkenstraße 40, 80799 München [1] note=\"Noah Fiktiva; Briefkasten zu klein, an Tür\"",
+          "flag": null
+        },
+        {
+          "line": "16",
+          "expected": "Schellingstraße 30, 80799 München [2] flag=no",
+          "match": "exact",
+          "actual": "Schellingstraße 30, 80799 München [2] note=\"Olga Musterfrau\"",
+          "flag": null
+        },
+        {
+          "line": "17",
+          "expected": "Maximilianstraße 15, 80539 München [1] flag=no",
+          "match": "exact",
+          "actual": "Maximilianstraße 15, 80539 München [1] note=\"Paul Exempla\"",
+          "flag": null
+        },
+        {
+          "line": "18",
+          "expected": "Rosenheimer Straße 30, 81669 München [5] flag=no",
+          "match": "exact",
+          "actual": "Rosenheimer Straße 30, 81669 München [5] note=\"Rosa Platzhalter; Rampe hinten\"",
+          "flag": null
+        },
+        {
+          "line": "19",
+          "expected": "Lindwurmstraße 50, 80337 München [1] flag=no",
+          "match": "exact",
+          "actual": "Lindwurmstraße 50, 80337 München [1] note=\"Sami Mustermann\"",
+          "flag": null
+        },
+        {
+          "line": "20",
+          "expected": "Augustenstraße 20, 80333 München [2] flag=no",
+          "match": "exact",
+          "actual": "Augustenstraße 20, 80333 München [2] note=\"Tilda Blindtext; Abholstation, Code folgt\"",
+          "flag": null
+        },
+        {
+          "line": "21",
+          "expected": "Dachauer Straße 25, 80335 München [1] flag=no",
+          "match": "exact",
+          "actual": "Dachauer Straße 25, 80335 München [1] note=\"Vito Demohaus\"",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Alexanderplatz 1, 10178 Berlin",
+          "parcels": 2,
+          "note": "Anna Testmann; Bitte klingeln, 3. OG",
+          "flag": null,
+          "norm": "alexanderplatz 1 10178 berlin"
+        },
+        {
+          "address": "Torstraße 125, 10119 Berlin",
+          "parcels": 1,
+          "note": "Ben Beispiel",
+          "flag": null,
+          "norm": "torstr 125 10119 berlin"
+        },
+        {
+          "address": "Kastanienallee 12a, 10435 Berlin",
+          "parcels": 3,
+          "note": "Clara Probegut; Abstellgenehmigung Garage",
+          "flag": null,
+          "norm": "kastanienallee 12a 10435 berlin"
+        },
+        {
+          "address": "Schönhauser Allee 36, 10435 Berlin",
+          "parcels": 1,
+          "note": "David Fiktiva",
+          "flag": null,
+          "norm": "schoenhauser allee 36 10435 berlin"
+        },
+        {
+          "address": "Oranienstraße 25, 10999 Berlin",
+          "parcels": 2,
+          "note": "Ella Musterfrau; Hinterhaus",
+          "flag": null,
+          "norm": "oranienstr 25 10999 berlin"
+        },
+        {
+          "address": "Bergmannstraße 15, 10961 Berlin",
+          "parcels": 1,
+          "note": "Finn Exempla",
+          "flag": null,
+          "norm": "bergmannstr 15 10961 berlin"
+        },
+        {
+          "address": "Kurfürstendamm 21, 10719 Berlin",
+          "parcels": 4,
+          "note": "Greta Platzhalter; Empfang, nicht vor 9 Uhr",
+          "flag": null,
+          "norm": "kurfuerstendamm 21 10719 berlin"
+        },
+        {
+          "address": "Müllerstraße 30, 13353 Berlin",
+          "parcels": 1,
+          "note": "Hannes Mustermann",
+          "flag": null,
+          "norm": "muellerstr 30 13353 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 40, 10405 Berlin",
+          "parcels": 2,
+          "note": "Ida Blindtext; Nachbar Nr. 12",
+          "flag": null,
+          "norm": "kollwitzstr 40 10405 berlin"
+        },
+        {
+          "address": "Sonnenallee 50, 12045 Berlin",
+          "parcels": 1,
+          "note": "Jonas Demohaus",
+          "flag": null,
+          "norm": "sonnenallee 50 12045 berlin"
+        },
+        {
+          "address": "Marienplatz 8, 80331 München",
+          "parcels": 2,
+          "note": "Kira Testmann",
+          "flag": null,
+          "norm": "marienplatz 8 80331 muenchen"
+        },
+        {
+          "address": "Leopoldstraße 50, 80802 München",
+          "parcels": 1,
+          "note": "Lukas Beispiel; klingeln",
+          "flag": null,
+          "norm": "leopoldstr 50 80802 muenchen"
+        },
+        {
+          "address": "Sendlinger Straße 20, 80331 München",
+          "parcels": 3,
+          "note": "Mia Probegut",
+          "flag": null,
+          "norm": "sendlinger str 20 80331 muenchen"
+        },
+        {
+          "address": "Türkenstraße 40, 80799 München",
+          "parcels": 1,
+          "note": "Noah Fiktiva; Briefkasten zu klein, an Tür",
+          "flag": null,
+          "norm": "tuerkenstr 40 80799 muenchen"
+        },
+        {
+          "address": "Schellingstraße 30, 80799 München",
+          "parcels": 2,
+          "note": "Olga Musterfrau",
+          "flag": null,
+          "norm": "schellingstr 30 80799 muenchen"
+        },
+        {
+          "address": "Maximilianstraße 15, 80539 München",
+          "parcels": 1,
+          "note": "Paul Exempla",
+          "flag": null,
+          "norm": "maximilianstr 15 80539 muenchen"
+        },
+        {
+          "address": "Rosenheimer Straße 30, 81669 München",
+          "parcels": 5,
+          "note": "Rosa Platzhalter; Rampe hinten",
+          "flag": null,
+          "norm": "rosenheimer str 30 81669 muenchen"
+        },
+        {
+          "address": "Lindwurmstraße 50, 80337 München",
+          "parcels": 1,
+          "note": "Sami Mustermann",
+          "flag": null,
+          "norm": "lindwurmstr 50 80337 muenchen"
+        },
+        {
+          "address": "Augustenstraße 20, 80333 München",
+          "parcels": 2,
+          "note": "Tilda Blindtext; Abholstation, Code folgt",
+          "flag": null,
+          "norm": "augustenstr 20 80333 muenchen"
+        },
+        {
+          "address": "Dachauer Straße 25, 80335 München",
+          "parcels": 1,
+          "note": "Vito Demohaus",
+          "flag": null,
+          "norm": "dachauer str 25 80335 muenchen"
+        }
+      ]
+    },
+    {
+      "case": "03 csv ;",
+      "ms": 2,
+      "expected": {
+        "stops": 20,
+        "parcels": 37
+      },
+      "actual": {
+        "rawLines": 20,
+        "stops": 20,
+        "parcels": 37,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "20/20 (20 exact)",
+      "parcelsCorrect": "20/20",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "2",
+          "expected": "Alexanderplatz 1, 10178 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Alexanderplatz 1, 10178 Berlin [2] note=\"Anna Testmann; Bitte klingeln, 3. OG\"",
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Torstraße 125, 10119 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Torstraße 125, 10119 Berlin [1] note=\"Ben Beispiel\"",
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Kastanienallee 12a, 10435 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Kastanienallee 12a, 10435 Berlin [3] note=\"Clara Probegut; Abstellgenehmigung Garage\"",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Schönhauser Allee 36, 10435 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Schönhauser Allee 36, 10435 Berlin [1] note=\"David Fiktiva\"",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Oranienstraße 25, 10999 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Oranienstraße 25, 10999 Berlin [2] note=\"Ella Musterfrau; Hinterhaus\"",
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Bergmannstraße 15, 10961 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Bergmannstraße 15, 10961 Berlin [1] note=\"Finn Exempla\"",
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Kurfürstendamm 21, 10719 Berlin [4] flag=no",
+          "match": "exact",
+          "actual": "Kurfürstendamm 21, 10719 Berlin [4] note=\"Greta Platzhalter; Empfang, nicht vor 9 Uhr\"",
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Müllerstraße 30, 13353 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Müllerstraße 30, 13353 Berlin [1] note=\"Hannes Mustermann\"",
+          "flag": null
+        },
+        {
+          "line": "10",
+          "expected": "Kollwitzstraße 40, 10405 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Kollwitzstraße 40, 10405 Berlin [2] note=\"Ida Blindtext; Nachbar Nr. 12\"",
+          "flag": null
+        },
+        {
+          "line": "11",
+          "expected": "Sonnenallee 50, 12045 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Sonnenallee 50, 12045 Berlin [1] note=\"Jonas Demohaus\"",
+          "flag": null
+        },
+        {
+          "line": "12",
+          "expected": "Marienplatz 8, 80331 München [2] flag=no",
+          "match": "exact",
+          "actual": "Marienplatz 8, 80331 München [2] note=\"Kira Testmann\"",
+          "flag": null
+        },
+        {
+          "line": "13",
+          "expected": "Leopoldstraße 50, 80802 München [1] flag=no",
+          "match": "exact",
+          "actual": "Leopoldstraße 50, 80802 München [1] note=\"Lukas Beispiel; klingeln\"",
+          "flag": null
+        },
+        {
+          "line": "14",
+          "expected": "Sendlinger Straße 20, 80331 München [3] flag=no",
+          "match": "exact",
+          "actual": "Sendlinger Straße 20, 80331 München [3] note=\"Mia Probegut\"",
+          "flag": null
+        },
+        {
+          "line": "15",
+          "expected": "Türkenstraße 40, 80799 München [1] flag=no",
+          "match": "exact",
+          "actual": "Türkenstraße 40, 80799 München [1] note=\"Noah Fiktiva; Briefkasten zu klein, an Tür\"",
+          "flag": null
+        },
+        {
+          "line": "16",
+          "expected": "Schellingstraße 30, 80799 München [2] flag=no",
+          "match": "exact",
+          "actual": "Schellingstraße 30, 80799 München [2] note=\"Olga Musterfrau\"",
+          "flag": null
+        },
+        {
+          "line": "17",
+          "expected": "Maximilianstraße 15, 80539 München [1] flag=no",
+          "match": "exact",
+          "actual": "Maximilianstraße 15, 80539 München [1] note=\"Paul Exempla\"",
+          "flag": null
+        },
+        {
+          "line": "18",
+          "expected": "Rosenheimer Straße 30, 81669 München [5] flag=no",
+          "match": "exact",
+          "actual": "Rosenheimer Straße 30, 81669 München [5] note=\"Rosa Platzhalter; Rampe hinten\"",
+          "flag": null
+        },
+        {
+          "line": "19",
+          "expected": "Lindwurmstraße 50, 80337 München [1] flag=no",
+          "match": "exact",
+          "actual": "Lindwurmstraße 50, 80337 München [1] note=\"Sami Mustermann\"",
+          "flag": null
+        },
+        {
+          "line": "20",
+          "expected": "Augustenstraße 20, 80333 München [2] flag=no",
+          "match": "exact",
+          "actual": "Augustenstraße 20, 80333 München [2] note=\"Tilda Blindtext; Abholstation, Code folgt\"",
+          "flag": null
+        },
+        {
+          "line": "21",
+          "expected": "Dachauer Straße 25, 80335 München [1] flag=no",
+          "match": "exact",
+          "actual": "Dachauer Straße 25, 80335 München [1] note=\"Vito Demohaus\"",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Alexanderplatz 1, 10178 Berlin",
+          "parcels": 2,
+          "note": "Anna Testmann; Bitte klingeln, 3. OG",
+          "flag": null,
+          "norm": "alexanderplatz 1 10178 berlin"
+        },
+        {
+          "address": "Torstraße 125, 10119 Berlin",
+          "parcels": 1,
+          "note": "Ben Beispiel",
+          "flag": null,
+          "norm": "torstr 125 10119 berlin"
+        },
+        {
+          "address": "Kastanienallee 12a, 10435 Berlin",
+          "parcels": 3,
+          "note": "Clara Probegut; Abstellgenehmigung Garage",
+          "flag": null,
+          "norm": "kastanienallee 12a 10435 berlin"
+        },
+        {
+          "address": "Schönhauser Allee 36, 10435 Berlin",
+          "parcels": 1,
+          "note": "David Fiktiva",
+          "flag": null,
+          "norm": "schoenhauser allee 36 10435 berlin"
+        },
+        {
+          "address": "Oranienstraße 25, 10999 Berlin",
+          "parcels": 2,
+          "note": "Ella Musterfrau; Hinterhaus",
+          "flag": null,
+          "norm": "oranienstr 25 10999 berlin"
+        },
+        {
+          "address": "Bergmannstraße 15, 10961 Berlin",
+          "parcels": 1,
+          "note": "Finn Exempla",
+          "flag": null,
+          "norm": "bergmannstr 15 10961 berlin"
+        },
+        {
+          "address": "Kurfürstendamm 21, 10719 Berlin",
+          "parcels": 4,
+          "note": "Greta Platzhalter; Empfang, nicht vor 9 Uhr",
+          "flag": null,
+          "norm": "kurfuerstendamm 21 10719 berlin"
+        },
+        {
+          "address": "Müllerstraße 30, 13353 Berlin",
+          "parcels": 1,
+          "note": "Hannes Mustermann",
+          "flag": null,
+          "norm": "muellerstr 30 13353 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 40, 10405 Berlin",
+          "parcels": 2,
+          "note": "Ida Blindtext; Nachbar Nr. 12",
+          "flag": null,
+          "norm": "kollwitzstr 40 10405 berlin"
+        },
+        {
+          "address": "Sonnenallee 50, 12045 Berlin",
+          "parcels": 1,
+          "note": "Jonas Demohaus",
+          "flag": null,
+          "norm": "sonnenallee 50 12045 berlin"
+        },
+        {
+          "address": "Marienplatz 8, 80331 München",
+          "parcels": 2,
+          "note": "Kira Testmann",
+          "flag": null,
+          "norm": "marienplatz 8 80331 muenchen"
+        },
+        {
+          "address": "Leopoldstraße 50, 80802 München",
+          "parcels": 1,
+          "note": "Lukas Beispiel; klingeln",
+          "flag": null,
+          "norm": "leopoldstr 50 80802 muenchen"
+        },
+        {
+          "address": "Sendlinger Straße 20, 80331 München",
+          "parcels": 3,
+          "note": "Mia Probegut",
+          "flag": null,
+          "norm": "sendlinger str 20 80331 muenchen"
+        },
+        {
+          "address": "Türkenstraße 40, 80799 München",
+          "parcels": 1,
+          "note": "Noah Fiktiva; Briefkasten zu klein, an Tür",
+          "flag": null,
+          "norm": "tuerkenstr 40 80799 muenchen"
+        },
+        {
+          "address": "Schellingstraße 30, 80799 München",
+          "parcels": 2,
+          "note": "Olga Musterfrau",
+          "flag": null,
+          "norm": "schellingstr 30 80799 muenchen"
+        },
+        {
+          "address": "Maximilianstraße 15, 80539 München",
+          "parcels": 1,
+          "note": "Paul Exempla",
+          "flag": null,
+          "norm": "maximilianstr 15 80539 muenchen"
+        },
+        {
+          "address": "Rosenheimer Straße 30, 81669 München",
+          "parcels": 5,
+          "note": "Rosa Platzhalter; Rampe hinten",
+          "flag": null,
+          "norm": "rosenheimer str 30 81669 muenchen"
+        },
+        {
+          "address": "Lindwurmstraße 50, 80337 München",
+          "parcels": 1,
+          "note": "Sami Mustermann",
+          "flag": null,
+          "norm": "lindwurmstr 50 80337 muenchen"
+        },
+        {
+          "address": "Augustenstraße 20, 80333 München",
+          "parcels": 2,
+          "note": "Tilda Blindtext; Abholstation, Code folgt",
+          "flag": null,
+          "norm": "augustenstr 20 80333 muenchen"
+        },
+        {
+          "address": "Dachauer Straße 25, 80335 München",
+          "parcels": 1,
+          "note": "Vito Demohaus",
+          "flag": null,
+          "norm": "dachauer str 25 80335 muenchen"
+        }
+      ]
+    },
+    {
+      "case": "04 xlsx",
+      "ms": 46,
+      "expected": {
+        "stops": 23,
+        "parcels": 39
+      },
+      "actual": {
+        "rawLines": 25,
+        "stops": 23,
+        "parcels": 39,
+        "flagged": 0,
+        "merged": 2
+      },
+      "addressesFound": "25/25 (25 exact)",
+      "parcelsCorrect": "21/25",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "4",
+          "expected": "Hauptstr. 5, 10827 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Hauptstr. 5, 10827 Berlin [3] note=\"David Fiktiva; Hinterhaus; Olga Musterfrau; zweites Paket, gleicher Empfänger\"",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Akazienstraße 10, 10823 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Akazienstraße 10, 10823 Berlin [1] note=\"Ella Musterfrau\"",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Goltzstraße 15, 10781 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Goltzstraße 15, 10781 Berlin [3] note=\"Finn Exempla\"",
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Potsdamer Straße 100, 10785 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Potsdamer Straße 100, 10785 Berlin [1] note=\"Greta Platzhalter; Laden, bis 18 Uhr\"",
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Bergmannstraße 15, 10961 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Bergmannstraße 15, 10961 Berlin [3] note=\"Hannes Mustermann; Sami Mustermann\"",
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Gneisenaustraße 20, 10961 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Gneisenaustraße 20, 10961 Berlin [1] note=\"Ida Blindtext\"",
+          "flag": null
+        },
+        {
+          "line": "10",
+          "expected": "Oranienstraße 25, 10999 Berlin [4] flag=no",
+          "match": "exact",
+          "actual": "Oranienstraße 25, 10999 Berlin [4] note=\"Jonas Demohaus\"",
+          "flag": null
+        },
+        {
+          "line": "11",
+          "expected": "Adalbertstraße 10, 10999 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Adalbertstraße 10, 10999 Berlin [1] note=\"Kira Testmann; klingeln\"",
+          "flag": null
+        },
+        {
+          "line": "12",
+          "expected": "Kurfürstendamm 21, 10719 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Kurfürstendamm 21, 10719 Berlin [2] note=\"Lukas Beispiel\"",
+          "flag": null
+        },
+        {
+          "line": "13",
+          "expected": "Kantstraße 30, 10623 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Kantstraße 30, 10623 Berlin [1] note=\"Mia Probegut\"",
+          "flag": null
+        },
+        {
+          "line": "14",
+          "expected": "Wilmersdorfer Straße 46, 10627 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Wilmersdorfer Straße 46, 10627 Berlin [1] note=\"Noah Fiktiva\"",
+          "flag": null
+        },
+        {
+          "line": "15",
+          "expected": "Hauptstraße 5, 10827 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Hauptstr. 5, 10827 Berlin [3] note=\"David Fiktiva; Hinterhaus; Olga Musterfrau; zweites Paket, gleicher Empfänger\"",
+          "flag": null
+        },
+        {
+          "line": "16",
+          "expected": "Sonnenallee 50, 12045 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Sonnenallee 50, 12045 Berlin [2] note=\"Paul Exempla\"",
+          "flag": null
+        },
+        {
+          "line": "17",
+          "expected": "Friedrichstraße 43, 10117 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Friedrichstraße 43, 10117 Berlin [1] note=\"Rosa Platzhalter\"",
+          "flag": null
+        },
+        {
+          "line": "18",
+          "expected": "Bergmannstrasse 15, 10961 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Bergmannstraße 15, 10961 Berlin [3] note=\"Hannes Mustermann; Sami Mustermann\"",
+          "flag": null
+        },
+        {
+          "line": "19",
+          "expected": "Rosenthaler Straße 40, 10178 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Rosenthaler Straße 40, 10178 Berlin [2] note=\"Tilda Blindtext\"",
+          "flag": null
+        },
+        {
+          "line": "20",
+          "expected": "Weinmeisterstraße 5, 10178 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Weinmeisterstraße 5, 10178 Berlin [1] note=\"Vito Demohaus\"",
+          "flag": null
+        },
+        {
+          "line": "21",
+          "expected": "Torstraße 125, 10119 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Torstraße 125, 10119 Berlin [3] note=\"Anna Testmann\"",
+          "flag": null
+        },
+        {
+          "line": "22",
+          "expected": "Brunnenstraße 10, 10119 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Brunnenstraße 10, 10119 Berlin [1] note=\"Ben Beispiel\"",
+          "flag": null
+        },
+        {
+          "line": "23",
+          "expected": "Invalidenstraße 50, 10115 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Invalidenstraße 50, 10115 Berlin [1] note=\"Clara Probegut; Pforte\"",
+          "flag": null
+        },
+        {
+          "line": "24",
+          "expected": "Müllerstraße 30, 13353 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Müllerstraße 30, 13353 Berlin [2] note=\"David Fiktiva\"",
+          "flag": null
+        },
+        {
+          "line": "25",
+          "expected": "Warschauer Straße 33, 10243 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Warschauer Straße 33, 10243 Berlin [1] note=\"Ella Musterfrau\"",
+          "flag": null
+        },
+        {
+          "line": "26",
+          "expected": "Boxhagener Straße 20, 10245 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Boxhagener Straße 20, 10245 Berlin [2] note=\"Finn Exempla\"",
+          "flag": null
+        },
+        {
+          "line": "27",
+          "expected": "Greifswalder Straße 20, 10405 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Greifswalder Straße 20, 10405 Berlin [1] note=\"Greta Platzhalter\"",
+          "flag": null
+        },
+        {
+          "line": "28",
+          "expected": "Prenzlauer Allee 80, 10405 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Prenzlauer Allee 80, 10405 Berlin [1] note=\"Hannes Mustermann\"",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Hauptstr. 5, 10827 Berlin",
+          "parcels": 3,
+          "note": "David Fiktiva; Hinterhaus; Olga Musterfrau; zweites Paket, gleicher Empfänger",
+          "flag": null,
+          "norm": "hauptstr 5 10827 berlin"
+        },
+        {
+          "address": "Akazienstraße 10, 10823 Berlin",
+          "parcels": 1,
+          "note": "Ella Musterfrau",
+          "flag": null,
+          "norm": "akazienstr 10 10823 berlin"
+        },
+        {
+          "address": "Goltzstraße 15, 10781 Berlin",
+          "parcels": 3,
+          "note": "Finn Exempla",
+          "flag": null,
+          "norm": "goltzstr 15 10781 berlin"
+        },
+        {
+          "address": "Potsdamer Straße 100, 10785 Berlin",
+          "parcels": 1,
+          "note": "Greta Platzhalter; Laden, bis 18 Uhr",
+          "flag": null,
+          "norm": "potsdamer str 100 10785 berlin"
+        },
+        {
+          "address": "Bergmannstraße 15, 10961 Berlin",
+          "parcels": 3,
+          "note": "Hannes Mustermann; Sami Mustermann",
+          "flag": null,
+          "norm": "bergmannstr 15 10961 berlin"
+        },
+        {
+          "address": "Gneisenaustraße 20, 10961 Berlin",
+          "parcels": 1,
+          "note": "Ida Blindtext",
+          "flag": null,
+          "norm": "gneisenaustr 20 10961 berlin"
+        },
+        {
+          "address": "Oranienstraße 25, 10999 Berlin",
+          "parcels": 4,
+          "note": "Jonas Demohaus",
+          "flag": null,
+          "norm": "oranienstr 25 10999 berlin"
+        },
+        {
+          "address": "Adalbertstraße 10, 10999 Berlin",
+          "parcels": 1,
+          "note": "Kira Testmann; klingeln",
+          "flag": null,
+          "norm": "adalbertstr 10 10999 berlin"
+        },
+        {
+          "address": "Kurfürstendamm 21, 10719 Berlin",
+          "parcels": 2,
+          "note": "Lukas Beispiel",
+          "flag": null,
+          "norm": "kurfuerstendamm 21 10719 berlin"
+        },
+        {
+          "address": "Kantstraße 30, 10623 Berlin",
+          "parcels": 1,
+          "note": "Mia Probegut",
+          "flag": null,
+          "norm": "kantstr 30 10623 berlin"
+        },
+        {
+          "address": "Wilmersdorfer Straße 46, 10627 Berlin",
+          "parcels": 1,
+          "note": "Noah Fiktiva",
+          "flag": null,
+          "norm": "wilmersdorfer str 46 10627 berlin"
+        },
+        {
+          "address": "Sonnenallee 50, 12045 Berlin",
+          "parcels": 2,
+          "note": "Paul Exempla",
+          "flag": null,
+          "norm": "sonnenallee 50 12045 berlin"
+        },
+        {
+          "address": "Friedrichstraße 43, 10117 Berlin",
+          "parcels": 1,
+          "note": "Rosa Platzhalter",
+          "flag": null,
+          "norm": "friedrichstr 43 10117 berlin"
+        },
+        {
+          "address": "Rosenthaler Straße 40, 10178 Berlin",
+          "parcels": 2,
+          "note": "Tilda Blindtext",
+          "flag": null,
+          "norm": "rosenthaler str 40 10178 berlin"
+        },
+        {
+          "address": "Weinmeisterstraße 5, 10178 Berlin",
+          "parcels": 1,
+          "note": "Vito Demohaus",
+          "flag": null,
+          "norm": "weinmeisterstr 5 10178 berlin"
+        },
+        {
+          "address": "Torstraße 125, 10119 Berlin",
+          "parcels": 3,
+          "note": "Anna Testmann",
+          "flag": null,
+          "norm": "torstr 125 10119 berlin"
+        },
+        {
+          "address": "Brunnenstraße 10, 10119 Berlin",
+          "parcels": 1,
+          "note": "Ben Beispiel",
+          "flag": null,
+          "norm": "brunnenstr 10 10119 berlin"
+        },
+        {
+          "address": "Invalidenstraße 50, 10115 Berlin",
+          "parcels": 1,
+          "note": "Clara Probegut; Pforte",
+          "flag": null,
+          "norm": "invalidenstr 50 10115 berlin"
+        },
+        {
+          "address": "Müllerstraße 30, 13353 Berlin",
+          "parcels": 2,
+          "note": "David Fiktiva",
+          "flag": null,
+          "norm": "muellerstr 30 13353 berlin"
+        },
+        {
+          "address": "Warschauer Straße 33, 10243 Berlin",
+          "parcels": 1,
+          "note": "Ella Musterfrau",
+          "flag": null,
+          "norm": "warschauer str 33 10243 berlin"
+        },
+        {
+          "address": "Boxhagener Straße 20, 10245 Berlin",
+          "parcels": 2,
+          "note": "Finn Exempla",
+          "flag": null,
+          "norm": "boxhagener str 20 10245 berlin"
+        },
+        {
+          "address": "Greifswalder Straße 20, 10405 Berlin",
+          "parcels": 1,
+          "note": "Greta Platzhalter",
+          "flag": null,
+          "norm": "greifswalder str 20 10405 berlin"
+        },
+        {
+          "address": "Prenzlauer Allee 80, 10405 Berlin",
+          "parcels": 1,
+          "note": "Hannes Mustermann",
+          "flag": null,
+          "norm": "prenzlauer allee 80 10405 berlin"
+        }
+      ]
+    },
+    {
+      "case": "05a docx",
+      "ms": 72,
+      "expected": {
+        "stops": 8,
+        "parcels": 13
+      },
+      "actual": {
+        "rawLines": 8,
+        "stops": 8,
+        "parcels": 13,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "8/8 (8 exact)",
+      "parcelsCorrect": "8/8",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "2",
+          "expected": "Rosenheimer Straße 30, 81669 München [2] flag=no",
+          "match": "exact",
+          "actual": "Rosenheimer Straße 30, 81669 München [2]",
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Lindwurmstraße 50, 80337 München [1] flag=no",
+          "match": "exact",
+          "actual": "Lindwurmstraße 50, 80337 München [1] note=\"Hinterhof\"",
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Dachauer Straße 25, 80335 München [3] flag=no",
+          "match": "exact",
+          "actual": "Dachauer Straße 25, 80335 München [3]",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Augustenstraße 20, 80333 München [2] flag=no",
+          "match": "exact",
+          "actual": "Augustenstraße 20, 80333 München [2]",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Maximilianstraße 15, 80539 München [1] flag=no",
+          "match": "exact",
+          "actual": "Maximilianstraße 15, 80539 München [1]",
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Schellingstraße 30, 80799 München [1] flag=no",
+          "match": "exact",
+          "actual": "Schellingstraße 30, 80799 München [1] note=\"klingeln\"",
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Hohenzollernstraße 60, 80801 München [2] flag=no",
+          "match": "exact",
+          "actual": "Hohenzollernstraße 60, 80801 München [2]",
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Türkenstraße 40, 80799 München [1] flag=no",
+          "match": "exact",
+          "actual": "Türkenstraße 40, 80799 München [1]",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Rosenheimer Straße 30, 81669 München",
+          "parcels": 2,
+          "flag": null,
+          "norm": "rosenheimer str 30 81669 muenchen"
+        },
+        {
+          "address": "Lindwurmstraße 50, 80337 München",
+          "parcels": 1,
+          "note": "Hinterhof",
+          "flag": null,
+          "norm": "lindwurmstr 50 80337 muenchen"
+        },
+        {
+          "address": "Dachauer Straße 25, 80335 München",
+          "parcels": 3,
+          "flag": null,
+          "norm": "dachauer str 25 80335 muenchen"
+        },
+        {
+          "address": "Augustenstraße 20, 80333 München",
+          "parcels": 2,
+          "flag": null,
+          "norm": "augustenstr 20 80333 muenchen"
+        },
+        {
+          "address": "Maximilianstraße 15, 80539 München",
+          "parcels": 1,
+          "flag": null,
+          "norm": "maximilianstr 15 80539 muenchen"
+        },
+        {
+          "address": "Schellingstraße 30, 80799 München",
+          "parcels": 1,
+          "note": "klingeln",
+          "flag": null,
+          "norm": "schellingstr 30 80799 muenchen"
+        },
+        {
+          "address": "Hohenzollernstraße 60, 80801 München",
+          "parcels": 2,
+          "flag": null,
+          "norm": "hohenzollernstr 60 80801 muenchen"
+        },
+        {
+          "address": "Türkenstraße 40, 80799 München",
+          "parcels": 1,
+          "flag": null,
+          "norm": "tuerkenstr 40 80799 muenchen"
+        }
+      ]
+    },
+    {
+      "case": "05b docx",
+      "ms": 10,
+      "expected": {
+        "stops": 8,
+        "parcels": 15
+      },
+      "actual": {
+        "rawLines": 8,
+        "stops": 8,
+        "parcels": 15,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "8/8 (8 exact)",
+      "parcelsCorrect": "8/8",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "2",
+          "expected": "Friedrichstraße 43, 10117 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Friedrichstraße 43, 10117 Berlin [2] note=\"Finn Exempla; Empfang\"",
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Rosenthaler Straße 40, 10178 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Rosenthaler Straße 40, 10178 Berlin [1] note=\"Greta Platzhalter\"",
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Kastanienallee 12, 10435 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Kastanienallee 12, 10435 Berlin [3] note=\"Hannes Mustermann; klingeln\"",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Greifswalder Straße 20, 10405 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Greifswalder Straße 20, 10405 Berlin [1] note=\"Ida Blindtext\"",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Kantstraße 30, 10623 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Kantstraße 30, 10623 Berlin [2] note=\"Jonas Demohaus\"",
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Sendlinger Straße 20, 80331 München [1] flag=no",
+          "match": "exact",
+          "actual": "Sendlinger Straße 20, 80331 München [1] note=\"Kira Testmann; Hinterhaus\"",
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Kaufingerstraße 10, 80331 München [4] flag=no",
+          "match": "exact",
+          "actual": "Kaufingerstraße 10, 80331 München [4] note=\"Lukas Beispiel\"",
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Marienplatz 8, 80331 München [1] flag=no",
+          "match": "exact",
+          "actual": "Marienplatz 8, 80331 München [1] note=\"Mia Probegut; Abstellgenehmigung Garage\"",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Friedrichstraße 43, 10117 Berlin",
+          "parcels": 2,
+          "note": "Finn Exempla; Empfang",
+          "flag": null,
+          "norm": "friedrichstr 43 10117 berlin"
+        },
+        {
+          "address": "Rosenthaler Straße 40, 10178 Berlin",
+          "parcels": 1,
+          "note": "Greta Platzhalter",
+          "flag": null,
+          "norm": "rosenthaler str 40 10178 berlin"
+        },
+        {
+          "address": "Kastanienallee 12, 10435 Berlin",
+          "parcels": 3,
+          "note": "Hannes Mustermann; klingeln",
+          "flag": null,
+          "norm": "kastanienallee 12 10435 berlin"
+        },
+        {
+          "address": "Greifswalder Straße 20, 10405 Berlin",
+          "parcels": 1,
+          "note": "Ida Blindtext",
+          "flag": null,
+          "norm": "greifswalder str 20 10405 berlin"
+        },
+        {
+          "address": "Kantstraße 30, 10623 Berlin",
+          "parcels": 2,
+          "note": "Jonas Demohaus",
+          "flag": null,
+          "norm": "kantstr 30 10623 berlin"
+        },
+        {
+          "address": "Sendlinger Straße 20, 80331 München",
+          "parcels": 1,
+          "note": "Kira Testmann; Hinterhaus",
+          "flag": null,
+          "norm": "sendlinger str 20 80331 muenchen"
+        },
+        {
+          "address": "Kaufingerstraße 10, 80331 München",
+          "parcels": 4,
+          "note": "Lukas Beispiel",
+          "flag": null,
+          "norm": "kaufingerstr 10 80331 muenchen"
+        },
+        {
+          "address": "Marienplatz 8, 80331 München",
+          "parcels": 1,
+          "note": "Mia Probegut; Abstellgenehmigung Garage",
+          "flag": null,
+          "norm": "marienplatz 8 80331 muenchen"
+        }
+      ]
+    },
+    {
+      "case": "06 pdf",
+      "ms": 507,
+      "expected": {
+        "stops": 15,
+        "parcels": 26
+      },
+      "actual": {
+        "rawLines": 15,
+        "stops": 15,
+        "parcels": 26,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "15/15 (15 exact)",
+      "parcelsCorrect": "15/15",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "1",
+          "expected": "Alexanderplatz 1, 10178 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Alexanderplatz 1, 10178 Berlin [2] note=\"Ida Blindtext; Bürogebäude, Empfang\"",
+          "flag": null
+        },
+        {
+          "line": "2",
+          "expected": "Karl-Marx-Allee 90, 10243 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Karl-Marx-Allee 90, 10243 Berlin [1] note=\"Jonas Demohaus\"",
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Warschauer Straße 33, 10243 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Warschauer Straße 33, 10243 Berlin [3] note=\"Kira Testmann\"",
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Boxhagener Straße 20, 10245 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Boxhagener Straße 20, 10245 Berlin [1] note=\"Lukas Beispiel; klingeln\"",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Kollwitzstraße 40, 10405 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Kollwitzstraße 40, 10405 Berlin [2] note=\"Mia Probegut\"",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Danziger Straße 60, 10435 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Danziger Straße 60, 10435 Berlin [1] note=\"Noah Fiktiva; Hinterhof\"",
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Prenzlauer Allee 80, 10405 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Prenzlauer Allee 80, 10405 Berlin [1] note=\"Olga Musterfrau\"",
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Invalidenstraße 50, 10115 Berlin [4] flag=no",
+          "match": "exact",
+          "actual": "Invalidenstraße 50, 10115 Berlin [4] note=\"Paul Exempla; Pforte\"",
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Brunnenstraße 10, 10119 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Brunnenstraße 10, 10119 Berlin [1] note=\"Rosa Platzhalter\"",
+          "flag": null
+        },
+        {
+          "line": "10",
+          "expected": "Torstraße 125, 10119 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Torstraße 125, 10119 Berlin [2] note=\"Sami Mustermann\"",
+          "flag": null
+        },
+        {
+          "line": "11",
+          "expected": "Leopoldstraße 50, 80802 München [1] flag=no",
+          "match": "exact",
+          "actual": "Leopoldstraße 50, 80802 München [1] note=\"Tilda Blindtext\"",
+          "flag": null
+        },
+        {
+          "line": "12",
+          "expected": "Schellingstraße 30, 80799 München [2] flag=no",
+          "match": "exact",
+          "actual": "Schellingstraße 30, 80799 München [2] note=\"Vito Demohaus; Abstellgenehmigung\"",
+          "flag": null
+        },
+        {
+          "line": "13",
+          "expected": "Türkenstraße 40, 80799 München [1] flag=no",
+          "match": "exact",
+          "actual": "Türkenstraße 40, 80799 München [1] note=\"Anna Testmann\"",
+          "flag": null
+        },
+        {
+          "line": "14",
+          "expected": "Maximilianstraße 15, 80539 München [3] flag=no",
+          "match": "exact",
+          "actual": "Maximilianstraße 15, 80539 München [3] note=\"Ben Beispiel\"",
+          "flag": null
+        },
+        {
+          "line": "15",
+          "expected": "Marienplatz 8, 80331 München [1] flag=no",
+          "match": "exact",
+          "actual": "Marienplatz 8, 80331 München [1] note=\"Clara Probegut; Info-Schalter\"",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Alexanderplatz 1, 10178 Berlin",
+          "parcels": 2,
+          "note": "Ida Blindtext; Bürogebäude, Empfang",
+          "flag": null,
+          "norm": "alexanderplatz 1 10178 berlin"
+        },
+        {
+          "address": "Karl-Marx-Allee 90, 10243 Berlin",
+          "parcels": 1,
+          "note": "Jonas Demohaus",
+          "flag": null,
+          "norm": "karl marx allee 90 10243 berlin"
+        },
+        {
+          "address": "Warschauer Straße 33, 10243 Berlin",
+          "parcels": 3,
+          "note": "Kira Testmann",
+          "flag": null,
+          "norm": "warschauer str 33 10243 berlin"
+        },
+        {
+          "address": "Boxhagener Straße 20, 10245 Berlin",
+          "parcels": 1,
+          "note": "Lukas Beispiel; klingeln",
+          "flag": null,
+          "norm": "boxhagener str 20 10245 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 40, 10405 Berlin",
+          "parcels": 2,
+          "note": "Mia Probegut",
+          "flag": null,
+          "norm": "kollwitzstr 40 10405 berlin"
+        },
+        {
+          "address": "Danziger Straße 60, 10435 Berlin",
+          "parcels": 1,
+          "note": "Noah Fiktiva; Hinterhof",
+          "flag": null,
+          "norm": "danziger str 60 10435 berlin"
+        },
+        {
+          "address": "Prenzlauer Allee 80, 10405 Berlin",
+          "parcels": 1,
+          "note": "Olga Musterfrau",
+          "flag": null,
+          "norm": "prenzlauer allee 80 10405 berlin"
+        },
+        {
+          "address": "Invalidenstraße 50, 10115 Berlin",
+          "parcels": 4,
+          "note": "Paul Exempla; Pforte",
+          "flag": null,
+          "norm": "invalidenstr 50 10115 berlin"
+        },
+        {
+          "address": "Brunnenstraße 10, 10119 Berlin",
+          "parcels": 1,
+          "note": "Rosa Platzhalter",
+          "flag": null,
+          "norm": "brunnenstr 10 10119 berlin"
+        },
+        {
+          "address": "Torstraße 125, 10119 Berlin",
+          "parcels": 2,
+          "note": "Sami Mustermann",
+          "flag": null,
+          "norm": "torstr 125 10119 berlin"
+        },
+        {
+          "address": "Leopoldstraße 50, 80802 München",
+          "parcels": 1,
+          "note": "Tilda Blindtext",
+          "flag": null,
+          "norm": "leopoldstr 50 80802 muenchen"
+        },
+        {
+          "address": "Schellingstraße 30, 80799 München",
+          "parcels": 2,
+          "note": "Vito Demohaus; Abstellgenehmigung",
+          "flag": null,
+          "norm": "schellingstr 30 80799 muenchen"
+        },
+        {
+          "address": "Türkenstraße 40, 80799 München",
+          "parcels": 1,
+          "note": "Anna Testmann",
+          "flag": null,
+          "norm": "tuerkenstr 40 80799 muenchen"
+        },
+        {
+          "address": "Maximilianstraße 15, 80539 München",
+          "parcels": 3,
+          "note": "Ben Beispiel",
+          "flag": null,
+          "norm": "maximilianstr 15 80539 muenchen"
+        },
+        {
+          "address": "Marienplatz 8, 80331 München",
+          "parcels": 1,
+          "note": "Clara Probegut; Info-Schalter",
+          "flag": null,
+          "norm": "marienplatz 8 80331 muenchen"
+        }
+      ]
+    },
+    {
+      "case": "07 scan pdf",
+      "ms": 3918,
+      "engine": "This phone",
+      "expected": {
+        "stops": 10,
+        "parcels": 18
+      },
+      "actual": {
+        "rawLines": 10,
+        "stops": 10,
+        "parcels": 18,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "10/10 (9 exact)",
+      "parcelsCorrect": "10/10",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "2",
+          "expected": "Kantstraße 30, 10623 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Kantstraße 30, 10623 Berlin [2]",
+          "conf": 76,
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Wilmersdorfer Straße 46, 10627 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Wilmersdorfer Straße 46, 10627 Berlin [1]",
+          "conf": 94,
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Müllerstraße 30, 13353 Berlin [3] flag=no",
+          "match": "close(2)",
+          "actual": "Millerstraße 30, 13353 Berlin [3]",
+          "conf": 90,
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Adalbertstraße 10, 10999 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Adalbertstraße 10, 10999 Berlin [1]",
+          "conf": 94,
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Gneisenaustraße 20, 10961 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Gneisenaustraße 20, 10961 Berlin [2]",
+          "conf": 92,
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Akazienstraße 10, 10823 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Akazienstraße 10, 10823 Berlin [1]",
+          "conf": 83,
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Goltzstraße 15, 10781 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Goltzstraße 15, 10781 Berlin [1]",
+          "conf": 79,
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Potsdamer Straße 100, 10785 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Potsdamer Straße 100, 10785 Berlin [2]",
+          "conf": 81,
+          "flag": null
+        },
+        {
+          "line": "10",
+          "expected": "Rosenthaler Straße 40, 10178 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Rosenthaler Straße 40, 10178 Berlin [1]",
+          "conf": 81,
+          "flag": null
+        },
+        {
+          "line": "11",
+          "expected": "Weinmeisterstraße 5, 10178 Berlin [4] flag=no",
+          "match": "exact",
+          "actual": "Weinmeisterstraße 5, 10178 Berlin [4]",
+          "conf": 96,
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Kantstraße 30, 10623 Berlin",
+          "parcels": 2,
+          "confidence": 76,
+          "flag": null,
+          "norm": "kantstr 30 10623 berlin"
+        },
+        {
+          "address": "Wilmersdorfer Straße 46, 10627 Berlin",
+          "parcels": 1,
+          "confidence": 94,
+          "flag": null,
+          "norm": "wilmersdorfer str 46 10627 berlin"
+        },
+        {
+          "address": "Millerstraße 30, 13353 Berlin",
+          "parcels": 3,
+          "confidence": 90,
+          "flag": null,
+          "norm": "millerstr 30 13353 berlin"
+        },
+        {
+          "address": "Adalbertstraße 10, 10999 Berlin",
+          "parcels": 1,
+          "confidence": 94,
+          "flag": null,
+          "norm": "adalbertstr 10 10999 berlin"
+        },
+        {
+          "address": "Gneisenaustraße 20, 10961 Berlin",
+          "parcels": 2,
+          "confidence": 92,
+          "flag": null,
+          "norm": "gneisenaustr 20 10961 berlin"
+        },
+        {
+          "address": "Akazienstraße 10, 10823 Berlin",
+          "parcels": 1,
+          "confidence": 83,
+          "flag": null,
+          "norm": "akazienstr 10 10823 berlin"
+        },
+        {
+          "address": "Goltzstraße 15, 10781 Berlin",
+          "parcels": 1,
+          "confidence": 79,
+          "flag": null,
+          "norm": "goltzstr 15 10781 berlin"
+        },
+        {
+          "address": "Potsdamer Straße 100, 10785 Berlin",
+          "parcels": 2,
+          "confidence": 81,
+          "flag": null,
+          "norm": "potsdamer str 100 10785 berlin"
+        },
+        {
+          "address": "Rosenthaler Straße 40, 10178 Berlin",
+          "parcels": 1,
+          "confidence": 81,
+          "flag": null,
+          "norm": "rosenthaler str 40 10178 berlin"
+        },
+        {
+          "address": "Weinmeisterstraße 5, 10178 Berlin",
+          "parcels": 4,
+          "confidence": 96,
+          "flag": null,
+          "norm": "weinmeisterstr 5 10178 berlin"
+        }
+      ]
+    },
+    {
+      "case": "08 photo",
+      "ms": 2826,
+      "engine": "This phone",
+      "expected": {
+        "stops": 12,
+        "parcels": 23
+      },
+      "actual": {
+        "rawLines": 12,
+        "stops": 12,
+        "parcels": 23,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "12/12 (12 exact)",
+      "parcelsCorrect": "12/12",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "2",
+          "expected": "Alexanderplatz 1, 10178 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Alexanderplatz 1, 10178 Berlin [2]",
+          "conf": 79,
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Karl-Marx-Allee 90, 10243 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Karl-Marx-Allee 90, 10243 Berlin [1]",
+          "conf": 92,
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Torstraße 125, 10119 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Torstraße 125, 10119 Berlin [3]",
+          "conf": 89,
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Kastanienallee 12, 10435 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Kastanienallee 12, 10435 Berlin [1]",
+          "conf": 91,
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Oranienstraße 25, 10999 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Oranienstraße 25, 10999 Berlin [2]",
+          "conf": 90,
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Bergmannstraße 15, 10961 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Bergmannstraße 15, 10961 Berlin [1] note=\"klingeln\"",
+          "conf": 89,
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Schönhauser Allee 36, 10435 Berlin [4] flag=no",
+          "match": "exact",
+          "actual": "Schönhauser Allee 36, 10435 Berlin [4]",
+          "conf": 95,
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Hauptstraße 5, 10827 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Hauptstraße 5, 10827 Berlin [2]",
+          "conf": 94,
+          "flag": null
+        },
+        {
+          "line": "10",
+          "expected": "Friedrichstraße 43, 10117 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Friedrichstraße 43, 10117 Berlin [1]",
+          "conf": 95,
+          "flag": null
+        },
+        {
+          "line": "11",
+          "expected": "Kurfürstendamm 21, 10719 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Kurfürstendamm 21, 10719 Berlin [2]",
+          "conf": 94,
+          "flag": null
+        },
+        {
+          "line": "12",
+          "expected": "Sonnenallee 50, 12045 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Sonnenallee 50, 12045 Berlin [1]",
+          "conf": 92,
+          "flag": null
+        },
+        {
+          "line": "13",
+          "expected": "Warschauer Straße 33, 10243 Berlin [3] flag=no",
+          "match": "exact",
+          "actual": "Warschauer Straße 33, 10243 Berlin [3]",
+          "conf": 94,
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Alexanderplatz 1, 10178 Berlin",
+          "parcels": 2,
+          "confidence": 79,
+          "flag": null,
+          "norm": "alexanderplatz 1 10178 berlin"
+        },
+        {
+          "address": "Karl-Marx-Allee 90, 10243 Berlin",
+          "parcels": 1,
+          "confidence": 92,
+          "flag": null,
+          "norm": "karl marx allee 90 10243 berlin"
+        },
+        {
+          "address": "Torstraße 125, 10119 Berlin",
+          "parcels": 3,
+          "confidence": 89,
+          "flag": null,
+          "norm": "torstr 125 10119 berlin"
+        },
+        {
+          "address": "Kastanienallee 12, 10435 Berlin",
+          "parcels": 1,
+          "confidence": 91,
+          "flag": null,
+          "norm": "kastanienallee 12 10435 berlin"
+        },
+        {
+          "address": "Oranienstraße 25, 10999 Berlin",
+          "parcels": 2,
+          "confidence": 90,
+          "flag": null,
+          "norm": "oranienstr 25 10999 berlin"
+        },
+        {
+          "address": "Bergmannstraße 15, 10961 Berlin",
+          "parcels": 1,
+          "note": "klingeln",
+          "confidence": 89,
+          "flag": null,
+          "norm": "bergmannstr 15 10961 berlin"
+        },
+        {
+          "address": "Schönhauser Allee 36, 10435 Berlin",
+          "parcels": 4,
+          "confidence": 95,
+          "flag": null,
+          "norm": "schoenhauser allee 36 10435 berlin"
+        },
+        {
+          "address": "Hauptstraße 5, 10827 Berlin",
+          "parcels": 2,
+          "confidence": 94,
+          "flag": null,
+          "norm": "hauptstr 5 10827 berlin"
+        },
+        {
+          "address": "Friedrichstraße 43, 10117 Berlin",
+          "parcels": 1,
+          "confidence": 95,
+          "flag": null,
+          "norm": "friedrichstr 43 10117 berlin"
+        },
+        {
+          "address": "Kurfürstendamm 21, 10719 Berlin",
+          "parcels": 2,
+          "confidence": 94,
+          "flag": null,
+          "norm": "kurfuerstendamm 21 10719 berlin"
+        },
+        {
+          "address": "Sonnenallee 50, 12045 Berlin",
+          "parcels": 1,
+          "confidence": 92,
+          "flag": null,
+          "norm": "sonnenallee 50 12045 berlin"
+        },
+        {
+          "address": "Warschauer Straße 33, 10243 Berlin",
+          "parcels": 3,
+          "confidence": 94,
+          "flag": null,
+          "norm": "warschauer str 33 10243 berlin"
+        }
+      ]
+    },
+    {
+      "case": "09 hand neat",
+      "ms": 3727,
+      "engine": "This phone",
+      "expected": {
+        "stops": 8,
+        "parcels": 15
+      },
+      "actual": {
+        "rawLines": 8,
+        "stops": 8,
+        "parcels": 15,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "8/8 (7 exact)",
+      "parcelsCorrect": "8/8",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "1",
+          "expected": "Marienplatz 8, 80331 München [2] flag=no",
+          "match": "exact",
+          "actual": "MARIENPLATZ 8, 80331 MÜNCHEN [2]",
+          "conf": 91,
+          "flag": null
+        },
+        {
+          "line": "2",
+          "expected": "Leopoldstraße 50, 80802 München [1] flag=no",
+          "match": "exact",
+          "actual": "LEOPOLDSTR. 50, 80802 MUNCHEN [1]",
+          "conf": 76,
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Sendlinger Straße 20, 80331 München [3] flag=no",
+          "match": "exact",
+          "actual": "SENDLINGER STR. 20, 80331 MÜNCHEN [3]",
+          "conf": 86,
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Kaufingerstraße 10, 80331 München [1] flag=no",
+          "match": "exact",
+          "actual": "KAUFINGERSTR. 10, 80331 MÜNCHEN [1]",
+          "conf": 93,
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Schellingstraße 30, 80799 München [2] flag=no",
+          "match": "exact",
+          "actual": "SCHELLINGSTR. 30, 80799 MUNCHEN [2]",
+          "conf": 93,
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Türkenstraße 40, 80799 München [1] flag=no",
+          "match": "close(1)",
+          "actual": "TURKENSTR. 40, 80799 MUNCHEN [1] note=\"KLINGELN\"",
+          "conf": 92,
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Rosenheimer Straße 30, 81669 München [4] flag=no",
+          "match": "exact",
+          "actual": "ROSENHEIMER STR. 30, 81669 MUNCHEN [4]",
+          "conf": 93,
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Augustenstraße 20, 80333 München [1] flag=no",
+          "match": "exact",
+          "actual": "AUGUSTENSTR. 20, 80333 MUNCHEN [1]",
+          "conf": 93,
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "MARIENPLATZ 8, 80331 MÜNCHEN",
+          "parcels": 2,
+          "confidence": 91,
+          "flag": null,
+          "norm": "marienplatz 8 80331 muenchen"
+        },
+        {
+          "address": "LEOPOLDSTR. 50, 80802 MUNCHEN",
+          "parcels": 1,
+          "confidence": 76,
+          "flag": null,
+          "norm": "leopoldstr 50 80802 munchen"
+        },
+        {
+          "address": "SENDLINGER STR. 20, 80331 MÜNCHEN",
+          "parcels": 3,
+          "confidence": 86,
+          "flag": null,
+          "norm": "sendlinger str 20 80331 muenchen"
+        },
+        {
+          "address": "KAUFINGERSTR. 10, 80331 MÜNCHEN",
+          "parcels": 1,
+          "confidence": 93,
+          "flag": null,
+          "norm": "kaufingerstr 10 80331 muenchen"
+        },
+        {
+          "address": "SCHELLINGSTR. 30, 80799 MUNCHEN",
+          "parcels": 2,
+          "confidence": 93,
+          "flag": null,
+          "norm": "schellingstr 30 80799 munchen"
+        },
+        {
+          "address": "TURKENSTR. 40, 80799 MUNCHEN",
+          "parcels": 1,
+          "note": "KLINGELN",
+          "confidence": 92,
+          "flag": null,
+          "norm": "turkenstr 40 80799 munchen"
+        },
+        {
+          "address": "ROSENHEIMER STR. 30, 81669 MUNCHEN",
+          "parcels": 4,
+          "confidence": 93,
+          "flag": null,
+          "norm": "rosenheimer str 30 81669 munchen"
+        },
+        {
+          "address": "AUGUSTENSTR. 20, 80333 MUNCHEN",
+          "parcels": 1,
+          "confidence": 93,
+          "flag": null,
+          "norm": "augustenstr 20 80333 munchen"
+        }
+      ]
+    },
+    {
+      "case": "10 hand messy",
+      "ms": 3167,
+      "engine": "This phone",
+      "expected": {
+        "stops": 7,
+        "parcels": 13
+      },
+      "actual": {
+        "rawLines": 6,
+        "stops": 6,
+        "parcels": 7,
+        "flagged": 6,
+        "merged": 0
+      },
+      "addressesFound": "3/8 (2 exact), 2 lost house no.",
+      "parcelsCorrect": "1/8",
+      "extras": [
+        "Got 15, 10904 = FE . [1] {unclear}"
+      ],
+      "perLine": [
+        {
+          "line": "1",
+          "expected": "Kollwitzstraße 40,  Berlin (implied) [2] flag=no",
+          "match": "exact",
+          "actual": "Kollwitzstr. 40 2%. [1]",
+          "conf": 54,
+          "flag": "unclear"
+        },
+        {
+          "line": "2",
+          "expected": "Danziger Straße 60, 10435 Berlin (implied) [1] flag=no",
+          "match": "no-house-no",
+          "actual": "Danziger Str, 00, 10435 Lo [1]",
+          "conf": 54,
+          "flag": "unclear"
+        },
+        {
+          "line": "3",
+          "expected": "Gneisenaustraße 7,  Berlin (implied) [3] flag=yes",
+          "match": "no-house-no",
+          "actual": "Gueisenanstr. FT . [2]",
+          "conf": 45,
+          "flag": "unclear"
+        },
+        {
+          "line": "4",
+          "expected": "Akazienstraße 10,  Berlin (implied) [1] flag=no",
+          "match": "missed",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Müllerstraße 30,  Berlin (implied) [0] flag=yes",
+          "match": "missed",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Goltzstraße 15, 10781 Berlin (implied) [1] flag=no",
+          "match": "missed",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Potsdamer Straße 100,  Berlin (implied) [3] flag=no",
+          "match": "exact",
+          "actual": "“Potsdamer Str. 100\" 3 oo [1]",
+          "conf": 17,
+          "flag": "unclear"
+        },
+        {
+          "line": "8",
+          "expected": "Sonnenallee 50,  Berlin (implied) [2] flag=no",
+          "match": "close(1)",
+          "actual": "Sonnemallee 50 2x. . nn [1]",
+          "conf": 11,
+          "flag": "unclear"
+        }
+      ],
+      "stops": [
+        {
+          "address": "Kollwitzstr. 40 2%.",
+          "parcels": 1,
+          "confidence": 54,
+          "flag": "unclear",
+          "norm": "kollwitzstr 40 2"
+        },
+        {
+          "address": "Danziger Str, 00, 10435 Lo",
+          "parcels": 1,
+          "confidence": 54,
+          "flag": "unclear",
+          "norm": "danziger str 00 10435 lo"
+        },
+        {
+          "address": "Gueisenanstr. FT .",
+          "parcels": 2,
+          "confidence": 45,
+          "flag": "unclear",
+          "norm": "gueisenanstr ft"
+        },
+        {
+          "address": "Got 15, 10904 = FE .",
+          "parcels": 1,
+          "confidence": 25,
+          "flag": "unclear",
+          "norm": "got 15 10904 fe"
+        },
+        {
+          "address": "“Potsdamer Str. 100\" 3 oo",
+          "parcels": 1,
+          "confidence": 17,
+          "flag": "unclear",
+          "norm": "potsdamer str 100 3 oo"
+        },
+        {
+          "address": "Sonnemallee 50 2x. . nn",
+          "parcels": 1,
+          "confidence": 11,
+          "flag": "unclear",
+          "norm": "sonnemallee 50 2x nn"
+        }
+      ]
+    },
+    {
+      "case": "11 blurry",
+      "ms": 5942,
+      "engine": "This phone",
+      "expected": {
+        "stops": 12,
+        "parcels": 23
+      },
+      "actual": {
+        "rawLines": 12,
+        "stops": 12,
+        "parcels": 15,
+        "flagged": 12,
+        "merged": 0
+      },
+      "addressesFound": "5/12 (1 exact), 2 lost house no.",
+      "parcelsCorrect": "4/12",
+      "extras": [
+        "1 Altana dat 1, 30178 Bastin & Pakete [1] {unclear}",
+        "i f Bergmannsiratia 13. 10061 Best 1 Pakt Öirngeln} [1] {unclear}",
+        "8 Frndrichetatia 43 1097 Bann 4 Daket [1] {unclear}",
+        "1 Kurfüngendarnm £1, 10718 Bean. [2] {unclear}",
+        "Warschauer Äbafle 34 10243 Bern 3 Pakate [1] {unclear}"
+      ],
+      "perLine": [
+        {
+          "line": "2",
+          "expected": "Alexanderplatz 1, 10178 Berlin [2] flag=yes",
+          "match": "missed",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Karl-Marx-Allee 90, 10243 Berlin [1] flag=yes",
+          "match": "no-house-no",
+          "actual": "<. Karl-Marx-Alles 00. 10244 Berün [1]",
+          "conf": 57,
+          "flag": "unclear"
+        },
+        {
+          "line": "4",
+          "expected": "Torstraße 125, 10119 Berlin [3] flag=yes",
+          "match": "no-house-no",
+          "actual": "+ Torstraße 128 0118 Bevin. [3]",
+          "conf": 56,
+          "flag": "unclear"
+        },
+        {
+          "line": "5",
+          "expected": "Kastanienallee 12, 10435 Berlin [1] flag=yes",
+          "match": "exact",
+          "actual": "4. Kastanienallee 12. 10438 Barts. [1]",
+          "conf": 60,
+          "flag": "unclear"
+        },
+        {
+          "line": "6",
+          "expected": "Oranienstraße 25, 10999 Berlin [2] flag=yes",
+          "match": "close(2)",
+          "actual": "X Orämenstraße 25 10900 Bari 2 Paka [1]",
+          "conf": 54,
+          "flag": "unclear"
+        },
+        {
+          "line": "7",
+          "expected": "Bergmannstraße 15, 10961 Berlin [1] flag=yes",
+          "match": "missed",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Schönhauser Allee 36, 10435 Berlin [4] flag=yes",
+          "match": "close(2)",
+          "actual": "7. Schönhauser Aloe 36 10428 Bark _. 4 Pakots [1]",
+          "conf": 59,
+          "flag": "unclear"
+        },
+        {
+          "line": "9",
+          "expected": "Hauptstraße 5, 10827 Berlin [2] flag=yes",
+          "match": "close(3)",
+          "actual": "8 Hauntstrane 5 10827 cies é Pakate [1]",
+          "conf": 58,
+          "flag": "unclear"
+        },
+        {
+          "line": "10",
+          "expected": "Friedrichstraße 43, 10117 Berlin [1] flag=yes",
+          "match": "missed",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "11",
+          "expected": "Kurfürstendamm 21, 10719 Berlin [2] flag=yes",
+          "match": "missed",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "12",
+          "expected": "Sonnenallee 50, 12045 Berlin [1] flag=yes",
+          "match": "close(3)",
+          "actual": "Bonmenaliee 50. 12005 Bask. 4 Frakes 4 [1]",
+          "conf": 56,
+          "flag": "unclear"
+        },
+        {
+          "line": "13",
+          "expected": "Warschauer Straße 33, 10243 Berlin [3] flag=yes",
+          "match": "missed",
+          "actual": "",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "1 Altana dat 1, 30178 Bastin & Pakete",
+          "parcels": 1,
+          "confidence": 31,
+          "flag": "unclear",
+          "norm": "1 altana dat 1 30178 bastin pakete"
+        },
+        {
+          "address": "<. Karl-Marx-Alles 00. 10244 Berün",
+          "parcels": 1,
+          "confidence": 57,
+          "flag": "unclear",
+          "norm": "karl marx alles 00 10244 beruen"
+        },
+        {
+          "address": "+ Torstraße 128 0118 Bevin.",
+          "parcels": 3,
+          "confidence": 56,
+          "flag": "unclear",
+          "norm": "torstr 128 0118 bevin"
+        },
+        {
+          "address": "4. Kastanienallee 12. 10438 Barts.",
+          "parcels": 1,
+          "confidence": 60,
+          "flag": "unclear",
+          "norm": "4 kastanienallee 12 10438 barts"
+        },
+        {
+          "address": "X Orämenstraße 25 10900 Bari 2 Paka",
+          "parcels": 1,
+          "confidence": 54,
+          "flag": "unclear",
+          "norm": "x oraemenstr 25 10900 bari 2 paka"
+        },
+        {
+          "address": "i f Bergmannsiratia 13. 10061 Best 1 Pakt Öirngeln}",
+          "parcels": 1,
+          "confidence": 41,
+          "flag": "unclear",
+          "norm": "i f bergmannsiratia 13 10061 best 1 pakt oeirngeln"
+        },
+        {
+          "address": "7. Schönhauser Aloe 36 10428 Bark _. 4 Pakots",
+          "parcels": 1,
+          "confidence": 59,
+          "flag": "unclear",
+          "norm": "7 schoenhauser aloe 36 10428 bark 4 pakots"
+        },
+        {
+          "address": "8 Hauntstrane 5 10827 cies é Pakate",
+          "parcels": 1,
+          "confidence": 58,
+          "flag": "unclear",
+          "norm": "8 hauntstrane 5 10827 cies e pakate"
+        },
+        {
+          "address": "8 Frndrichetatia 43 1097 Bann 4 Daket",
+          "parcels": 1,
+          "confidence": 34,
+          "flag": "unclear",
+          "norm": "8 frndrichetatia 43 1097 bann 4 daket"
+        },
+        {
+          "address": "1 Kurfüngendarnm £1, 10718 Bean.",
+          "parcels": 2,
+          "confidence": 47,
+          "flag": "unclear",
+          "norm": "1 kurfuengendarnm 1 10718 bean"
+        },
+        {
+          "address": "Bonmenaliee 50. 12005 Bask. 4 Frakes 4",
+          "parcels": 1,
+          "confidence": 56,
+          "flag": "unclear",
+          "norm": "bonmenaliee 50 12005 bask 4 frakes 4"
+        },
+        {
+          "address": "Warschauer Äbafle 34 10243 Bern 3 Pakate",
+          "parcels": 1,
+          "confidence": 56,
+          "flag": "unclear",
+          "norm": "warschauer aebafle 34 10243 bern 3 pakate"
+        }
+      ]
+    },
+    {
+      "case": "12 2 pages",
+      "ms": 7666,
+      "engine": "This phone",
+      "expected": {
+        "stops": 14,
+        "parcels": 24
+      },
+      "actual": {
+        "rawLines": 15,
+        "stops": 14,
+        "parcels": 24,
+        "flagged": 0,
+        "merged": 1
+      },
+      "addressesFound": "15/15 (15 exact)",
+      "parcelsCorrect": "13/15",
+      "extras": [],
+      "perLine": [
+        {
+          "line": "2",
+          "expected": "Marienplatz 8, 80331 München [2] flag=no",
+          "match": "exact",
+          "actual": "Marienplatz 8, 80331 München [2]",
+          "conf": 94,
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Sendlinger Straße 20, 80331 München [1] flag=no",
+          "match": "exact",
+          "actual": "Sendlinger Straße 20, 80331 München [2]",
+          "conf": 94,
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Kaufingerstraße 10, 80331 München [3] flag=no",
+          "match": "exact",
+          "actual": "Kaufingerstraße 10, 80331 München [3]",
+          "conf": 90,
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Maximilianstraße 15, 80539 München [1] flag=no",
+          "match": "exact",
+          "actual": "Maximilianstraße 15, 80539 München [1]",
+          "conf": 84,
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Leopoldstraße 50, 80802 München [2] flag=no",
+          "match": "exact",
+          "actual": "Leopoldstraße 50, 80802 München [2]",
+          "conf": 90,
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Schellingstraße 30, 80799 München [1] flag=no",
+          "match": "exact",
+          "actual": "Schellingstraße 30, 80799 München [1]",
+          "conf": 84,
+          "flag": null
+        },
+        {
+          "line": "8",
+          "expected": "Türkenstraße 40, 80799 München [2] flag=no",
+          "match": "exact",
+          "actual": "Türkenstraße 40, 80799 München [2]",
+          "conf": 93,
+          "flag": null
+        },
+        {
+          "line": "9",
+          "expected": "Hohenzollernstraße 60, 80801 München [1] flag=no",
+          "match": "exact",
+          "actual": "Hohenzollernstraße 60, 80801 München [1]",
+          "conf": 87,
+          "flag": null
+        },
+        {
+          "line": "1",
+          "expected": "Augustenstraße 20, 80333 München [2] flag=no",
+          "match": "exact",
+          "actual": "Augustenstraße 20, 80333 München [2]",
+          "conf": 93,
+          "flag": null
+        },
+        {
+          "line": "2",
+          "expected": "Dachauer Straße 25, 80335 München [1] flag=no",
+          "match": "exact",
+          "actual": "Dachauer Straße 25, 80335 München [1]",
+          "conf": 92,
+          "flag": null
+        },
+        {
+          "line": "3",
+          "expected": "Lindwurmstraße 50, 80337 München [3] flag=no",
+          "match": "exact",
+          "actual": "Lindwurmstraße 50, 80337 München [3]",
+          "conf": 81,
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Rosenheimer Straße 30, 81669 München [1] flag=no",
+          "match": "exact",
+          "actual": "Rosenheimer Straße 30, 81669 München [1]",
+          "conf": 93,
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Sendlinger Straße 20, 80331 München [1] flag=no",
+          "match": "exact",
+          "actual": "Sendlinger Straße 20, 80331 München [2]",
+          "conf": 94,
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Schwanthalerstraße 10, 80336 München [2] flag=no",
+          "match": "exact",
+          "actual": "Schwanthalerstraße 10, 80336 München [2]",
+          "conf": 88,
+          "flag": null
+        },
+        {
+          "line": "7",
+          "expected": "Nymphenburger Straße 100, 80636 München [1] flag=no",
+          "match": "exact",
+          "actual": "Nymphenburger Straße 100, 80636 München [1]",
+          "conf": 93,
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Marienplatz 8, 80331 München",
+          "parcels": 2,
+          "confidence": 94,
+          "flag": null,
+          "norm": "marienplatz 8 80331 muenchen"
+        },
+        {
+          "address": "Sendlinger Straße 20, 80331 München",
+          "parcels": 2,
+          "confidence": 94,
+          "flag": null,
+          "norm": "sendlinger str 20 80331 muenchen"
+        },
+        {
+          "address": "Kaufingerstraße 10, 80331 München",
+          "parcels": 3,
+          "confidence": 90,
+          "flag": null,
+          "norm": "kaufingerstr 10 80331 muenchen"
+        },
+        {
+          "address": "Maximilianstraße 15, 80539 München",
+          "parcels": 1,
+          "confidence": 84,
+          "flag": null,
+          "norm": "maximilianstr 15 80539 muenchen"
+        },
+        {
+          "address": "Leopoldstraße 50, 80802 München",
+          "parcels": 2,
+          "confidence": 90,
+          "flag": null,
+          "norm": "leopoldstr 50 80802 muenchen"
+        },
+        {
+          "address": "Schellingstraße 30, 80799 München",
+          "parcels": 1,
+          "confidence": 84,
+          "flag": null,
+          "norm": "schellingstr 30 80799 muenchen"
+        },
+        {
+          "address": "Türkenstraße 40, 80799 München",
+          "parcels": 2,
+          "confidence": 93,
+          "flag": null,
+          "norm": "tuerkenstr 40 80799 muenchen"
+        },
+        {
+          "address": "Hohenzollernstraße 60, 80801 München",
+          "parcels": 1,
+          "confidence": 87,
+          "flag": null,
+          "norm": "hohenzollernstr 60 80801 muenchen"
+        },
+        {
+          "address": "Augustenstraße 20, 80333 München",
+          "parcels": 2,
+          "confidence": 93,
+          "flag": null,
+          "norm": "augustenstr 20 80333 muenchen"
+        },
+        {
+          "address": "Dachauer Straße 25, 80335 München",
+          "parcels": 1,
+          "confidence": 92,
+          "flag": null,
+          "norm": "dachauer str 25 80335 muenchen"
+        },
+        {
+          "address": "Lindwurmstraße 50, 80337 München",
+          "parcels": 3,
+          "confidence": 81,
+          "flag": null,
+          "norm": "lindwurmstr 50 80337 muenchen"
+        },
+        {
+          "address": "Rosenheimer Straße 30, 81669 München",
+          "parcels": 1,
+          "confidence": 93,
+          "flag": null,
+          "norm": "rosenheimer str 30 81669 muenchen"
+        },
+        {
+          "address": "Schwanthalerstraße 10, 80336 München",
+          "parcels": 2,
+          "confidence": 88,
+          "flag": null,
+          "norm": "schwanthalerstr 10 80336 muenchen"
+        },
+        {
+          "address": "Nymphenburger Straße 100, 80636 München",
+          "parcels": 1,
+          "confidence": 93,
+          "flag": null,
+          "norm": "nymphenburger str 100 80636 muenchen"
+        }
+      ]
+    },
+    {
+      "case": "13 edge",
+      "ms": 7,
+      "expected": {
+        "stops": 7,
+        "parcels": 48
+      },
+      "actual": {
+        "rawLines": 9,
+        "stops": 8,
+        "parcels": 49,
+        "flagged": 5,
+        "merged": 1
+      },
+      "addressesFound": "8/8 (8 exact)",
+      "parcelsCorrect": "6/8",
+      "extras": [
+        "10435 [1] {short}"
+      ],
+      "perLine": [
+        {
+          "line": "2",
+          "expected": "(junk: tour number) ,   [0] flag=yes",
+          "match": "n/a",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "4",
+          "expected": "Alexanderplatz 1, 10178 Berlin [2] flag=no",
+          "match": "exact",
+          "actual": "Alexanderplatz 1, 10178 Berlin [3]",
+          "flag": null
+        },
+        {
+          "line": "5",
+          "expected": "Alexanderplatz 1, 10178 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Alexanderplatz 1, 10178 Berlin [3]",
+          "flag": null
+        },
+        {
+          "line": "6",
+          "expected": "Gartenweg , 10115 Berlin [1] flag=yes",
+          "match": "exact",
+          "actual": "Gartenweg, 10115 Berlin [1]",
+          "flag": "no-number"
+        },
+        {
+          "line": "7",
+          "expected": "Hauptstraße 1?, 10827 Berlin [1] flag=yes",
+          "match": "exact",
+          "actual": "Hauptstr. 1?, 10827 Berlin [1]",
+          "flag": "odd-number"
+        },
+        {
+          "line": "8",
+          "expected": " , 10435  [1] flag=yes",
+          "match": "n/a",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "10",
+          "expected": "Torstraße 125, 10119 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Torstraße 125, 10119 Berlin [1] note=\"Bitte nicht vor 10 Uhr klingeln, Kind schläft. Falls niemand öffnet, Paket beim Kiosk an der Ecke abgeben, NICHT bei Nachbarn im 2. OG. Hund im Hof ist freundlich, Tor klemmt etwas, kräftig drücken. Bei Regen Paket in die graue Box neben der Tür legen und Foto machen. Rückfragen bitte über die Zentrale, nicht direkt anrufen. Danke!\"",
+          "flag": null
+        },
+        {
+          "line": "11",
+          "expected": "(junk: Danke!) ,   [0] flag=yes",
+          "match": "n/a",
+          "actual": "",
+          "flag": null
+        },
+        {
+          "line": "12",
+          "expected": "Oranienstraße 25, 10999 Berlin [1] flag=yes",
+          "match": "exact",
+          "actual": "Oranienstraße 25, 10999 Berlin [1]",
+          "flag": "zero-parcels"
+        },
+        {
+          "line": "13",
+          "expected": "Bergmannstraße 15, 10961 Berlin [40] flag=yes",
+          "match": "exact",
+          "actual": "Bergmannstraße 15, 10961 Berlin [40]",
+          "flag": "many-parcels"
+        },
+        {
+          "line": "14",
+          "expected": "Sonnenallee 50, 12045 Berlin [1] flag=no",
+          "match": "exact",
+          "actual": "Sonnenallee 50, 12045 Berlin [1]",
+          "flag": null
+        }
+      ],
+      "stops": [
+        {
+          "address": "Alexanderplatz 1, 10178 Berlin",
+          "parcels": 3,
+          "flag": null,
+          "norm": "alexanderplatz 1 10178 berlin"
+        },
+        {
+          "address": "Gartenweg, 10115 Berlin",
+          "parcels": 1,
+          "flag": "no-number",
+          "norm": "gartenweg 10115 berlin"
+        },
+        {
+          "address": "Hauptstr. 1?, 10827 Berlin",
+          "parcels": 1,
+          "flag": "odd-number",
+          "norm": "hauptstr 1 10827 berlin"
+        },
+        {
+          "address": "10435",
+          "parcels": 1,
+          "flag": "short",
+          "norm": "10435"
+        },
+        {
+          "address": "Torstraße 125, 10119 Berlin",
+          "parcels": 1,
+          "note": "Bitte nicht vor 10 Uhr klingeln, Kind schläft. Falls niemand öffnet, Paket beim Kiosk an der Ecke abgeben, NICHT bei Nachbarn im 2. OG. Hund im Hof ist freundlich, Tor klemmt etwas, kräftig drücken. Bei Regen Paket in die graue Box neben der Tür legen und Foto machen. Rückfragen bitte über die Zentrale, nicht direkt anrufen. Danke!",
+          "flag": null,
+          "norm": "torstr 125 10119 berlin"
+        },
+        {
+          "address": "Oranienstraße 25, 10999 Berlin",
+          "parcels": 1,
+          "flag": "zero-parcels",
+          "norm": "oranienstr 25 10999 berlin"
+        },
+        {
+          "address": "Bergmannstraße 15, 10961 Berlin",
+          "parcels": 40,
+          "flag": "many-parcels",
+          "norm": "bergmannstr 15 10961 berlin"
+        },
+        {
+          "address": "Sonnenallee 50, 12045 Berlin",
+          "parcels": 1,
+          "flag": null,
+          "norm": "sonnenallee 50 12045 berlin"
+        }
+      ]
+    },
+    {
+      "case": "14 200 csv",
+      "ms": 9,
+      "expected": {
+        "stops": 0,
+        "parcels": 0
+      },
+      "actual": {
+        "rawLines": 200,
+        "stops": 200,
+        "parcels": 416,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "0/0 (0 exact)",
+      "parcelsCorrect": "0/0",
+      "extras": [
+        "Warschauer Straße 69, 10243 Berlin [2]",
+        "Potsdamer Straße 60, 10785 Berlin [2]",
+        "Müllerstraße 65, 13353 Berlin [1]",
+        "Friedrichstraße 74, 10117 Berlin [4]",
+        "Kastanienallee 101, 10435 Berlin [4]",
+        "Warschauer Straße 51, 10243 Berlin [1]",
+        "Müllerstraße 70, 13353 Berlin [1]",
+        "Alexanderplatz 35, 10178 Berlin [1]",
+        "Schellingstraße 71, 80799 München [1]",
+        "Potsdamer Straße 105, 10785 Berlin [1]",
+        "Kaufingerstraße 38, 80331 München [1]",
+        "Oranienstraße 88, 10999 Berlin [1]",
+        "Torstraße 14, 10119 Berlin [1]",
+        "Schellingstraße 56, 80799 München [2]",
+        "Sonnenallee 120, 12045 Berlin [1]",
+        "Müllerstraße 69, 13353 Berlin [3]",
+        "Warschauer Straße 99, 10243 Berlin [1]",
+        "Kastanienallee 43, 10435 Berlin [5]",
+        "Boxhagener Straße 113, 10245 Berlin [1]",
+        "Brunnenstraße 112, 10119 Berlin [1]",
+        "Kastanienallee 83, 10435 Berlin [2]",
+        "Müllerstraße 3, 13353 Berlin [5]",
+        "Kollwitzstraße 6, 10405 Berlin [3]",
+        "Karl-Marx-Allee 114, 10243 Berlin [2]",
+        "Invalidenstraße 1, 10115 Berlin [2]",
+        "Torstraße 53, 10119 Berlin [1]",
+        "Torstraße 73, 10119 Berlin [4]",
+        "Prenzlauer Allee 108, 10405 Berlin [2]",
+        "Sonnenallee 93, 12045 Berlin [2]",
+        "Kaufingerstraße 8, 80331 München [1]",
+        "Kurfürstendamm 89, 10719 Berlin [5]",
+        "Schönhauser Allee 53, 10435 Berlin [4]",
+        "Lindwurmstraße 54, 80337 München [3]",
+        "Friedrichstraße 94, 10117 Berlin [1]",
+        "Leopoldstraße 119, 80802 München [5]",
+        "Leopoldstraße 21, 80802 München [1]",
+        "Schellingstraße 10, 80799 München [1]",
+        "Hauptstraße 22, 10827 Berlin [1]",
+        "Müllerstraße 103, 13353 Berlin [2]",
+        "Sonnenallee 62, 12045 Berlin [2]",
+        "Kaufingerstraße 102, 80331 München [1]",
+        "Friedrichstraße 63, 10117 Berlin [1]",
+        "Boxhagener Straße 5, 10245 Berlin [2]",
+        "Rosenheimer Straße 81, 81669 München [1]",
+        "Schellingstraße 72, 80799 München [1]",
+        "Boxhagener Straße 19, 10245 Berlin [3]",
+        "Leopoldstraße 78, 80802 München [4]",
+        "Oranienstraße 54, 10999 Berlin [2]",
+        "Potsdamer Straße 8, 10785 Berlin [3]",
+        "Oranienstraße 89, 10999 Berlin [1]",
+        "Schellingstraße 62, 80799 München [1]",
+        "Alexanderplatz 96, 10178 Berlin [1]",
+        "Invalidenstraße 31, 10115 Berlin [2]",
+        "Bergmannstraße 89, 10961 Berlin [1]",
+        "Kastanienallee 10, 10435 Berlin [2]",
+        "Potsdamer Straße 46, 10785 Berlin [1]",
+        "Kollwitzstraße 35, 10405 Berlin [1]",
+        "Potsdamer Straße 75, 10785 Berlin [3]",
+        "Schellingstraße 1, 80799 München [2]",
+        "Schönhauser Allee 64, 10435 Berlin [1]",
+        "Brunnenstraße 42, 10119 Berlin [4]",
+        "Kantstraße 114, 10623 Berlin [1]",
+        "Alexanderplatz 13, 10178 Berlin [1]",
+        "Leopoldstraße 100, 80802 München [1]",
+        "Kantstraße 24, 10623 Berlin [4]",
+        "Türkenstraße 81, 80799 München [1]",
+        "Alexanderplatz 42, 10178 Berlin [2]",
+        "Müllerstraße 87, 13353 Berlin [5]",
+        "Maximilianstraße 42, 80539 München [2]",
+        "Kaufingerstraße 105, 80331 München [3]",
+        "Kantstraße 58, 10623 Berlin [4]",
+        "Prenzlauer Allee 24, 10405 Berlin [3]",
+        "Müllerstraße 43, 13353 Berlin [2]",
+        "Schönhauser Allee 52, 10435 Berlin [5]",
+        "Sonnenallee 88, 12045 Berlin [2]",
+        "Schellingstraße 92, 80799 München [6]",
+        "Sendlinger Straße 29, 80331 München [1]",
+        "Bergmannstraße 73, 10961 Berlin [6]",
+        "Schellingstraße 83, 80799 München [1]",
+        "Schönhauser Allee 56, 10435 Berlin [5]",
+        "Bergmannstraße 117, 10961 Berlin [3]",
+        "Alexanderplatz 50, 10178 Berlin [2]",
+        "Potsdamer Straße 116, 10785 Berlin [1]",
+        "Boxhagener Straße 12, 10245 Berlin [2]",
+        "Hauptstraße 77, 10827 Berlin [4]",
+        "Karl-Marx-Allee 86, 10243 Berlin [1]",
+        "Schönhauser Allee 81, 10435 Berlin [4]",
+        "Müllerstraße 94, 13353 Berlin [1]",
+        "Torstraße 28, 10119 Berlin [3]",
+        "Kurfürstendamm 86, 10719 Berlin [1]",
+        "Alexanderplatz 40, 10178 Berlin [1]",
+        "Boxhagener Straße 85, 10245 Berlin [3]",
+        "Alexanderplatz 107, 10178 Berlin [1]",
+        "Kollwitzstraße 21, 10405 Berlin [1]",
+        "Prenzlauer Allee 45, 10405 Berlin [1]",
+        "Hauptstraße 56, 10827 Berlin [4]",
+        "Potsdamer Straße 20, 10785 Berlin [6]",
+        "Leopoldstraße 55, 80802 München [1]",
+        "Invalidenstraße 10, 10115 Berlin [1]",
+        "Kastanienallee 25, 10435 Berlin [3]",
+        "Leopoldstraße 26, 80802 München [1]",
+        "Torstraße 8, 10119 Berlin [1]",
+        "Rosenheimer Straße 88, 81669 München [2]",
+        "Leopoldstraße 108, 80802 München [3]",
+        "Schellingstraße 115, 80799 München [3]",
+        "Müllerstraße 88, 13353 Berlin [1]",
+        "Kollwitzstraße 67, 10405 Berlin [1]",
+        "Sendlinger Straße 36, 80331 München [2]",
+        "Oranienstraße 5, 10999 Berlin [1]",
+        "Müllerstraße 66, 13353 Berlin [1]",
+        "Prenzlauer Allee 72, 10405 Berlin [2]",
+        "Kantstraße 43, 10623 Berlin [1]",
+        "Schellingstraße 13, 80799 München [1]",
+        "Maximilianstraße 26, 80539 München [1]",
+        "Sendlinger Straße 33, 80331 München [2]",
+        "Kollwitzstraße 62, 10405 Berlin [1]",
+        "Rosenheimer Straße 102, 81669 München [4]",
+        "Kastanienallee 26, 10435 Berlin [1]",
+        "Oranienstraße 104, 10999 Berlin [1]",
+        "Hauptstraße 60, 10827 Berlin [1]",
+        "Kollwitzstraße 108, 10405 Berlin [3]",
+        "Prenzlauer Allee 90, 10405 Berlin [1]",
+        "Warschauer Straße 80, 10243 Berlin [1]",
+        "Leopoldstraße 103, 80802 München [1]",
+        "Kantstraße 73, 10623 Berlin [2]",
+        "Leopoldstraße 11, 80802 München [1]",
+        "Invalidenstraße 98, 10115 Berlin [2]",
+        "Kollwitzstraße 47, 10405 Berlin [1]",
+        "Kaufingerstraße 51, 80331 München [1]",
+        "Potsdamer Straße 2, 10785 Berlin [2]",
+        "Kaufingerstraße 46, 80331 München [6]",
+        "Kollwitzstraße 16, 10405 Berlin [4]",
+        "Kastanienallee 68, 10435 Berlin [1]",
+        "Sonnenallee 39, 12045 Berlin [2]",
+        "Bergmannstraße 87, 10961 Berlin [5]",
+        "Alexanderplatz 5, 10178 Berlin [5]",
+        "Karl-Marx-Allee 59, 10243 Berlin [5]",
+        "Schellingstraße 48, 80799 München [1]",
+        "Leopoldstraße 73, 80802 München [1]",
+        "Sendlinger Straße 12, 80331 München [2]",
+        "Kurfürstendamm 55, 10719 Berlin [1]",
+        "Invalidenstraße 29, 10115 Berlin [4]",
+        "Maximilianstraße 48, 80539 München [4]",
+        "Prenzlauer Allee 101, 10405 Berlin [2]",
+        "Sonnenallee 54, 12045 Berlin [1]",
+        "Hauptstraße 7, 10827 Berlin [2]",
+        "Müllerstraße 24, 13353 Berlin [1]",
+        "Torstraße 93, 10119 Berlin [2]",
+        "Lindwurmstraße 110, 80337 München [3]",
+        "Invalidenstraße 23, 10115 Berlin [2]",
+        "Rosenheimer Straße 47, 81669 München [3]",
+        "Kantstraße 92, 10623 Berlin [1]",
+        "Prenzlauer Allee 88, 10405 Berlin [1]",
+        "Brunnenstraße 75, 10119 Berlin [1]",
+        "Boxhagener Straße 54, 10245 Berlin [3]",
+        "Türkenstraße 42, 80799 München [1]",
+        "Türkenstraße 12, 80799 München [1]",
+        "Invalidenstraße 89, 10115 Berlin [3]",
+        "Bergmannstraße 40, 10961 Berlin [4]",
+        "Kurfürstendamm 19, 10719 Berlin [2]",
+        "Boxhagener Straße 64, 10245 Berlin [4]",
+        "Potsdamer Straße 41, 10785 Berlin [5]",
+        "Oranienstraße 28, 10999 Berlin [1]",
+        "Sonnenallee 101, 12045 Berlin [2]",
+        "Kollwitzstraße 1, 10405 Berlin [2]",
+        "Sendlinger Straße 119, 80331 München [1]",
+        "Sonnenallee 114, 12045 Berlin [3]",
+        "Oranienstraße 22, 10999 Berlin [1]",
+        "Prenzlauer Allee 93, 10405 Berlin [1]",
+        "Schellingstraße 43, 80799 München [1]",
+        "Potsdamer Straße 59, 10785 Berlin [1]",
+        "Warschauer Straße 70, 10243 Berlin [4]",
+        "Invalidenstraße 118, 10115 Berlin [1]",
+        "Torstraße 69, 10119 Berlin [1]",
+        "Brunnenstraße 86, 10119 Berlin [2]",
+        "Sonnenallee 103, 12045 Berlin [4]",
+        "Sendlinger Straße 11, 80331 München [3]",
+        "Schönhauser Allee 102, 10435 Berlin [2]",
+        "Kollwitzstraße 83, 10405 Berlin [2]",
+        "Rosenheimer Straße 66, 81669 München [1]",
+        "Schönhauser Allee 113, 10435 Berlin [1]",
+        "Alexanderplatz 51, 10178 Berlin [1]",
+        "Rosenheimer Straße 94, 81669 München [1]",
+        "Friedrichstraße 73, 10117 Berlin [1]",
+        "Brunnenstraße 45, 10119 Berlin [2]",
+        "Kollwitzstraße 82, 10405 Berlin [4]",
+        "Brunnenstraße 6, 10119 Berlin [1]",
+        "Maximilianstraße 120, 80539 München [2]",
+        "Kantstraße 46, 10623 Berlin [1]",
+        "Lindwurmstraße 13, 80337 München [3]",
+        "Alexanderplatz 9, 10178 Berlin [2]",
+        "Sendlinger Straße 19, 80331 München [3]",
+        "Torstraße 9, 10119 Berlin [3]",
+        "Hauptstraße 38, 10827 Berlin [2]",
+        "Kaufingerstraße 120, 80331 München [1]",
+        "Torstraße 7, 10119 Berlin [1]",
+        "Leopoldstraße 31, 80802 München [1]",
+        "Schönhauser Allee 60, 10435 Berlin [1]",
+        "Sendlinger Straße 58, 80331 München [1]",
+        "Friedrichstraße 7, 10117 Berlin [1]"
+      ],
+      "perLine": [],
+      "stops": [
+        {
+          "address": "Warschauer Straße 69, 10243 Berlin",
+          "parcels": 2,
+          "note": "Ben Beispiel",
+          "flag": null,
+          "norm": "warschauer str 69 10243 berlin"
+        },
+        {
+          "address": "Potsdamer Straße 60, 10785 Berlin",
+          "parcels": 2,
+          "note": "Clara Probegut; Abstellgenehmigung",
+          "flag": null,
+          "norm": "potsdamer str 60 10785 berlin"
+        },
+        {
+          "address": "Müllerstraße 65, 13353 Berlin",
+          "parcels": 1,
+          "note": "David Fiktiva; Hinterhaus",
+          "flag": null,
+          "norm": "muellerstr 65 13353 berlin"
+        },
+        {
+          "address": "Friedrichstraße 74, 10117 Berlin",
+          "parcels": 4,
+          "note": "Ella Musterfrau",
+          "flag": null,
+          "norm": "friedrichstr 74 10117 berlin"
+        },
+        {
+          "address": "Kastanienallee 101, 10435 Berlin",
+          "parcels": 4,
+          "note": "Finn Exempla",
+          "flag": null,
+          "norm": "kastanienallee 101 10435 berlin"
+        },
+        {
+          "address": "Warschauer Straße 51, 10243 Berlin",
+          "parcels": 1,
+          "note": "Greta Platzhalter; klingeln",
+          "flag": null,
+          "norm": "warschauer str 51 10243 berlin"
+        },
+        {
+          "address": "Müllerstraße 70, 13353 Berlin",
+          "parcels": 1,
+          "note": "Hannes Mustermann; Nachbar",
+          "flag": null,
+          "norm": "muellerstr 70 13353 berlin"
+        },
+        {
+          "address": "Alexanderplatz 35, 10178 Berlin",
+          "parcels": 1,
+          "note": "Ida Blindtext",
+          "flag": null,
+          "norm": "alexanderplatz 35 10178 berlin"
+        },
+        {
+          "address": "Schellingstraße 71, 80799 München",
+          "parcels": 1,
+          "note": "Jonas Demohaus",
+          "flag": null,
+          "norm": "schellingstr 71 80799 muenchen"
+        },
+        {
+          "address": "Potsdamer Straße 105, 10785 Berlin",
+          "parcels": 1,
+          "note": "Kira Testmann",
+          "flag": null,
+          "norm": "potsdamer str 105 10785 berlin"
+        },
+        {
+          "address": "Kaufingerstraße 38, 80331 München",
+          "parcels": 1,
+          "note": "Lukas Beispiel; Abstellgenehmigung",
+          "flag": null,
+          "norm": "kaufingerstr 38 80331 muenchen"
+        },
+        {
+          "address": "Oranienstraße 88, 10999 Berlin",
+          "parcels": 1,
+          "note": "Mia Probegut; klingeln",
+          "flag": null,
+          "norm": "oranienstr 88 10999 berlin"
+        },
+        {
+          "address": "Torstraße 14, 10119 Berlin",
+          "parcels": 1,
+          "note": "Noah Fiktiva",
+          "flag": null,
+          "norm": "torstr 14 10119 berlin"
+        },
+        {
+          "address": "Schellingstraße 56, 80799 München",
+          "parcels": 2,
+          "note": "Olga Musterfrau; Abstellgenehmigung",
+          "flag": null,
+          "norm": "schellingstr 56 80799 muenchen"
+        },
+        {
+          "address": "Sonnenallee 120, 12045 Berlin",
+          "parcels": 1,
+          "note": "Paul Exempla; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "sonnenallee 120 12045 berlin"
+        },
+        {
+          "address": "Müllerstraße 69, 13353 Berlin",
+          "parcels": 3,
+          "note": "Rosa Platzhalter; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "muellerstr 69 13353 berlin"
+        },
+        {
+          "address": "Warschauer Straße 99, 10243 Berlin",
+          "parcels": 1,
+          "note": "Sami Mustermann; Nachbar",
+          "flag": null,
+          "norm": "warschauer str 99 10243 berlin"
+        },
+        {
+          "address": "Kastanienallee 43, 10435 Berlin",
+          "parcels": 5,
+          "note": "Tilda Blindtext; Nachbar",
+          "flag": null,
+          "norm": "kastanienallee 43 10435 berlin"
+        },
+        {
+          "address": "Boxhagener Straße 113, 10245 Berlin",
+          "parcels": 1,
+          "note": "Vito Demohaus; Nachbar",
+          "flag": null,
+          "norm": "boxhagener str 113 10245 berlin"
+        },
+        {
+          "address": "Brunnenstraße 112, 10119 Berlin",
+          "parcels": 1,
+          "note": "Anna Testmann",
+          "flag": null,
+          "norm": "brunnenstr 112 10119 berlin"
+        },
+        {
+          "address": "Kastanienallee 83, 10435 Berlin",
+          "parcels": 2,
+          "note": "Ben Beispiel",
+          "flag": null,
+          "norm": "kastanienallee 83 10435 berlin"
+        },
+        {
+          "address": "Müllerstraße 3, 13353 Berlin",
+          "parcels": 5,
+          "note": "Clara Probegut; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "muellerstr 3 13353 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 6, 10405 Berlin",
+          "parcels": 3,
+          "note": "David Fiktiva",
+          "flag": null,
+          "norm": "kollwitzstr 6 10405 berlin"
+        },
+        {
+          "address": "Karl-Marx-Allee 114, 10243 Berlin",
+          "parcels": 2,
+          "note": "Ella Musterfrau; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "karl marx allee 114 10243 berlin"
+        },
+        {
+          "address": "Invalidenstraße 1, 10115 Berlin",
+          "parcels": 2,
+          "note": "Finn Exempla; Hinterhaus",
+          "flag": null,
+          "norm": "invalidenstr 1 10115 berlin"
+        },
+        {
+          "address": "Torstraße 53, 10119 Berlin",
+          "parcels": 1,
+          "note": "Greta Platzhalter; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "torstr 53 10119 berlin"
+        },
+        {
+          "address": "Torstraße 73, 10119 Berlin",
+          "parcels": 4,
+          "note": "Hannes Mustermann",
+          "flag": null,
+          "norm": "torstr 73 10119 berlin"
+        },
+        {
+          "address": "Prenzlauer Allee 108, 10405 Berlin",
+          "parcels": 2,
+          "note": "Ida Blindtext; Abstellgenehmigung",
+          "flag": null,
+          "norm": "prenzlauer allee 108 10405 berlin"
+        },
+        {
+          "address": "Sonnenallee 93, 12045 Berlin",
+          "parcels": 2,
+          "note": "Jonas Demohaus; Abstellgenehmigung",
+          "flag": null,
+          "norm": "sonnenallee 93 12045 berlin"
+        },
+        {
+          "address": "Kaufingerstraße 8, 80331 München",
+          "parcels": 1,
+          "note": "Kira Testmann; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "kaufingerstr 8 80331 muenchen"
+        },
+        {
+          "address": "Kurfürstendamm 89, 10719 Berlin",
+          "parcels": 5,
+          "note": "Lukas Beispiel; Nachbar",
+          "flag": null,
+          "norm": "kurfuerstendamm 89 10719 berlin"
+        },
+        {
+          "address": "Schönhauser Allee 53, 10435 Berlin",
+          "parcels": 4,
+          "note": "Mia Probegut",
+          "flag": null,
+          "norm": "schoenhauser allee 53 10435 berlin"
+        },
+        {
+          "address": "Lindwurmstraße 54, 80337 München",
+          "parcels": 3,
+          "note": "Noah Fiktiva; Abstellgenehmigung",
+          "flag": null,
+          "norm": "lindwurmstr 54 80337 muenchen"
+        },
+        {
+          "address": "Friedrichstraße 94, 10117 Berlin",
+          "parcels": 1,
+          "note": "Olga Musterfrau; klingeln",
+          "flag": null,
+          "norm": "friedrichstr 94 10117 berlin"
+        },
+        {
+          "address": "Leopoldstraße 119, 80802 München",
+          "parcels": 5,
+          "note": "Paul Exempla; Abstellgenehmigung",
+          "flag": null,
+          "norm": "leopoldstr 119 80802 muenchen"
+        },
+        {
+          "address": "Leopoldstraße 21, 80802 München",
+          "parcels": 1,
+          "note": "Rosa Platzhalter; Nachbar",
+          "flag": null,
+          "norm": "leopoldstr 21 80802 muenchen"
+        },
+        {
+          "address": "Schellingstraße 10, 80799 München",
+          "parcels": 1,
+          "note": "Sami Mustermann",
+          "flag": null,
+          "norm": "schellingstr 10 80799 muenchen"
+        },
+        {
+          "address": "Hauptstraße 22, 10827 Berlin",
+          "parcels": 1,
+          "note": "Tilda Blindtext; Hinterhaus",
+          "flag": null,
+          "norm": "hauptstr 22 10827 berlin"
+        },
+        {
+          "address": "Müllerstraße 103, 13353 Berlin",
+          "parcels": 2,
+          "note": "Vito Demohaus; Nachbar",
+          "flag": null,
+          "norm": "muellerstr 103 13353 berlin"
+        },
+        {
+          "address": "Sonnenallee 62, 12045 Berlin",
+          "parcels": 2,
+          "note": "Anna Testmann",
+          "flag": null,
+          "norm": "sonnenallee 62 12045 berlin"
+        },
+        {
+          "address": "Kaufingerstraße 102, 80331 München",
+          "parcels": 1,
+          "note": "Ben Beispiel",
+          "flag": null,
+          "norm": "kaufingerstr 102 80331 muenchen"
+        },
+        {
+          "address": "Friedrichstraße 63, 10117 Berlin",
+          "parcels": 1,
+          "note": "Clara Probegut; Nachbar",
+          "flag": null,
+          "norm": "friedrichstr 63 10117 berlin"
+        },
+        {
+          "address": "Boxhagener Straße 5, 10245 Berlin",
+          "parcels": 2,
+          "note": "David Fiktiva",
+          "flag": null,
+          "norm": "boxhagener str 5 10245 berlin"
+        },
+        {
+          "address": "Rosenheimer Straße 81, 81669 München",
+          "parcels": 1,
+          "note": "Ella Musterfrau",
+          "flag": null,
+          "norm": "rosenheimer str 81 81669 muenchen"
+        },
+        {
+          "address": "Schellingstraße 72, 80799 München",
+          "parcels": 1,
+          "note": "Finn Exempla",
+          "flag": null,
+          "norm": "schellingstr 72 80799 muenchen"
+        },
+        {
+          "address": "Boxhagener Straße 19, 10245 Berlin",
+          "parcels": 3,
+          "note": "Greta Platzhalter; Abstellgenehmigung",
+          "flag": null,
+          "norm": "boxhagener str 19 10245 berlin"
+        },
+        {
+          "address": "Leopoldstraße 78, 80802 München",
+          "parcels": 4,
+          "note": "Hannes Mustermann; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "leopoldstr 78 80802 muenchen"
+        },
+        {
+          "address": "Oranienstraße 54, 10999 Berlin",
+          "parcels": 2,
+          "note": "Ida Blindtext; Abstellgenehmigung",
+          "flag": null,
+          "norm": "oranienstr 54 10999 berlin"
+        },
+        {
+          "address": "Potsdamer Straße 8, 10785 Berlin",
+          "parcels": 3,
+          "note": "Jonas Demohaus; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "potsdamer str 8 10785 berlin"
+        },
+        {
+          "address": "Oranienstraße 89, 10999 Berlin",
+          "parcels": 1,
+          "note": "Kira Testmann; Abstellgenehmigung",
+          "flag": null,
+          "norm": "oranienstr 89 10999 berlin"
+        },
+        {
+          "address": "Schellingstraße 62, 80799 München",
+          "parcels": 1,
+          "note": "Lukas Beispiel",
+          "flag": null,
+          "norm": "schellingstr 62 80799 muenchen"
+        },
+        {
+          "address": "Alexanderplatz 96, 10178 Berlin",
+          "parcels": 1,
+          "note": "Mia Probegut; klingeln",
+          "flag": null,
+          "norm": "alexanderplatz 96 10178 berlin"
+        },
+        {
+          "address": "Invalidenstraße 31, 10115 Berlin",
+          "parcels": 2,
+          "note": "Noah Fiktiva",
+          "flag": null,
+          "norm": "invalidenstr 31 10115 berlin"
+        },
+        {
+          "address": "Bergmannstraße 89, 10961 Berlin",
+          "parcels": 1,
+          "note": "Olga Musterfrau; Hinterhaus",
+          "flag": null,
+          "norm": "bergmannstr 89 10961 berlin"
+        },
+        {
+          "address": "Kastanienallee 10, 10435 Berlin",
+          "parcels": 2,
+          "note": "Paul Exempla; klingeln",
+          "flag": null,
+          "norm": "kastanienallee 10 10435 berlin"
+        },
+        {
+          "address": "Potsdamer Straße 46, 10785 Berlin",
+          "parcels": 1,
+          "note": "Rosa Platzhalter; Nachbar",
+          "flag": null,
+          "norm": "potsdamer str 46 10785 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 35, 10405 Berlin",
+          "parcels": 1,
+          "note": "Sami Mustermann",
+          "flag": null,
+          "norm": "kollwitzstr 35 10405 berlin"
+        },
+        {
+          "address": "Potsdamer Straße 75, 10785 Berlin",
+          "parcels": 3,
+          "note": "Tilda Blindtext; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "potsdamer str 75 10785 berlin"
+        },
+        {
+          "address": "Schellingstraße 1, 80799 München",
+          "parcels": 2,
+          "note": "Vito Demohaus; klingeln",
+          "flag": null,
+          "norm": "schellingstr 1 80799 muenchen"
+        },
+        {
+          "address": "Schönhauser Allee 64, 10435 Berlin",
+          "parcels": 1,
+          "note": "Anna Testmann",
+          "flag": null,
+          "norm": "schoenhauser allee 64 10435 berlin"
+        },
+        {
+          "address": "Brunnenstraße 42, 10119 Berlin",
+          "parcels": 4,
+          "note": "Ben Beispiel; klingeln",
+          "flag": null,
+          "norm": "brunnenstr 42 10119 berlin"
+        },
+        {
+          "address": "Kantstraße 114, 10623 Berlin",
+          "parcels": 1,
+          "note": "Clara Probegut; Abstellgenehmigung",
+          "flag": null,
+          "norm": "kantstr 114 10623 berlin"
+        },
+        {
+          "address": "Alexanderplatz 13, 10178 Berlin",
+          "parcels": 1,
+          "note": "David Fiktiva",
+          "flag": null,
+          "norm": "alexanderplatz 13 10178 berlin"
+        },
+        {
+          "address": "Leopoldstraße 100, 80802 München",
+          "parcels": 1,
+          "note": "Ella Musterfrau; Abstellgenehmigung",
+          "flag": null,
+          "norm": "leopoldstr 100 80802 muenchen"
+        },
+        {
+          "address": "Kantstraße 24, 10623 Berlin",
+          "parcels": 4,
+          "note": "Finn Exempla",
+          "flag": null,
+          "norm": "kantstr 24 10623 berlin"
+        },
+        {
+          "address": "Türkenstraße 81, 80799 München",
+          "parcels": 1,
+          "note": "Greta Platzhalter",
+          "flag": null,
+          "norm": "tuerkenstr 81 80799 muenchen"
+        },
+        {
+          "address": "Alexanderplatz 42, 10178 Berlin",
+          "parcels": 2,
+          "note": "Hannes Mustermann",
+          "flag": null,
+          "norm": "alexanderplatz 42 10178 berlin"
+        },
+        {
+          "address": "Müllerstraße 87, 13353 Berlin",
+          "parcels": 5,
+          "note": "Ida Blindtext; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "muellerstr 87 13353 berlin"
+        },
+        {
+          "address": "Maximilianstraße 42, 80539 München",
+          "parcels": 2,
+          "note": "Jonas Demohaus; Abstellgenehmigung",
+          "flag": null,
+          "norm": "maximilianstr 42 80539 muenchen"
+        },
+        {
+          "address": "Kaufingerstraße 105, 80331 München",
+          "parcels": 3,
+          "note": "Kira Testmann; Nachbar",
+          "flag": null,
+          "norm": "kaufingerstr 105 80331 muenchen"
+        },
+        {
+          "address": "Kantstraße 58, 10623 Berlin",
+          "parcels": 4,
+          "note": "Lukas Beispiel; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "kantstr 58 10623 berlin"
+        },
+        {
+          "address": "Prenzlauer Allee 24, 10405 Berlin",
+          "parcels": 3,
+          "note": "Mia Probegut; klingeln",
+          "flag": null,
+          "norm": "prenzlauer allee 24 10405 berlin"
+        },
+        {
+          "address": "Müllerstraße 43, 13353 Berlin",
+          "parcels": 2,
+          "note": "Noah Fiktiva; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "muellerstr 43 13353 berlin"
+        },
+        {
+          "address": "Schönhauser Allee 52, 10435 Berlin",
+          "parcels": 5,
+          "note": "Olga Musterfrau",
+          "flag": null,
+          "norm": "schoenhauser allee 52 10435 berlin"
+        },
+        {
+          "address": "Sonnenallee 88, 12045 Berlin",
+          "parcels": 2,
+          "note": "Paul Exempla; Abstellgenehmigung",
+          "flag": null,
+          "norm": "sonnenallee 88 12045 berlin"
+        },
+        {
+          "address": "Schellingstraße 92, 80799 München",
+          "parcels": 6,
+          "note": "Rosa Platzhalter; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "schellingstr 92 80799 muenchen"
+        },
+        {
+          "address": "Sendlinger Straße 29, 80331 München",
+          "parcels": 1,
+          "note": "Sami Mustermann; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "sendlinger str 29 80331 muenchen"
+        },
+        {
+          "address": "Bergmannstraße 73, 10961 Berlin",
+          "parcels": 6,
+          "note": "Tilda Blindtext; Nachbar",
+          "flag": null,
+          "norm": "bergmannstr 73 10961 berlin"
+        },
+        {
+          "address": "Schellingstraße 83, 80799 München",
+          "parcels": 1,
+          "note": "Vito Demohaus; klingeln",
+          "flag": null,
+          "norm": "schellingstr 83 80799 muenchen"
+        },
+        {
+          "address": "Schönhauser Allee 56, 10435 Berlin",
+          "parcels": 5,
+          "note": "Anna Testmann; klingeln",
+          "flag": null,
+          "norm": "schoenhauser allee 56 10435 berlin"
+        },
+        {
+          "address": "Bergmannstraße 117, 10961 Berlin",
+          "parcels": 3,
+          "note": "Ben Beispiel",
+          "flag": null,
+          "norm": "bergmannstr 117 10961 berlin"
+        },
+        {
+          "address": "Alexanderplatz 50, 10178 Berlin",
+          "parcels": 2,
+          "note": "Clara Probegut",
+          "flag": null,
+          "norm": "alexanderplatz 50 10178 berlin"
+        },
+        {
+          "address": "Potsdamer Straße 116, 10785 Berlin",
+          "parcels": 1,
+          "note": "David Fiktiva; klingeln",
+          "flag": null,
+          "norm": "potsdamer str 116 10785 berlin"
+        },
+        {
+          "address": "Boxhagener Straße 12, 10245 Berlin",
+          "parcels": 2,
+          "note": "Ella Musterfrau; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "boxhagener str 12 10245 berlin"
+        },
+        {
+          "address": "Hauptstraße 77, 10827 Berlin",
+          "parcels": 4,
+          "note": "Finn Exempla",
+          "flag": null,
+          "norm": "hauptstr 77 10827 berlin"
+        },
+        {
+          "address": "Karl-Marx-Allee 86, 10243 Berlin",
+          "parcels": 1,
+          "note": "Greta Platzhalter; klingeln",
+          "flag": null,
+          "norm": "karl marx allee 86 10243 berlin"
+        },
+        {
+          "address": "Schönhauser Allee 81, 10435 Berlin",
+          "parcels": 4,
+          "note": "Hannes Mustermann; Abstellgenehmigung",
+          "flag": null,
+          "norm": "schoenhauser allee 81 10435 berlin"
+        },
+        {
+          "address": "Müllerstraße 94, 13353 Berlin",
+          "parcels": 1,
+          "note": "Ida Blindtext; klingeln",
+          "flag": null,
+          "norm": "muellerstr 94 13353 berlin"
+        },
+        {
+          "address": "Torstraße 28, 10119 Berlin",
+          "parcels": 3,
+          "note": "Jonas Demohaus",
+          "flag": null,
+          "norm": "torstr 28 10119 berlin"
+        },
+        {
+          "address": "Kurfürstendamm 86, 10719 Berlin",
+          "parcels": 1,
+          "note": "Kira Testmann; Abstellgenehmigung",
+          "flag": null,
+          "norm": "kurfuerstendamm 86 10719 berlin"
+        },
+        {
+          "address": "Alexanderplatz 40, 10178 Berlin",
+          "parcels": 1,
+          "note": "Lukas Beispiel",
+          "flag": null,
+          "norm": "alexanderplatz 40 10178 berlin"
+        },
+        {
+          "address": "Boxhagener Straße 85, 10245 Berlin",
+          "parcels": 3,
+          "note": "Mia Probegut; Hinterhaus",
+          "flag": null,
+          "norm": "boxhagener str 85 10245 berlin"
+        },
+        {
+          "address": "Alexanderplatz 107, 10178 Berlin",
+          "parcels": 1,
+          "note": "Noah Fiktiva; klingeln",
+          "flag": null,
+          "norm": "alexanderplatz 107 10178 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 21, 10405 Berlin",
+          "parcels": 1,
+          "note": "Olga Musterfrau",
+          "flag": null,
+          "norm": "kollwitzstr 21 10405 berlin"
+        },
+        {
+          "address": "Prenzlauer Allee 45, 10405 Berlin",
+          "parcels": 1,
+          "note": "Paul Exempla; klingeln",
+          "flag": null,
+          "norm": "prenzlauer allee 45 10405 berlin"
+        },
+        {
+          "address": "Hauptstraße 56, 10827 Berlin",
+          "parcels": 4,
+          "note": "Rosa Platzhalter; Abstellgenehmigung",
+          "flag": null,
+          "norm": "hauptstr 56 10827 berlin"
+        },
+        {
+          "address": "Potsdamer Straße 20, 10785 Berlin",
+          "parcels": 6,
+          "note": "Sami Mustermann; Abstellgenehmigung",
+          "flag": null,
+          "norm": "potsdamer str 20 10785 berlin"
+        },
+        {
+          "address": "Leopoldstraße 55, 80802 München",
+          "parcels": 1,
+          "note": "Tilda Blindtext; Hinterhaus",
+          "flag": null,
+          "norm": "leopoldstr 55 80802 muenchen"
+        },
+        {
+          "address": "Invalidenstraße 10, 10115 Berlin",
+          "parcels": 1,
+          "note": "Vito Demohaus",
+          "flag": null,
+          "norm": "invalidenstr 10 10115 berlin"
+        },
+        {
+          "address": "Kastanienallee 25, 10435 Berlin",
+          "parcels": 3,
+          "note": "Anna Testmann; Abstellgenehmigung",
+          "flag": null,
+          "norm": "kastanienallee 25 10435 berlin"
+        },
+        {
+          "address": "Leopoldstraße 26, 80802 München",
+          "parcels": 1,
+          "note": "Ben Beispiel; Abstellgenehmigung",
+          "flag": null,
+          "norm": "leopoldstr 26 80802 muenchen"
+        },
+        {
+          "address": "Torstraße 8, 10119 Berlin",
+          "parcels": 1,
+          "note": "Clara Probegut; Nachbar",
+          "flag": null,
+          "norm": "torstr 8 10119 berlin"
+        },
+        {
+          "address": "Rosenheimer Straße 88, 81669 München",
+          "parcels": 2,
+          "note": "David Fiktiva; Hinterhaus",
+          "flag": null,
+          "norm": "rosenheimer str 88 81669 muenchen"
+        },
+        {
+          "address": "Leopoldstraße 108, 80802 München",
+          "parcels": 3,
+          "note": "Ella Musterfrau; Abstellgenehmigung",
+          "flag": null,
+          "norm": "leopoldstr 108 80802 muenchen"
+        },
+        {
+          "address": "Schellingstraße 115, 80799 München",
+          "parcels": 3,
+          "note": "Finn Exempla; klingeln",
+          "flag": null,
+          "norm": "schellingstr 115 80799 muenchen"
+        },
+        {
+          "address": "Müllerstraße 88, 13353 Berlin",
+          "parcels": 1,
+          "note": "Greta Platzhalter",
+          "flag": null,
+          "norm": "muellerstr 88 13353 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 67, 10405 Berlin",
+          "parcels": 1,
+          "note": "Hannes Mustermann; Abstellgenehmigung",
+          "flag": null,
+          "norm": "kollwitzstr 67 10405 berlin"
+        },
+        {
+          "address": "Sendlinger Straße 36, 80331 München",
+          "parcels": 2,
+          "note": "Ida Blindtext; Abstellgenehmigung",
+          "flag": null,
+          "norm": "sendlinger str 36 80331 muenchen"
+        },
+        {
+          "address": "Oranienstraße 5, 10999 Berlin",
+          "parcels": 1,
+          "note": "Jonas Demohaus",
+          "flag": null,
+          "norm": "oranienstr 5 10999 berlin"
+        },
+        {
+          "address": "Müllerstraße 66, 13353 Berlin",
+          "parcels": 1,
+          "note": "Kira Testmann; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "muellerstr 66 13353 berlin"
+        },
+        {
+          "address": "Prenzlauer Allee 72, 10405 Berlin",
+          "parcels": 2,
+          "note": "Lukas Beispiel",
+          "flag": null,
+          "norm": "prenzlauer allee 72 10405 berlin"
+        },
+        {
+          "address": "Kantstraße 43, 10623 Berlin",
+          "parcels": 1,
+          "note": "Mia Probegut",
+          "flag": null,
+          "norm": "kantstr 43 10623 berlin"
+        },
+        {
+          "address": "Schellingstraße 13, 80799 München",
+          "parcels": 1,
+          "note": "Noah Fiktiva; Abstellgenehmigung",
+          "flag": null,
+          "norm": "schellingstr 13 80799 muenchen"
+        },
+        {
+          "address": "Maximilianstraße 26, 80539 München",
+          "parcels": 1,
+          "note": "Olga Musterfrau",
+          "flag": null,
+          "norm": "maximilianstr 26 80539 muenchen"
+        },
+        {
+          "address": "Sendlinger Straße 33, 80331 München",
+          "parcels": 2,
+          "note": "Paul Exempla; klingeln",
+          "flag": null,
+          "norm": "sendlinger str 33 80331 muenchen"
+        },
+        {
+          "address": "Kollwitzstraße 62, 10405 Berlin",
+          "parcels": 1,
+          "note": "Rosa Platzhalter; klingeln",
+          "flag": null,
+          "norm": "kollwitzstr 62 10405 berlin"
+        },
+        {
+          "address": "Rosenheimer Straße 102, 81669 München",
+          "parcels": 4,
+          "note": "Sami Mustermann",
+          "flag": null,
+          "norm": "rosenheimer str 102 81669 muenchen"
+        },
+        {
+          "address": "Kastanienallee 26, 10435 Berlin",
+          "parcels": 1,
+          "note": "Tilda Blindtext; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "kastanienallee 26 10435 berlin"
+        },
+        {
+          "address": "Oranienstraße 104, 10999 Berlin",
+          "parcels": 1,
+          "note": "Vito Demohaus; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "oranienstr 104 10999 berlin"
+        },
+        {
+          "address": "Hauptstraße 60, 10827 Berlin",
+          "parcels": 1,
+          "note": "Anna Testmann; Nachbar",
+          "flag": null,
+          "norm": "hauptstr 60 10827 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 108, 10405 Berlin",
+          "parcels": 3,
+          "note": "Ben Beispiel; klingeln",
+          "flag": null,
+          "norm": "kollwitzstr 108 10405 berlin"
+        },
+        {
+          "address": "Prenzlauer Allee 90, 10405 Berlin",
+          "parcels": 1,
+          "note": "Clara Probegut; Hinterhaus",
+          "flag": null,
+          "norm": "prenzlauer allee 90 10405 berlin"
+        },
+        {
+          "address": "Warschauer Straße 80, 10243 Berlin",
+          "parcels": 1,
+          "note": "David Fiktiva; Nachbar",
+          "flag": null,
+          "norm": "warschauer str 80 10243 berlin"
+        },
+        {
+          "address": "Leopoldstraße 103, 80802 München",
+          "parcels": 1,
+          "note": "Ella Musterfrau; Nachbar",
+          "flag": null,
+          "norm": "leopoldstr 103 80802 muenchen"
+        },
+        {
+          "address": "Kantstraße 73, 10623 Berlin",
+          "parcels": 2,
+          "note": "Finn Exempla; Hinterhaus",
+          "flag": null,
+          "norm": "kantstr 73 10623 berlin"
+        },
+        {
+          "address": "Leopoldstraße 11, 80802 München",
+          "parcels": 1,
+          "note": "Greta Platzhalter; klingeln",
+          "flag": null,
+          "norm": "leopoldstr 11 80802 muenchen"
+        },
+        {
+          "address": "Invalidenstraße 98, 10115 Berlin",
+          "parcels": 2,
+          "note": "Hannes Mustermann",
+          "flag": null,
+          "norm": "invalidenstr 98 10115 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 47, 10405 Berlin",
+          "parcels": 1,
+          "note": "Ida Blindtext; Abstellgenehmigung",
+          "flag": null,
+          "norm": "kollwitzstr 47 10405 berlin"
+        },
+        {
+          "address": "Kaufingerstraße 51, 80331 München",
+          "parcels": 1,
+          "note": "Jonas Demohaus; Nachbar",
+          "flag": null,
+          "norm": "kaufingerstr 51 80331 muenchen"
+        },
+        {
+          "address": "Potsdamer Straße 2, 10785 Berlin",
+          "parcels": 2,
+          "note": "Kira Testmann; Nachbar",
+          "flag": null,
+          "norm": "potsdamer str 2 10785 berlin"
+        },
+        {
+          "address": "Kaufingerstraße 46, 80331 München",
+          "parcels": 6,
+          "note": "Lukas Beispiel; Hinterhaus",
+          "flag": null,
+          "norm": "kaufingerstr 46 80331 muenchen"
+        },
+        {
+          "address": "Kollwitzstraße 16, 10405 Berlin",
+          "parcels": 4,
+          "note": "Mia Probegut; klingeln",
+          "flag": null,
+          "norm": "kollwitzstr 16 10405 berlin"
+        },
+        {
+          "address": "Kastanienallee 68, 10435 Berlin",
+          "parcels": 1,
+          "note": "Noah Fiktiva; klingeln",
+          "flag": null,
+          "norm": "kastanienallee 68 10435 berlin"
+        },
+        {
+          "address": "Sonnenallee 39, 12045 Berlin",
+          "parcels": 2,
+          "note": "Olga Musterfrau; klingeln",
+          "flag": null,
+          "norm": "sonnenallee 39 12045 berlin"
+        },
+        {
+          "address": "Bergmannstraße 87, 10961 Berlin",
+          "parcels": 5,
+          "note": "Paul Exempla; Nachbar",
+          "flag": null,
+          "norm": "bergmannstr 87 10961 berlin"
+        },
+        {
+          "address": "Alexanderplatz 5, 10178 Berlin",
+          "parcels": 5,
+          "note": "Rosa Platzhalter; Hinterhaus",
+          "flag": null,
+          "norm": "alexanderplatz 5 10178 berlin"
+        },
+        {
+          "address": "Karl-Marx-Allee 59, 10243 Berlin",
+          "parcels": 5,
+          "note": "Sami Mustermann",
+          "flag": null,
+          "norm": "karl marx allee 59 10243 berlin"
+        },
+        {
+          "address": "Schellingstraße 48, 80799 München",
+          "parcels": 1,
+          "note": "Tilda Blindtext; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "schellingstr 48 80799 muenchen"
+        },
+        {
+          "address": "Leopoldstraße 73, 80802 München",
+          "parcels": 1,
+          "note": "Vito Demohaus; Nachbar",
+          "flag": null,
+          "norm": "leopoldstr 73 80802 muenchen"
+        },
+        {
+          "address": "Sendlinger Straße 12, 80331 München",
+          "parcels": 2,
+          "note": "Anna Testmann; klingeln",
+          "flag": null,
+          "norm": "sendlinger str 12 80331 muenchen"
+        },
+        {
+          "address": "Kurfürstendamm 55, 10719 Berlin",
+          "parcels": 1,
+          "note": "Ben Beispiel; Hinterhaus",
+          "flag": null,
+          "norm": "kurfuerstendamm 55 10719 berlin"
+        },
+        {
+          "address": "Invalidenstraße 29, 10115 Berlin",
+          "parcels": 4,
+          "note": "Clara Probegut",
+          "flag": null,
+          "norm": "invalidenstr 29 10115 berlin"
+        },
+        {
+          "address": "Maximilianstraße 48, 80539 München",
+          "parcels": 4,
+          "note": "David Fiktiva",
+          "flag": null,
+          "norm": "maximilianstr 48 80539 muenchen"
+        },
+        {
+          "address": "Prenzlauer Allee 101, 10405 Berlin",
+          "parcels": 2,
+          "note": "Ella Musterfrau; Hinterhaus",
+          "flag": null,
+          "norm": "prenzlauer allee 101 10405 berlin"
+        },
+        {
+          "address": "Sonnenallee 54, 12045 Berlin",
+          "parcels": 1,
+          "note": "Finn Exempla",
+          "flag": null,
+          "norm": "sonnenallee 54 12045 berlin"
+        },
+        {
+          "address": "Hauptstraße 7, 10827 Berlin",
+          "parcels": 2,
+          "note": "Greta Platzhalter",
+          "flag": null,
+          "norm": "hauptstr 7 10827 berlin"
+        },
+        {
+          "address": "Müllerstraße 24, 13353 Berlin",
+          "parcels": 1,
+          "note": "Hannes Mustermann; klingeln",
+          "flag": null,
+          "norm": "muellerstr 24 13353 berlin"
+        },
+        {
+          "address": "Torstraße 93, 10119 Berlin",
+          "parcels": 2,
+          "note": "Ida Blindtext; Hinterhaus",
+          "flag": null,
+          "norm": "torstr 93 10119 berlin"
+        },
+        {
+          "address": "Lindwurmstraße 110, 80337 München",
+          "parcels": 3,
+          "note": "Jonas Demohaus; Hinterhaus",
+          "flag": null,
+          "norm": "lindwurmstr 110 80337 muenchen"
+        },
+        {
+          "address": "Invalidenstraße 23, 10115 Berlin",
+          "parcels": 2,
+          "note": "Kira Testmann; Nachbar",
+          "flag": null,
+          "norm": "invalidenstr 23 10115 berlin"
+        },
+        {
+          "address": "Rosenheimer Straße 47, 81669 München",
+          "parcels": 3,
+          "note": "Lukas Beispiel; Nachbar",
+          "flag": null,
+          "norm": "rosenheimer str 47 81669 muenchen"
+        },
+        {
+          "address": "Kantstraße 92, 10623 Berlin",
+          "parcels": 1,
+          "note": "Mia Probegut; Hinterhaus",
+          "flag": null,
+          "norm": "kantstr 92 10623 berlin"
+        },
+        {
+          "address": "Prenzlauer Allee 88, 10405 Berlin",
+          "parcels": 1,
+          "note": "Noah Fiktiva",
+          "flag": null,
+          "norm": "prenzlauer allee 88 10405 berlin"
+        },
+        {
+          "address": "Brunnenstraße 75, 10119 Berlin",
+          "parcels": 1,
+          "note": "Olga Musterfrau; Abstellgenehmigung",
+          "flag": null,
+          "norm": "brunnenstr 75 10119 berlin"
+        },
+        {
+          "address": "Boxhagener Straße 54, 10245 Berlin",
+          "parcels": 3,
+          "note": "Paul Exempla",
+          "flag": null,
+          "norm": "boxhagener str 54 10245 berlin"
+        },
+        {
+          "address": "Türkenstraße 42, 80799 München",
+          "parcels": 1,
+          "note": "Rosa Platzhalter",
+          "flag": null,
+          "norm": "tuerkenstr 42 80799 muenchen"
+        },
+        {
+          "address": "Türkenstraße 12, 80799 München",
+          "parcels": 1,
+          "note": "Sami Mustermann",
+          "flag": null,
+          "norm": "tuerkenstr 12 80799 muenchen"
+        },
+        {
+          "address": "Invalidenstraße 89, 10115 Berlin",
+          "parcels": 3,
+          "note": "Tilda Blindtext",
+          "flag": null,
+          "norm": "invalidenstr 89 10115 berlin"
+        },
+        {
+          "address": "Bergmannstraße 40, 10961 Berlin",
+          "parcels": 4,
+          "note": "Vito Demohaus; klingeln",
+          "flag": null,
+          "norm": "bergmannstr 40 10961 berlin"
+        },
+        {
+          "address": "Kurfürstendamm 19, 10719 Berlin",
+          "parcels": 2,
+          "note": "Anna Testmann",
+          "flag": null,
+          "norm": "kurfuerstendamm 19 10719 berlin"
+        },
+        {
+          "address": "Boxhagener Straße 64, 10245 Berlin",
+          "parcels": 4,
+          "note": "Ben Beispiel; Abstellgenehmigung",
+          "flag": null,
+          "norm": "boxhagener str 64 10245 berlin"
+        },
+        {
+          "address": "Potsdamer Straße 41, 10785 Berlin",
+          "parcels": 5,
+          "note": "Clara Probegut",
+          "flag": null,
+          "norm": "potsdamer str 41 10785 berlin"
+        },
+        {
+          "address": "Oranienstraße 28, 10999 Berlin",
+          "parcels": 1,
+          "note": "David Fiktiva; Nachbar",
+          "flag": null,
+          "norm": "oranienstr 28 10999 berlin"
+        },
+        {
+          "address": "Sonnenallee 101, 12045 Berlin",
+          "parcels": 2,
+          "note": "Ella Musterfrau; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "sonnenallee 101 12045 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 1, 10405 Berlin",
+          "parcels": 2,
+          "note": "Finn Exempla; Hinterhaus",
+          "flag": null,
+          "norm": "kollwitzstr 1 10405 berlin"
+        },
+        {
+          "address": "Sendlinger Straße 119, 80331 München",
+          "parcels": 1,
+          "note": "Greta Platzhalter; Hinterhaus",
+          "flag": null,
+          "norm": "sendlinger str 119 80331 muenchen"
+        },
+        {
+          "address": "Sonnenallee 114, 12045 Berlin",
+          "parcels": 3,
+          "note": "Hannes Mustermann",
+          "flag": null,
+          "norm": "sonnenallee 114 12045 berlin"
+        },
+        {
+          "address": "Oranienstraße 22, 10999 Berlin",
+          "parcels": 1,
+          "note": "Ida Blindtext; Abstellgenehmigung",
+          "flag": null,
+          "norm": "oranienstr 22 10999 berlin"
+        },
+        {
+          "address": "Prenzlauer Allee 93, 10405 Berlin",
+          "parcels": 1,
+          "note": "Jonas Demohaus",
+          "flag": null,
+          "norm": "prenzlauer allee 93 10405 berlin"
+        },
+        {
+          "address": "Schellingstraße 43, 80799 München",
+          "parcels": 1,
+          "note": "Kira Testmann; klingeln",
+          "flag": null,
+          "norm": "schellingstr 43 80799 muenchen"
+        },
+        {
+          "address": "Potsdamer Straße 59, 10785 Berlin",
+          "parcels": 1,
+          "note": "Lukas Beispiel",
+          "flag": null,
+          "norm": "potsdamer str 59 10785 berlin"
+        },
+        {
+          "address": "Warschauer Straße 70, 10243 Berlin",
+          "parcels": 4,
+          "note": "Mia Probegut; Hinterhaus",
+          "flag": null,
+          "norm": "warschauer str 70 10243 berlin"
+        },
+        {
+          "address": "Invalidenstraße 118, 10115 Berlin",
+          "parcels": 1,
+          "note": "Noah Fiktiva; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "invalidenstr 118 10115 berlin"
+        },
+        {
+          "address": "Torstraße 69, 10119 Berlin",
+          "parcels": 1,
+          "note": "Olga Musterfrau",
+          "flag": null,
+          "norm": "torstr 69 10119 berlin"
+        },
+        {
+          "address": "Brunnenstraße 86, 10119 Berlin",
+          "parcels": 2,
+          "note": "Paul Exempla; Abstellgenehmigung",
+          "flag": null,
+          "norm": "brunnenstr 86 10119 berlin"
+        },
+        {
+          "address": "Sonnenallee 103, 12045 Berlin",
+          "parcels": 4,
+          "note": "Rosa Platzhalter; Nachbar",
+          "flag": null,
+          "norm": "sonnenallee 103 12045 berlin"
+        },
+        {
+          "address": "Sendlinger Straße 11, 80331 München",
+          "parcels": 3,
+          "note": "Sami Mustermann",
+          "flag": null,
+          "norm": "sendlinger str 11 80331 muenchen"
+        },
+        {
+          "address": "Schönhauser Allee 102, 10435 Berlin",
+          "parcels": 2,
+          "note": "Tilda Blindtext; Nachbar",
+          "flag": null,
+          "norm": "schoenhauser allee 102 10435 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 83, 10405 Berlin",
+          "parcels": 2,
+          "note": "Vito Demohaus",
+          "flag": null,
+          "norm": "kollwitzstr 83 10405 berlin"
+        },
+        {
+          "address": "Rosenheimer Straße 66, 81669 München",
+          "parcels": 1,
+          "note": "Anna Testmann",
+          "flag": null,
+          "norm": "rosenheimer str 66 81669 muenchen"
+        },
+        {
+          "address": "Schönhauser Allee 113, 10435 Berlin",
+          "parcels": 1,
+          "note": "Ben Beispiel; klingeln",
+          "flag": null,
+          "norm": "schoenhauser allee 113 10435 berlin"
+        },
+        {
+          "address": "Alexanderplatz 51, 10178 Berlin",
+          "parcels": 1,
+          "note": "Clara Probegut",
+          "flag": null,
+          "norm": "alexanderplatz 51 10178 berlin"
+        },
+        {
+          "address": "Rosenheimer Straße 94, 81669 München",
+          "parcels": 1,
+          "note": "David Fiktiva",
+          "flag": null,
+          "norm": "rosenheimer str 94 81669 muenchen"
+        },
+        {
+          "address": "Friedrichstraße 73, 10117 Berlin",
+          "parcels": 1,
+          "note": "Ella Musterfrau",
+          "flag": null,
+          "norm": "friedrichstr 73 10117 berlin"
+        },
+        {
+          "address": "Brunnenstraße 45, 10119 Berlin",
+          "parcels": 2,
+          "note": "Finn Exempla; Hinterhaus",
+          "flag": null,
+          "norm": "brunnenstr 45 10119 berlin"
+        },
+        {
+          "address": "Kollwitzstraße 82, 10405 Berlin",
+          "parcels": 4,
+          "note": "Greta Platzhalter; Abstellgenehmigung",
+          "flag": null,
+          "norm": "kollwitzstr 82 10405 berlin"
+        },
+        {
+          "address": "Brunnenstraße 6, 10119 Berlin",
+          "parcels": 1,
+          "note": "Hannes Mustermann",
+          "flag": null,
+          "norm": "brunnenstr 6 10119 berlin"
+        },
+        {
+          "address": "Maximilianstraße 120, 80539 München",
+          "parcels": 2,
+          "note": "Ida Blindtext; nicht vor 10 Uhr",
+          "flag": null,
+          "norm": "maximilianstr 120 80539 muenchen"
+        },
+        {
+          "address": "Kantstraße 46, 10623 Berlin",
+          "parcels": 1,
+          "note": "Jonas Demohaus; Abstellgenehmigung",
+          "flag": null,
+          "norm": "kantstr 46 10623 berlin"
+        },
+        {
+          "address": "Lindwurmstraße 13, 80337 München",
+          "parcels": 3,
+          "note": "Kira Testmann",
+          "flag": null,
+          "norm": "lindwurmstr 13 80337 muenchen"
+        },
+        {
+          "address": "Alexanderplatz 9, 10178 Berlin",
+          "parcels": 2,
+          "note": "Lukas Beispiel; Nachbar",
+          "flag": null,
+          "norm": "alexanderplatz 9 10178 berlin"
+        },
+        {
+          "address": "Sendlinger Straße 19, 80331 München",
+          "parcels": 3,
+          "note": "Mia Probegut; Hinterhaus",
+          "flag": null,
+          "norm": "sendlinger str 19 80331 muenchen"
+        },
+        {
+          "address": "Torstraße 9, 10119 Berlin",
+          "parcels": 3,
+          "note": "Noah Fiktiva; klingeln",
+          "flag": null,
+          "norm": "torstr 9 10119 berlin"
+        },
+        {
+          "address": "Hauptstraße 38, 10827 Berlin",
+          "parcels": 2,
+          "note": "Olga Musterfrau; Abstellgenehmigung",
+          "flag": null,
+          "norm": "hauptstr 38 10827 berlin"
+        },
+        {
+          "address": "Kaufingerstraße 120, 80331 München",
+          "parcels": 1,
+          "note": "Paul Exempla",
+          "flag": null,
+          "norm": "kaufingerstr 120 80331 muenchen"
+        },
+        {
+          "address": "Torstraße 7, 10119 Berlin",
+          "parcels": 1,
+          "note": "Rosa Platzhalter; klingeln",
+          "flag": null,
+          "norm": "torstr 7 10119 berlin"
+        },
+        {
+          "address": "Leopoldstraße 31, 80802 München",
+          "parcels": 1,
+          "note": "Sami Mustermann; Nachbar",
+          "flag": null,
+          "norm": "leopoldstr 31 80802 muenchen"
+        },
+        {
+          "address": "Schönhauser Allee 60, 10435 Berlin",
+          "parcels": 1,
+          "note": "Tilda Blindtext; Abstellgenehmigung",
+          "flag": null,
+          "norm": "schoenhauser allee 60 10435 berlin"
+        },
+        {
+          "address": "Sendlinger Straße 58, 80331 München",
+          "parcels": 1,
+          "note": "Vito Demohaus",
+          "flag": null,
+          "norm": "sendlinger str 58 80331 muenchen"
+        },
+        {
+          "address": "Friedrichstraße 7, 10117 Berlin",
+          "parcels": 1,
+          "note": "Anna Testmann",
+          "flag": null,
+          "norm": "friedrichstr 7 10117 berlin"
+        }
+      ]
+    },
+    {
+      "case": "15 empty",
+      "ms": 1,
+      "expected": {
+        "stops": 0,
+        "parcels": 0
+      },
+      "actual": {
+        "rawLines": 0,
+        "stops": 0,
+        "parcels": 0,
+        "flagged": 0,
+        "merged": 0
+      },
+      "addressesFound": "0/0 (0 exact)",
+      "parcelsCorrect": "0/0",
+      "extras": [],
+      "perLine": [],
+      "stops": []
+    },
+    {
+      "case": "16 .doc",
+      "error": "Old .doc files aren't supported. Save as .docx or PDF and try again.",
+      "ms": 1
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# SPA fallback (Netlify). Real files are served first. Cloudflare Pages does SPA fallback on its own and may log
+# "infinite loop detected, rule ignored" for this line; that is harmless.
+/*    /index.html   200
