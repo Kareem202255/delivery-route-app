@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lieferliste</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="layout">
+    <section class="desk" aria-label="Disponent">
+      <header class="top">
+        <p class="eyebrow">Eine Tour, ein Depot</p>
+        <h1>Lieferliste</h1>
+        <p class="lede">Stopps gehen erst an den Fahrer, wenn jede offene Adresse von einer Person bestätigt ist.</p>
+      </header>
+
+      <section class="card" aria-labelledby="depot-title">
+        <h2 id="depot-title">Depot</h2>
+        <p class="hint">Startet leer. Der Beispieltext ist nur ein Platzhalter, kein gesetzter Punkt.</p>
+        <label for="depot-address">Adresse</label>
+        <input id="depot-address" name="address" type="text" autocomplete="off" placeholder="Beispiel Bäckerei, Wien" value="">
+        <div class="row">
+          <button type="button" id="depot-save">Adresse merken</button>
+          <button type="button" id="depot-geocode">Geocodieren</button>
+        </div>
+        <div class="coords">
+          <label>Breite <input id="depot-lat" inputmode="decimal" autocomplete="off" placeholder="lat"></label>
+          <label>Länge <input id="depot-lon" inputmode="decimal" autocomplete="off" placeholder="lng"></label>
+        </div>
+        <button type="button" id="depot-confirm" class="primary">Depot bestätigen</button>
+        <div id="depot-panel"></div>
+      </section>
+
+      <section class="card" aria-labelledby="intake-title">
+        <h2 id="intake-title">Liste</h2>
+        <p class="hint">Eine Datei oder eingefügte Zeilen. Eine neue Liste ersetzt die Stopps. Das Depot bleibt.</p>
+        <label for="file">Datei (CSV, Excel, Word, PDF, Foto)</label>
+        <input id="file" type="file" accept=".csv,.txt,.xlsx,.xls,.docx,.pdf,image/*">
+        <button type="button" id="upload">Datei lesen</button>
+        <label for="paste">Zeilen einfügen</label>
+        <textarea id="paste" rows="5" placeholder="Eine Adresse pro Zeile"></textarea>
+        <button type="button" id="paste-btn" class="primary">Zeilen übernehmen</button>
+      </section>
+
+      <p id="notice" class="notice" hidden></p>
+      <p id="summary" class="summary"></p>
+
+      <section class="card" aria-labelledby="order-title">
+        <h2 id="order-title">Reihenfolge</h2>
+        <p class="hint">Nächste zuerst ist die Luftlinie ab dem bestätigten Depot, keine Straßenroute. Keep file order stellt die Datei wieder her. Ziehen oder die Pfeile speichern die Reihenfolge.</p>
+        <div class="row">
+          <button type="button" id="nearest">Nächste zuerst</button>
+          <button type="button" id="file-order">Keep file order</button>
+        </div>
+        <p id="release-text" class="hint"></p>
+        <button type="button" id="release" class="primary">Für den Fahrer freigeben</button>
+        <div id="route"></div>
+        <h3>Ignoriert</h3>
+        <p class="hint">Mengenzeilen bleiben sichtbar und zählen nicht zur Tour, bis sie übernommen werden.</p>
+        <div id="ignored"></div>
+      </section>
+    </section>
+
+    <section class="driver card" id="fahrer" aria-labelledby="driver-title">
+      <p class="eyebrow">Fahrer</p>
+      <h2 id="driver-title">Nächster Stopp</h2>
+      <div id="driver"></div>
+    </section>
+  </main>
+  <footer>Version 1 · OpenStreetMap Nominatim nur auf Knopfdruck · keine Navigation in der App</footer>
+  <script src="/app.js"></script>
+</body>
+</html>

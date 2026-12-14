@@ -1,0 +1,971 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" id="theme-color" content="#0c0d10">
+  <meta name="format-detection" content="telephone=no, address=no, email=no">
+  <title>Driver</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect fill='%230c0d10' width='16' height='16' rx='3'/%3E%3Cpath d='M3 8h10M9 4l4 4-4 4' fill='none' stroke='%23f3efe6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("driver-theme");
+        if (stored === "day" || stored === "night") {
+          document.documentElement.setAttribute("data-theme", stored);
+        }
+      } catch (err) {
+        /* keep the night default */
+      }
+    })();
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    html[data-theme="night"] {
+      color-scheme: dark;
+      --bg: #0c0d10;
+      --ink: #f6f3ec;
+      --muted: #c4beb2;
+      --line: #3a3832;
+      --btn: #17191e;
+      --btn-hover: #23262e;
+      --btn-ink: #f6f3ec;
+      --btn-line: #8f897c;
+      --primary: #f3efe6;
+      --primary-ink: #16150f;
+      --focus: #f0c36a;
+      --glow: rgba(243, 239, 230, 0.07);
+      --shadow: 0 14px 34px rgba(0, 0, 0, 0.38);
+    }
+
+    html[data-theme="day"] {
+      color-scheme: light;
+      --bg: #e8e3d8;
+      --ink: #1b1914;
+      --muted: #454137;
+      --line: #cfc6b6;
+      --btn: #f7f4ee;
+      --btn-hover: #fffdf8;
+      --btn-ink: #1b1914;
+      --btn-line: #6f6a60;
+      --primary: #1b1914;
+      --primary-ink: #f7f4ee;
+      --focus: #7a4e00;
+      --glow: rgba(255, 252, 246, 0.85);
+      --shadow: 0 14px 30px rgba(28, 25, 20, 0.12);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+      background: var(--bg);
+      overscroll-behavior: none;
+    }
+
+    body {
+      color: var(--ink);
+      font-family: "Segoe UI Variable Display", "Segoe UI Variable", "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.3;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: manipulation;
+      background:
+        radial-gradient(120% 52% at 50% -18%, var(--glow), transparent 54%),
+        var(--bg);
+    }
+
+    button, select {
+      font: inherit;
+      color: inherit;
+    }
+
+    button {
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    button::-moz-focus-inner {
+      border: 0;
+      padding: 0;
+    }
+
+    [hidden] { display: none !important; }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    #app {
+      position: relative;
+      width: min(440px, 100%);
+      height: 100%;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      padding:
+        max(12px, env(safe-area-inset-top))
+        max(20px, env(safe-area-inset-right))
+        max(12px, env(safe-area-inset-bottom))
+        max(20px, env(safe-area-inset-left));
+    }
+
+    #app[data-blocked="true"] {
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 84px;
+      flex-shrink: 0;
+    }
+
+    .top-start {
+      display: flex;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .stage {
+      flex: 1;
+      min-height: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: clamp(18px, 3.2vh, 36px);
+    }
+
+    .place { container-type: inline-size; }
+
+    .kicker {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      font-weight: 650;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+
+    h1 {
+      margin: 0;
+      min-width: 0;
+      font-size: clamp(2.5rem, 14.5cqi, 4.15rem);
+      font-weight: 600;
+      line-height: 0.96;
+      letter-spacing: -0.045em;
+    }
+
+    .stop-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 76px;
+      max-width: 100%;
+      margin: 0;
+      padding: 2px 4px 2px 0;
+      border: 0;
+      border-radius: 14px;
+      background: none;
+      color: inherit;
+      font: inherit;
+      letter-spacing: inherit;
+      line-height: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .stop-title:active { opacity: 0.74; }
+
+    .chevron {
+      flex: none;
+      color: var(--muted);
+      margin-top: 0.08em;
+    }
+
+    #stop-static {
+      display: inline-block;
+      min-height: 76px;
+      border-radius: 14px;
+    }
+
+    .address {
+      margin: 14px 0 0;
+      max-width: 22rem;
+      color: var(--ink);
+      font-size: 1.25rem;
+      line-height: 1.35;
+      letter-spacing: -0.011em;
+      user-select: text;
+      -webkit-user-select: text;
+    }
+
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 48px;
+      margin: 16px 0 0;
+      font-size: 1.375rem;
+      font-weight: 550;
+      letter-spacing: -0.015em;
+    }
+
+    .status-icon {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      flex: none;
+      border: 1.5px solid var(--btn-line);
+      border-radius: 999px;
+    }
+
+    .status-icon svg {
+      display: block;
+      width: 22px;
+      height: 22px;
+    }
+
+    .place.is-empty .status {
+      margin-top: 0;
+      font-size: clamp(2.5rem, 14.5cqi, 4.15rem);
+      font-weight: 600;
+      letter-spacing: -0.045em;
+      line-height: 0.96;
+    }
+
+    .place.is-empty .status-icon {
+      width: 64px;
+      height: 64px;
+    }
+
+    .place.is-empty .status-icon svg {
+      width: 30px;
+      height: 30px;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      flex-shrink: 0;
+    }
+
+    .pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .pair.is-single { grid-template-columns: 1fr; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 84px;
+      padding: 0 16px;
+      border-radius: 18px;
+      border: 2px solid transparent;
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.012em;
+      line-height: 1;
+      flex-shrink: 0;
+      user-select: none;
+      touch-action: manipulation;
+    }
+
+    .btn .ico {
+      display: grid;
+      place-items: center;
+      width: 28px;
+      height: 28px;
+      flex: none;
+    }
+
+    .btn .ico svg {
+      display: block;
+      width: 26px;
+      height: 26px;
+    }
+
+    .btn .lbl { white-space: nowrap; }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--primary-ink);
+      border-color: var(--primary);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-secondary {
+      background: var(--btn);
+      color: var(--btn-ink);
+      border-color: var(--btn-line);
+    }
+
+    .btn[aria-disabled="true"] {
+      cursor: not-allowed;
+      background: transparent;
+      border-style: dashed;
+    }
+
+    #navigate {
+      width: 100%;
+      min-height: 96px;
+      font-size: 1.375rem;
+    }
+
+    .pair .btn { width: 100%; }
+
+    #theme {
+      min-width: 116px;
+      min-height: 76px;
+      font-size: 1.125rem;
+    }
+
+    #driving { min-width: 156px; }
+
+    #done { position: relative; }
+
+    .undo-bar {
+      display: none;
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 10px;
+      height: 3px;
+      border-radius: 999px;
+      background: currentColor;
+      opacity: 0.5;
+      transform-origin: left center;
+      pointer-events: none;
+    }
+
+    #done.is-undo .undo-bar {
+      display: block;
+      animation: undo-shrink 5s linear forwards;
+    }
+
+    @keyframes undo-shrink {
+      from { transform: scaleX(1); }
+      to { transform: scaleX(0); }
+    }
+
+    .demo {
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+
+    .demo label {
+      color: var(--muted);
+      font-size: 0.875rem;
+      font-weight: 650;
+      letter-spacing: 0.08em;
+    }
+
+    #preview {
+      width: 100%;
+      min-height: 76px;
+      margin: 0;
+      padding: 0 48px 0 16px;
+      border: 1.5px solid var(--btn-line);
+      border-radius: 16px;
+      background-color: transparent;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c4beb2' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      background-size: 22px 22px;
+      color: var(--ink);
+      font-size: 1rem;
+      font-weight: 550;
+      text-align: left;
+      appearance: none;
+      -webkit-appearance: none;
+      cursor: pointer;
+    }
+
+    html[data-theme="day"] #preview {
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23454137' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>");
+    }
+
+    .gate {
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding:
+        max(24px, env(safe-area-inset-top))
+        24px
+        max(24px, env(safe-area-inset-bottom));
+      background:
+        radial-gradient(120% 52% at 50% -18%, var(--glow), transparent 54%),
+        var(--bg);
+    }
+
+    .gate-card {
+      width: min(440px, 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 36px;
+      container-type: inline-size;
+    }
+
+    #gate-title {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 18px;
+      margin: 0;
+      font-size: clamp(3rem, 16cqi, 4.75rem);
+      font-weight: 600;
+      line-height: 0.94;
+      letter-spacing: -0.045em;
+    }
+
+    .gate-mark svg {
+      display: block;
+      width: 72px;
+      height: 72px;
+    }
+
+    #im-parked {
+      width: 100%;
+      min-height: 96px;
+    }
+
+    :focus { outline: none; }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 4px;
+    }
+
+    @supports not selector(:focus-visible) {
+      :focus {
+        outline: 3px solid var(--focus);
+        outline-offset: 4px;
+      }
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      .btn-primary:hover { filter: brightness(0.97); }
+      .btn-secondary:hover { background: var(--btn-hover); }
+      #preview:hover { background-color: var(--btn); }
+    }
+
+    .btn:active:not([aria-disabled="true"]) {
+      transform: translateY(1px);
+    }
+
+    @media (max-height: 760px) {
+      .top { min-height: 76px; }
+      .btn,
+      #navigate,
+      #im-parked,
+      #theme,
+      #driving,
+      #preview {
+        min-height: 76px;
+      }
+      #navigate { font-size: 1.25rem; }
+      .stage { gap: 14px; }
+      .status { margin-top: 10px; }
+      .demo { margin-top: 8px; padding-top: 8px; }
+    }
+
+    @media (max-height: 640px) {
+      #app {
+        padding-top: max(8px, env(safe-area-inset-top));
+        padding-bottom: max(8px, env(safe-area-inset-bottom));
+      }
+      h1, .place.is-empty .status { font-size: 2.35rem; }
+      .kicker { margin-bottom: 2px; }
+      .status { min-height: 40px; font-size: 1.15rem; }
+      .place.is-empty .status { font-size: 2.5rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+
+    @media (forced-colors: active) {
+      .btn {
+        border: 2px solid ButtonText;
+        background: ButtonFace;
+        color: ButtonText;
+        box-shadow: none;
+      }
+      .btn-primary {
+        background: Highlight;
+        color: HighlightText;
+        border-color: Highlight;
+      }
+      .status-icon { border-color: CanvasText; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <header class="top">
+      <div class="top-start">
+        <button type="button" id="driving" class="btn btn-secondary" hidden>
+          <span class="ico" id="driving-icon" aria-hidden="true"></span>
+          <span class="lbl">Driving</span>
+        </button>
+      </div>
+      <button type="button" id="theme" class="btn btn-secondary">
+        <span class="ico" id="theme-icon" aria-hidden="true"></span>
+        <span class="lbl" id="theme-label">Day</span>
+      </button>
+    </header>
+
+    <main class="stage" id="stage">
+      <div class="place" id="place">
+        <p id="view-label" class="kicker">Driving</p>
+        <h1 id="place-title">
+          <button type="button" id="stop-btn" class="stop-title" aria-describedby="stop-hint">
+            <span id="stop-name">Oak Street</span>
+            <svg class="chevron" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false">
+              <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+          <span id="stop-static" hidden>Oak Street</span>
+        </h1>
+        <p id="address" class="address" hidden></p>
+        <p id="status" class="status" role="status" aria-atomic="true">
+          <span id="status-icon" class="status-icon" aria-hidden="true"></span>
+          <span id="status-text">2 min</span>
+        </p>
+      </div>
+
+      <div class="actions" id="actions">
+        <button type="button" id="navigate" class="btn btn-primary">
+          <span class="ico" id="navigate-icon" aria-hidden="true"></span>
+          <span class="lbl">Navigate</span>
+        </button>
+        <div class="pair" id="pair">
+          <button type="button" id="call" class="btn btn-secondary">
+            <span class="ico" id="call-icon" aria-hidden="true"></span>
+            <span class="lbl" id="call-label">Call</span>
+          </button>
+          <button type="button" id="done" class="btn btn-secondary">
+            <span class="ico" id="done-icon" aria-hidden="true"></span>
+            <span class="lbl" id="done-label">Done</span>
+            <span class="undo-bar" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="demo">
+      <label for="preview">Preview</label>
+      <select id="preview" aria-describedby="preview-hint">
+        <option value="" hidden></option>
+        <option value="normal" selected>Normal</option>
+        <option value="arrived">Arrived</option>
+        <option value="no-stop">No stop</option>
+        <option value="no-signal">No signal</option>
+        <option value="call-failed">Call failed</option>
+        <option value="complete">Already complete</option>
+      </select>
+      <span id="preview-hint" class="sr-only">Sample states for review. Not a driving control.</span>
+      <span id="stop-hint" class="sr-only">Full address opens from Park first.</span>
+    </footer>
+  </div>
+
+  <div id="gate" class="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" hidden>
+    <div class="gate-card">
+      <h2 id="gate-title">
+        <span class="gate-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3.5" y="3.5" width="17" height="17" rx="3"></rect>
+            <path d="M9 16.5V7.5h3.4a2.6 2.6 0 0 1 0 5.2H9"></path>
+          </svg>
+        </span>
+        <span>Park first</span>
+      </h2>
+      <button type="button" id="im-parked" class="btn btn-primary">
+        <span class="ico" id="parked-icon" aria-hidden="true"></span>
+        <span class="lbl">I'm parked</span>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      var STOP = {
+        name: "Oak Street",
+        distance: "2 min",
+        address: "418 Oak Street, Austin, TX 78702",
+        phone: "+15125550148"
+      };
+
+      var PREVIEWS = {
+        normal: { hasStop: true, signal: true, arrived: false, callFailed: false, complete: false },
+        arrived: { hasStop: true, signal: true, arrived: true, callFailed: false, complete: false },
+        "no-stop": { hasStop: false, signal: true, arrived: false, callFailed: false, complete: false },
+        "no-signal": { hasStop: true, signal: false, arrived: false, callFailed: false, complete: false },
+        "call-failed": { hasStop: true, signal: true, arrived: false, callFailed: true, complete: false },
+        complete: { hasStop: true, signal: true, arrived: false, callFailed: false, complete: true }
+      };
+
+      var FLASH_MS = 3200;
+      var UNDO_MS = 5000;
+
+      var mode = "driving";
+      var preview = "normal";
+      var gateOpen = false;
+      var sessionComplete = false;
+      var callHeld = false;
+      var transient = null;
+      var transientTimer = null;
+      var undoTimer = null;
+
+      var svgOpen = '<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">';
+
+      function icon(body) {
+        return svgOpen + body + "</svg>";
+      }
+
+      var ICONS = {
+        navigate: icon('<path d="m4 11 16-7-7 16-1.7-7.3L4 11z"/>'),
+        call: icon('<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>'),
+        done: icon('<path d="M20 6 9 17l-5-5"/>'),
+        undo: icon('<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>'),
+        nosignal: icon('<path d="M5 18v-2"/><path d="M9 18v-5"/><path d="M13 18V9"/><path d="M17 18V6"/><path d="m4 4 16 16"/>'),
+        failed: icon('<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/><path d="m15 3 6 6"/><path d="m21 3-6 6"/>'),
+        arrived: icon('<path d="M5 21V4"/><path d="M5 4h11l-1.8 3.2L16 10.5H5"/>'),
+        complete: icon('<circle cx="12" cy="12" r="9"/><path d="m8.2 12.2 2.6 2.6 5-5.2"/>'),
+        nostop: icon('<circle cx="12" cy="12" r="9"/><path d="m8 8 8 8"/>'),
+        distance: icon('<circle cx="12" cy="12" r="9"/><path d="M12 7v6l3 2"/>'),
+        sun: icon('<circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.9 4.9 1.4 1.4"/><path d="m17.7 17.7 1.4 1.4"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m4.9 19.1 1.4-1.4"/><path d="m17.7 6.3 1.4-1.4"/>'),
+        moon: icon('<path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z"/>'),
+        wheel: icon('<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 4v3.2"/><path d="m5.8 16.8 2.4-2.6"/><path d="m18.2 16.8-2.4-2.6"/>'),
+        park: icon('<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M9 16.5V7.5h3.4a2.6 2.6 0 0 1 0 5.2H9"/>')
+      };
+
+      var app = document.getElementById("app");
+      var themeBtn = document.getElementById("theme");
+      var themeIcon = document.getElementById("theme-icon");
+      var themeLabel = document.getElementById("theme-label");
+      var themeMeta = document.getElementById("theme-color");
+      var drivingBtn = document.getElementById("driving");
+      var drivingIcon = document.getElementById("driving-icon");
+      var viewLabel = document.getElementById("view-label");
+      var place = document.getElementById("place");
+      var placeTitle = document.getElementById("place-title");
+      var stopBtn = document.getElementById("stop-btn");
+      var stopName = document.getElementById("stop-name");
+      var stopStatic = document.getElementById("stop-static");
+      var address = document.getElementById("address");
+      var statusIcon = document.getElementById("status-icon");
+      var statusText = document.getElementById("status-text");
+      var actions = document.getElementById("actions");
+      var navigateBtn = document.getElementById("navigate");
+      var navigateIcon = document.getElementById("navigate-icon");
+      var pair = document.getElementById("pair");
+      var callBtn = document.getElementById("call");
+      var callIcon = document.getElementById("call-icon");
+      var callLabel = document.getElementById("call-label");
+      var doneBtn = document.getElementById("done");
+      var doneIcon = document.getElementById("done-icon");
+      var doneLabel = document.getElementById("done-label");
+      var previewSelect = document.getElementById("preview");
+      var gate = document.getElementById("gate");
+      var imParkedBtn = document.getElementById("im-parked");
+      var parkedIcon = document.getElementById("parked-icon");
+
+      function current() {
+        return PREVIEWS[preview];
+      }
+
+      function setIcon(slot, name) {
+        if (!slot || slot.dataset.icon === name) return;
+        slot.dataset.icon = name;
+        slot.innerHTML = ICONS[name] || "";
+      }
+
+      function clearTransient() {
+        if (transientTimer) {
+          clearTimeout(transientTimer);
+          transientTimer = null;
+        }
+        transient = null;
+      }
+
+      function clearUndo() {
+        if (undoTimer) {
+          clearTimeout(undoTimer);
+          undoTimer = null;
+        }
+      }
+
+      function statusModel() {
+        if (transient) return transient;
+        var info = current();
+        if (!info.hasStop) return { text: "No stop", icon: "nostop" };
+        if (info.complete || sessionComplete) return { text: "Stop done", icon: "complete" };
+        if (callHeld && info.callFailed) return { text: "Call started", icon: "call" };
+        if (info.callFailed) return { text: "Call failed", icon: "failed" };
+        if (info.arrived) return { text: "Arrived", icon: "arrived" };
+        return { text: STOP.distance, icon: "distance" };
+      }
+
+      function applyTheme(next, persist) {
+        var theme = next === "day" ? "day" : "night";
+        document.documentElement.setAttribute("data-theme", theme);
+        if (themeMeta) {
+          themeMeta.setAttribute("content", theme === "day" ? "#e8e3d8" : "#0c0d10");
+        }
+        var switchingToDay = theme === "night";
+        themeLabel.textContent = switchingToDay ? "Day" : "Night";
+        setIcon(themeIcon, switchingToDay ? "sun" : "moon");
+        if (persist) {
+          try {
+            localStorage.setItem("driver-theme", theme);
+          } catch (err) {
+            /* ignore private-mode storage failures */
+          }
+        }
+      }
+
+      function render() {
+        var info = current();
+        var parked = mode === "parked" && !gateOpen;
+        var model = statusModel();
+        var showDone = info.hasStop && ((!info.complete && !sessionComplete) || Boolean(undoTimer));
+        var noSignal = info.hasStop && !info.signal;
+
+        viewLabel.textContent = parked ? "Parked" : "Driving";
+        drivingBtn.hidden = !parked;
+        placeTitle.hidden = !info.hasStop;
+        place.classList.toggle("is-empty", !info.hasStop);
+        stopBtn.hidden = !info.hasStop || parked;
+        stopStatic.hidden = !info.hasStop || !parked;
+        if (info.hasStop) {
+          stopName.textContent = STOP.name;
+          stopStatic.textContent = STOP.name;
+        }
+
+        if (parked && info.hasStop) {
+          address.hidden = false;
+          address.textContent = STOP.address;
+        } else {
+          address.hidden = true;
+          address.textContent = "";
+        }
+
+        if (statusText.textContent !== model.text) {
+          statusText.textContent = model.text;
+        }
+        setIcon(statusIcon, model.icon);
+
+        actions.hidden = !info.hasStop;
+        navigateBtn.hidden = !info.hasStop;
+        setIcon(navigateIcon, "navigate");
+
+        if (noSignal) {
+          callBtn.setAttribute("aria-disabled", "true");
+          callLabel.textContent = "No signal";
+          setIcon(callIcon, "nosignal");
+        } else {
+          callBtn.removeAttribute("aria-disabled");
+          callLabel.textContent = "Call";
+          setIcon(callIcon, "call");
+        }
+
+        doneBtn.hidden = !showDone;
+        if (undoTimer) {
+          doneLabel.textContent = "Undo";
+          setIcon(doneIcon, "undo");
+        } else {
+          doneLabel.textContent = "Done";
+          setIcon(doneIcon, "done");
+        }
+        doneBtn.classList.toggle("is-undo", Boolean(undoTimer));
+        pair.classList.toggle("is-single", !showDone);
+
+        if (previewSelect.value !== preview && previewSelect.value !== "") {
+          previewSelect.value = preview;
+        }
+
+        gate.hidden = !gateOpen;
+        app.dataset.blocked = gateOpen ? "true" : "false";
+        if (gateOpen) {
+          app.inert = true;
+          app.setAttribute("aria-hidden", "true");
+        } else {
+          app.inert = false;
+          app.removeAttribute("aria-hidden");
+        }
+
+        setIcon(drivingIcon, "wheel");
+        setIcon(parkedIcon, "park");
+      }
+
+      function flash(text, iconName) {
+        clearTransient();
+        transient = { text: text, icon: iconName };
+        render();
+        transientTimer = setTimeout(function () {
+          transient = null;
+          transientTimer = null;
+          render();
+        }, FLASH_MS);
+      }
+
+      function startUndo() {
+        clearUndo();
+        undoTimer = setTimeout(function () {
+          undoTimer = null;
+          sessionComplete = true;
+          render();
+        }, UNDO_MS);
+        render();
+        doneBtn.classList.remove("is-undo");
+        void doneBtn.offsetWidth;
+        doneBtn.classList.add("is-undo");
+      }
+
+      function openGate() {
+        if (!current().hasStop || mode !== "driving") return;
+        gateOpen = true;
+        render();
+        imParkedBtn.focus({ preventScroll: true });
+      }
+
+      themeBtn.addEventListener("click", function () {
+        var currentTheme = document.documentElement.getAttribute("data-theme") === "day" ? "day" : "night";
+        applyTheme(currentTheme === "day" ? "night" : "day", true);
+      });
+
+      stopBtn.addEventListener("click", openGate);
+
+      drivingBtn.addEventListener("click", function (event) {
+        mode = "driving";
+        render();
+        if (event.detail === 0 && !stopBtn.hidden) stopBtn.focus({ preventScroll: true });
+      });
+
+      navigateBtn.addEventListener("click", function () {
+        if (!current().hasStop) return;
+        flash("Navigation started", "navigate");
+      });
+
+      callBtn.addEventListener("click", function () {
+        if (callBtn.getAttribute("aria-disabled") === "true") return;
+        var info = current();
+        if (!info.hasStop || !info.signal) return;
+        if (!STOP.phone) {
+          flash("Call failed", "failed");
+          return;
+        }
+        if (info.callFailed) callHeld = true;
+        flash("Call started", "call");
+      });
+
+      doneBtn.addEventListener("click", function () {
+        var info = current();
+        if (!info.hasStop) return;
+        if (undoTimer) {
+          clearUndo();
+          render();
+          return;
+        }
+        if (info.complete || sessionComplete) return;
+        startUndo();
+      });
+
+      imParkedBtn.addEventListener("click", function (event) {
+        gateOpen = false;
+        mode = "parked";
+        render();
+        if (event.detail === 0) drivingBtn.focus({ preventScroll: true });
+      });
+
+      function applyPreview(next) {
+        if (!PREVIEWS[next]) return;
+        clearUndo();
+        clearTransient();
+        callHeld = false;
+        preview = next;
+        sessionComplete = PREVIEWS[next].complete;
+        if (!PREVIEWS[next].hasStop) gateOpen = false;
+        render();
+      }
+
+      previewSelect.addEventListener("pointerdown", function () {
+        if (!previewSelect.value) return;
+        previewSelect.dataset.armed = previewSelect.value;
+        previewSelect.value = "";
+      });
+
+      previewSelect.addEventListener("change", function () {
+        var next = previewSelect.value || previewSelect.dataset.armed || preview;
+        if (!previewSelect.value) {
+          previewSelect.value = preview;
+          return;
+        }
+        applyPreview(next);
+      });
+
+      previewSelect.addEventListener("keydown", function (event) {
+        if (event.key !== "Enter") return;
+        var next = previewSelect.value || preview;
+        if (!next) return;
+        applyPreview(next);
+      });
+
+      previewSelect.addEventListener("blur", function () {
+        if (!previewSelect.value) previewSelect.value = preview;
+      });
+
+      document.addEventListener("keydown", function (event) {
+        if (!gateOpen) return;
+        if (event.key === "Escape" || event.key === "Tab") {
+          event.preventDefault();
+          imParkedBtn.focus({ preventScroll: true });
+        }
+      });
+
+      applyTheme(document.documentElement.getAttribute("data-theme") === "day" ? "day" : "night", false);
+      render();
+    })();
+  </script>
+</body>
+</html>
