@@ -84,7 +84,7 @@ export type Theme = 'auto' | 'day' | 'night';
 export type TextSize = 'large' | 'xl';
 export type MapsApp = 'ask' | 'google' | 'apple' | 'waze';
 export type SortMode = 'chain' | 'radial';
-/** `auto`: cloud handwriting reading when the server offers it and the phone is online; `device`: always tesseract. */
+/** `auto`: cloud handwriting reading when the build has an OCR server and the phone is online; `device`: always on the phone. */
 export type OcrMode = 'auto' | 'device';
 
 export interface Settings {

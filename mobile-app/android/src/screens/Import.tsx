@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ComponentType, type ReactNode } from 'react';
-import { ActivityIndicator, Pressable, ScrollView, Switch, Text, TextInput, View } from 'react-native';
+import { ActivityIndicator, Image, Pressable, ScrollView, Switch, Text, TextInput, View } from 'react-native';
 import * as DocumentPicker from 'expo-document-picker';
+import * as ImagePicker from 'expo-image-picker';
 import * as Clipboard from 'expo-clipboard';
 import * as Location from 'expo-location';
 import { File, Paths } from 'expo-file-system';
@@ -12,15 +13,31 @@ import { geocodeAll, geocoder } from '../lib/geocode';
 import { hasCoords } from '../lib/geo';
 import { buildRoute } from '../lib/routeOps';
 import { uid } from '../lib/id';
-import { actions } from '../state/store';
+import { actions, useAppState } from '../state/store';
 import { useUi } from '../ui';
 import { useOnline } from '../hooks';
 import { PAD, R_BTN, R_CARD, tabular, useTheme } from '../theme';
-import { Alert, Btn, BtnRow, Card, ProgressBar, T } from '../components/ui';
+import { Alert, Btn, BtnRow, Card, IconBtn, ProgressBar, T } from '../components/ui';
 import type { IconProps } from '../components/Icons';
-import { IconEdit, IconFile, IconImage, IconMinus, IconPaste, IconPin, IconPlus, IconTrash, IconWarn } from '../components/Icons';
+import {
+  IconCamera,
+  IconEdit,
+  IconFile,
+  IconImage,
+  IconMinus,
+  IconPaste,
+  IconPin,
+  IconPlus,
+  IconTrash,
+  IconWarn,
+  IconX,
+} from '../components/Icons';
 
-type Step = 'source' | 'reading' | 'review' | 'start' | 'working';
+type Step = 'source' | 'photos' | 'reading' | 'review' | 'start' | 'working';
+
+/** Pages per import; keeps memory and OCR time sane on mid-range phones. */
+const MAX_PAGES = 10;
+const PICKER_OPTIONS: ImagePicker.ImagePickerOptions = { mediaTypes: ['images'], quality: 0.85, exif: false };
 
 const FILE_TYPES = [
   'application/pdf',
@@ -153,8 +170,10 @@ function StepperBtn({ Icon, label, disabled, onPress }: { Icon: ComponentType<Ic
 export function Import({ onDone }: { onDone: () => void }) {
   const ui = useUi();
   const online = useOnline();
+  const { settings } = useAppState();
   const { s, c, fs } = useTheme();
   const [step, setStep] = useState<Step>('source');
+  const [pages, setPages] = useState<string[]>([]);
   const [text, setText] = useState('');
   const [drafts, setDrafts] = useState<DraftStop[]>([]);
   const [info, setInfo] = useState<string | null>(null);
@@ -178,7 +197,7 @@ export function Import({ onDone }: { onDone: () => void }) {
     [],
   );
 
-  const accept = (parsed: DraftStop[]): boolean => {
+  const accept = (parsed: DraftStop[], notice?: string): boolean => {
     if (parsed.length === 0) {
       setError('No addresses found. Put one stop per line, or use a sheet with an "address" column.');
       return false;
@@ -188,6 +207,7 @@ export function Import({ onDone }: { onDone: () => void }) {
     setDrafts(stops);
     setInfo(
       [
+        notice,
         merged && `${merged} duplicate address${merged === 1 ? '' : 'es'} merged (parcels added up).`,
         unclear && `${unclear} line${unclear === 1 ? ' was' : 's were'} hard to read. Check the amber ones.`,
       ]
@@ -199,7 +219,10 @@ export function Import({ onDone }: { onDone: () => void }) {
     return true;
   };
 
-  const runImport = async (job: (onProgress: (p: ImportProgress) => void, signal: AbortSignal) => Promise<ImportResult>) => {
+  const runImport = async (
+    job: (onProgress: (p: ImportProgress) => void, signal: AbortSignal) => Promise<ImportResult>,
+    back: Step = 'source',
+  ) => {
     readAbort.current?.abort();
     const controller = new AbortController();
     readAbort.current = controller;
@@ -209,11 +232,11 @@ export function Import({ onDone }: { onDone: () => void }) {
     try {
       const result = await job(setReading, controller.signal);
       if (controller.signal.aborted) return;
-      if (!accept(result.drafts)) setStep('source');
+      if (!accept(result.drafts, result.notice)) setStep(back);
     } catch (e) {
       if (controller.signal.aborted || isAbortError(e)) return;
       setError(e instanceof ImportError ? e.message : `Could not read the list. ${e instanceof Error ? e.message : ''}`.trim());
-      setStep('source');
+      setStep(back);
     } finally {
       if (readAbort.current === controller) readAbort.current = null;
     }
@@ -221,7 +244,7 @@ export function Import({ onDone }: { onDone: () => void }) {
 
   const cancelReading = () => {
     readAbort.current?.abort();
-    setStep('source');
+    setStep(pages.length ? 'photos' : 'source');
   };
 
   const pickFile = async () => {
@@ -240,15 +263,55 @@ export function Import({ onDone }: { onDone: () => void }) {
     });
   };
 
-  const pickPhoto = async () => {
+  const openPhotos = () => {
     if (!ocrAvailable()) {
       setError(OCR_UNAVAILABLE);
       return;
     }
-    const res = await DocumentPicker.getDocumentAsync({ type: 'image/*', copyToCacheDirectory: true, multiple: true });
+    setPages([]);
+    setError(null);
+    setStep('photos');
+  };
+
+  const addPages = (res: ImagePicker.ImagePickerResult) => {
     if (res.canceled || !res.assets?.length) return;
     const uris = res.assets.map((a) => a.uri);
-    void runImport((onProgress, signal) => importImages(uris, onProgress, signal));
+    setPages((p) => [...p, ...uris].slice(0, MAX_PAGES));
+    setError(pages.length + uris.length > MAX_PAGES ? `Up to ${MAX_PAGES} pages at once. Import the rest afterwards.` : null);
+  };
+
+  const takePhoto = async () => {
+    try {
+      const perm = await ImagePicker.requestCameraPermissionsAsync();
+      if (!perm.granted) {
+        setError('Camera permission denied. Allow it in Android settings, or choose photos from the gallery.');
+        return;
+      }
+      addPages(await ImagePicker.launchCameraAsync(PICKER_OPTIONS));
+    } catch {
+      setError('Could not open the camera.');
+    }
+  };
+
+  const chooseFromGallery = async () => {
+    try {
+      addPages(
+        await ImagePicker.launchImageLibraryAsync({
+          ...PICKER_OPTIONS,
+          allowsMultipleSelection: true,
+          selectionLimit: Math.max(1, MAX_PAGES - pages.length),
+          orderedSelection: true,
+        }),
+      );
+    } catch {
+      setError('Could not open the gallery.');
+    }
+  };
+
+  const readPages = () => {
+    const uris = pages;
+    const allowCloud = settings.ocrMode === 'auto' && online;
+    void runImport((onProgress, signal) => importImages(uris, onProgress, signal, { allowCloud }), 'photos');
   };
 
   const pasteFromClipboard = async () => {
@@ -362,8 +425,8 @@ export function Import({ onDone }: { onDone: () => void }) {
         <SourceTile
           Icon={IconImage}
           title="Photo or screenshot"
-          hint={ocrAvailable() ? 'From your gallery, several pages at once' : 'Needs the full app build (coming soon)'}
-          onPress={pickPhoto}
+          hint={ocrAvailable() ? 'Camera or gallery, several pages at once' : 'Needs the full app build (coming soon)'}
+          onPress={openPhotos}
           disabled={!ocrAvailable()}
         />
 
@@ -398,6 +461,55 @@ export function Import({ onDone }: { onDone: () => void }) {
             setStep('review');
           }}
         />
+      </ScrollView>
+    );
+  }
+
+  if (step === 'photos') {
+    const full = pages.length >= MAX_PAGES;
+    return (
+      <ScrollView contentContainerStyle={[s.screen, { paddingBottom: 48 }]}>
+        <T style={s.h1} accessibilityRole="header">
+          Photos of your list
+        </T>
+        <T style={s.text2}>One photo per page. Lay the paper flat, in good light, and fill the frame.</T>
+        {error && <Alert danger>{error}</Alert>}
+        {pages.length > 0 && (
+          <View style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
+            {pages.map((uri, i) => (
+              <View key={`${uri}-${i}`} style={{ alignItems: 'center' }}>
+                <Image
+                  source={{ uri }}
+                  accessibilityLabel={`Page ${i + 1}`}
+                  style={{ width: 88, height: 116, borderRadius: R_BTN, borderWidth: 1, borderColor: c.border }}
+                />
+                <View style={[s.row, { gap: 0 }]}>
+                  <Text style={[s.caption, tabular]}>{i + 1}</Text>
+                  <IconBtn Icon={IconX} label={`Remove page ${i + 1}`} onPress={() => setPages((p) => p.filter((_, j) => j !== i))} />
+                </View>
+              </View>
+            ))}
+          </View>
+        )}
+        <Btn title={pages.length ? 'Take another page' : 'Take photo'} Icon={IconCamera} block disabled={full} onPress={() => void takePhoto()} />
+        <Btn title="Choose from gallery" Icon={IconImage} block disabled={full} onPress={() => void chooseFromGallery()} />
+        <BtnRow kind="nav">
+          <Btn
+            title="Back"
+            variant="ghost"
+            onPress={() => {
+              setError(null);
+              setStep('source');
+            }}
+          />
+          <Btn
+            title={pages.length > 1 ? `Read ${pages.length} pages` : 'Read list'}
+            variant="primary"
+            size="lg"
+            disabled={pages.length === 0}
+            onPress={readPages}
+          />
+        </BtnRow>
       </ScrollView>
     );
   }

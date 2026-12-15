@@ -6,12 +6,15 @@ import { isScannedPage, reconstructLines, tableRows } from './pdfLines';
 import { PdfError, readPdf } from './pdfText';
 import { readDocx } from './docx';
 import { decodeUtf8 } from './utf8';
-import { isAbortError, OcrError, OCR_UNAVAILABLE, readImages, type ReadProgress } from './ocr';
+import { isAbortError, OcrError, ocrAvailable, OCR_UNAVAILABLE, readImages, type ReadOptions, type ReadProgress } from './ocr';
 
 export const OCR_FAILED = "Couldn't read this list. Try a sharper photo in better light, or paste the text.";
 export const DOC_UNSUPPORTED = "Old .doc files aren't supported. Save as .docx or PDF and try again.";
 export const SCAN_UNSUPPORTED =
   'This PDF is a scan (a picture of a list). Reading scans needs the full app build. Paste the text or use a PDF with selectable text.';
+/** Scanned page whose picture isn't a JPEG (e.g. fax-style black and white), so there is nothing to hand to OCR. */
+export const SCAN_UNREADABLE =
+  "This PDF is a scan we can't open yet. Take a photo of the printed list with Photo, or paste the text.";
 
 /** Error whose message is safe to show to the driver as-is. */
 export class ImportError extends Error {
@@ -23,6 +26,8 @@ export class ImportError extends Error {
 
 export interface ImportResult {
   drafts: DraftStop[];
+  /** Extra line for the review screen, e.g. the cloud reader failed and the phone read the list. */
+  notice?: string;
 }
 
 export type ImportProgress = ReadProgress;
@@ -40,9 +45,9 @@ export interface PickedFile {
 /** Writes scanned-page JPEGs to disk for OCR; injected so tests don't need expo-file-system. */
 export type SaveJpeg = (bytes: Uint8Array, index: number) => string;
 
-async function recognize(uris: string[], onProgress: OnProgress, signal: AbortSignal) {
+async function recognize(uris: string[], onProgress: OnProgress, signal: AbortSignal, opts?: ReadOptions) {
   try {
-    return await readImages(uris, onProgress, signal);
+    return await readImages(uris, onProgress, signal, opts);
   } catch (e) {
     if (isAbortError(e)) throw e;
     if (e instanceof OcrError && e.message === OCR_UNAVAILABLE) throw new ImportError(OCR_UNAVAILABLE, e);
@@ -51,11 +56,16 @@ async function recognize(uris: string[], onProgress: OnProgress, signal: AbortSi
   }
 }
 
-export async function importImages(uris: string[], onProgress: OnProgress, signal: AbortSignal): Promise<ImportResult> {
-  const result = await recognize(uris, onProgress, signal);
+export async function importImages(
+  uris: string[],
+  onProgress: OnProgress,
+  signal: AbortSignal,
+  opts?: ReadOptions,
+): Promise<ImportResult> {
+  const result = await recognize(uris, onProgress, signal, opts);
   const drafts = parseOcrLines(result.lines, result.lowConfidence);
   if (drafts.length === 0) throw new ImportError(OCR_FAILED);
-  return { drafts };
+  return result.notice ? { drafts, notice: result.notice } : { drafts };
 }
 
 export async function importPdf(
@@ -116,7 +126,8 @@ export async function importPdf(
   flushText();
 
   if (drafts.length === 0 && read.some((p) => p.kind === 'scan')) {
-    throw new ImportError(ocr ? OCR_FAILED : SCAN_UNSUPPORTED);
+    if (!ocr && !ocrAvailable()) throw new ImportError(SCAN_UNSUPPORTED);
+    throw new ImportError(scans.length ? OCR_FAILED : SCAN_UNREADABLE);
   }
   return { drafts };
 }

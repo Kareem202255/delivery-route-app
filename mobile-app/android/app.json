@@ -19,8 +19,13 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION"],
-      "blockedPermissions": ["android.permission.RECORD_AUDIO", "android.permission.ACCESS_BACKGROUND_LOCATION"],
+      "permissions": ["ACCESS_COARSE_LOCATION", "ACCESS_FINE_LOCATION", "CAMERA"],
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.ACCESS_BACKGROUND_LOCATION",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW"
+      ],
       "predictiveBackGestureEnabled": false
     },
     "web": {
@@ -28,6 +33,14 @@
     },
     "plugins": [
       "expo-sharing",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Delivery Route uses the camera to photograph your delivery list and read the addresses.",
+          "photosPermission": "Delivery Route reads the addresses from photos of your delivery list that you choose.",
+          "microphonePermission": false
+        }
+      ],
       [
         "expo-location",
         {

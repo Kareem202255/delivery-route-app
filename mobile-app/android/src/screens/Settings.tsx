@@ -5,7 +5,7 @@ import Constants from 'expo-constants';
 import { actions, useAppState } from '../state/store';
 import { useUi } from '../ui';
 import { historyToCsv } from '../lib/exportCsv';
-import { ocrAvailable } from '../lib/ocr';
+import { cloudOcrConfigured, ocrAvailable } from '../lib/ocr';
 import type { MapsApp, Settings as S, TextSize, Theme } from '../types';
 import { useTheme } from '../theme';
 import { Btn, Card, Chip, Segmented, T, ToggleRow } from '../components/ui';
@@ -99,10 +99,22 @@ export function Settings() {
           { value: 15, label: '15 s' },
         ]}
       />
+      {ocrAvailable() && cloudOcrConfigured() && (
+        <Card style={{ gap: 0, paddingVertical: 0 }}>
+          <ToggleRow
+            label="Cloud reading"
+            hint="Better for handwriting. Photos are uploaded to our reading service when online."
+            value={settings.ocrMode === 'auto'}
+            onChange={(on) => set({ ocrMode: on ? 'auto' : 'device' })}
+          />
+        </Card>
+      )}
       <T style={[s.caption, s.text2]}>
-        {ocrAvailable()
-          ? 'Photos of lists are read on this phone. Nothing is uploaded.'
-          : 'Reading photos needs the full app build (not available in Expo Go). Paste or files work everywhere.'}
+        {!ocrAvailable()
+          ? 'Reading photos needs the full app build (not available in Expo Go). Paste or files work everywhere.'
+          : cloudOcrConfigured() && settings.ocrMode === 'auto'
+            ? 'Photos of lists are read by our reading service when online, otherwise on this phone.'
+            : 'Photos of lists are read on this phone. Nothing is uploaded.'}
       </T>
       <Card style={{ gap: 0, paddingVertical: 0 }}>
         <ToggleRow
