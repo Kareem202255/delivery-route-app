@@ -8,6 +8,16 @@ AI-coordinated start-up crew (`startup-crew`). The coordinator routes work to sp
 
 **Live agents:** project-manager, hr-manager, ui-designer, software-developer, mobile-developer, software-tester, trainee.  
 **mobile-developer** (added 2026-12-14): persona Lukas Brandt, ~20 yrs mobile; React Native + Expo recommended; native iOS/Android for closed beta (~Mar 2027) and DE launch (~May 2027); PWA stays the January pilot.  
+**Crew names (founder decision 2026-12-15; HR manager and UI designer female, all others male):**
+- project-manager — Daniel Hoffmann
+- hr-manager — Sophie Wagner
+- ui-designer — Mira Calder (kept from 2026-11-22 role card)
+- software-developer — Jonas Weber
+- mobile-developer — Lukas Brandt
+- software-tester — Tobias Klein
+- trainee — Leon Fischer
+- coordinator — startup-crew
+
 **Paper seats (no live agent yet):** Sales; human founding engineer / counsel / driver advisors as noted in the launch plan.  
 **Coordinator model (project config):** Claude Opus 5.5 (`bot/agent.ts`). Subagents inherit unless overridden.
 
